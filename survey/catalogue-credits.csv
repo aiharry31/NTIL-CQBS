@@ -1,0 +1,126 @@
+n,k,credit
+1,1,Elementary
+2,4,Flammenkamp collection
+3,6,Flammenkamp collection
+4,8,Flammenkamp collection
+5,10,Flammenkamp collection
+6,12,Flammenkamp collection
+7,14,Flammenkamp collection
+8,16,Flammenkamp collection
+9,18,Flammenkamp collection
+10,20,Flammenkamp collection
+11,22,Flammenkamp collection
+12,24,Flammenkamp collection
+13,26,Flammenkamp collection
+14,28,Flammenkamp collection
+15,30,Flammenkamp collection
+16,32,Flammenkamp collection
+17,34,Flammenkamp collection
+18,36,Flammenkamp collection
+19,38,Flammenkamp collection
+20,40,Flammenkamp collection
+21,42,Flammenkamp collection
+22,44,Flammenkamp collection
+23,46,Flammenkamp collection
+24,48,Flammenkamp collection
+25,50,Flammenkamp collection
+26,52,Flammenkamp collection
+27,54,Flammenkamp collection
+28,56,Flammenkamp collection
+29,58,Flammenkamp collection
+30,60,Flammenkamp collection
+31,62,Flammenkamp collection
+32,64,Flammenkamp collection
+33,66,Flammenkamp collection
+34,68,Flammenkamp collection
+35,70,Flammenkamp collection
+36,72,Flammenkamp collection
+37,74,Flammenkamp collection
+38,76,Flammenkamp collection
+39,78,Flammenkamp collection
+40,80,Flammenkamp collection
+41,82,Flammenkamp collection
+42,84,Flammenkamp collection
+43,86,Flammenkamp collection
+44,88,Flammenkamp collection
+45,90,Flammenkamp collection
+46,92,Flammenkamp collection
+47,94,Thomas Prellberg
+48,96,Flammenkamp collection
+49,98,Thomas Prellberg
+50,100,Flammenkamp collection
+51,102,Thomas Prellberg
+52,104,Flammenkamp collection
+53,106,Thomas Prellberg
+54,108,Thomas Prellberg
+55,110,Thomas Prellberg
+56,112,Thomas Prellberg
+57,114,Thomas Prellberg
+58,116,Thomas Prellberg
+59,118,Thomas Prellberg
+60,120,Thomas Prellberg
+61,122,Thomas Prellberg & Mitchell Riley
+62,124,Thomas Prellberg
+63,126,Thomas Prellberg & Mitchell Riley
+64,128,Thomas Prellberg & Mitchell Riley
+65,130,Marijn Heule
+66,132,Thomas Prellberg & Mitchell Riley
+67,134,Marijn Heule
+68,136,Thomas Prellberg & Mitchell Riley
+69,138,Marijn Heule
+70,140,Marijn Heule
+71,142,Marijn Heule
+72,144,Marijn Heule
+73,146,Marijn Heule
+74,148,Thomas Prellberg
+76,152,Marijn Heule
+78,156,Thomas Prellberg
+80,160,Harrison Green
+88,164,kiro_conic (rStation)
+90,168,kiro_conic (rStation)
+92,172,kiro_conic (rStation)
+100,188,Thomas Prellberg
+104,188,kiro_conic (rStation)
+112,204,kiro_conic (rStation)
+117,210,@FanTuani
+120,218,@FanTuani
+121,220,@FanTuani
+122,221,@FanTuani
+124,224,kiro_conic (rStation)
+126,225,@FanTuani
+128,232,kiro_conic (rStation)
+136,248,kiro_conic (rStation)
+140,252,kiro_conic (rStation)
+144,260,kiro_conic (rStation)
+148,268,kiro_conic (rStation)
+152,272,kiro_conic (rStation)
+156,280,kiro_conic (rStation)
+160,288,kiro_conic (rStation)
+164,296,kiro_conic (rStation)
+168,304,kiro_conic (rStation)
+172,312,kiro_conic (rStation)
+176,316,kiro_conic (rStation)
+180,324,kiro_conic (rStation)
+184,328,kiro_conic (rStation)
+188,336,kiro_conic (rStation)
+192,344,kiro_conic (rStation)
+196,352,kiro_conic (rStation)
+200,360,kiro_conic (rStation)
+240,424,kiro_conic (rStation)
+256,436,Thomas Prellberg
+300,528,kiro_conic (rStation)
+404,633,conic_lift_synthesist
+500,856,Thomas Prellberg
+512,875,Thomas Prellberg
+604,896,conic_lift_synthesist
+755,1055,conic_lift_synthesist
+844,1305,conic_lift_synthesist
+1000,1730,Thomas Prellberg
+1228,1893,conic_lift_synthesist
+2000,3426,Thomas Prellberg
+4000,6808,Thomas Prellberg
+8000,13505,Thomas Prellberg
+16000,26700,Thomas Prellberg
+32000,52907,Thomas Prellberg
+64000,104749,Thomas Prellberg
+120,216,kiro_conic (rStation)

@@ -1,0 +1,62 @@
+# 复算指南 · Reproduction
+
+[首页](../README.md) · [研究问题](research.md) · [数据来源](provenance.md)
+
+Run all commands from the repository root. Use Python 3.10+ with assertions enabled. The short check needs only the standard library. The shell scripts target macOS or Linux with a POSIX shell, `cmp`, `mktemp` and `shasum`. For the extended tests install a C++20 compiler. The formal proofs use Lean 4.36.0 with Std. No network access is required during the checks.
+
+~~~sh
+python3 -I -B verify.py
+sh check.sh
+sh check.sh --full
+~~~
+
+第一条命令只检查主要点集和路径。第二条增加 SHA-256、反例测试、小棋盘、固定核心、112 阶补法、斜线整数表和插图。第三条再做下表列出的独立计算，使用临时目录，结束时清理本次生成的文件。形式证明与启发式重放须单独执行。只运行第二条即可复验主要结论。
+
+| Independent command | What the check establishes |
+|---|---|
+| `python3 -I -B survey/check.py` | Rebuild 512 boards from the survey and check 257,052,760 pairs. For the four largest sizes, check edit counts only. |
+| `python3 -I -B walk/check.py` | Verify all 3,237 cores, extension sites, reachability and connected components of the supplied graph. |
+| `sh family/check.sh` | Rebuild all 14,334 representatives. Test legality and saturation and compare three file hashes. |
+| `python3 -I -B large/check.py` | Generate and validate two large constructions by modular arithmetic. |
+
+## 直接验算的办法
+
+把每对格点确定的直线写为 $ux+vy=w$。先把点按坐标排序，令 $u$ 为纵坐标差、$v$ 为横坐标差的相反数，再除以它们的最大公因数。这使方向和符号唯一。若有三点共线，至少两个点对会给出相同的三元组 $(u,v,w)$。主验证器还直接枚举三点计算整数行列式。两种做法都避开浮点误差。
+
+- [verify.py](../verify.py) 验证 13 份代表点集、九条路径和连续 40 个边长。40 张图合计 46,581,196 个无序三元组。逐阶表按独立问题计数，百阶等个别图也出现在代表点集中。
+- [paths/check.py](../paths/check.py) 另外验证一条 221 步路径，并从头搜索 11 阶例子的最短路。[test_verify.py](../test_verify.py) 包括重复点、越界、共线、错误点数和非法补点测试。
+- [check.sh](../check.sh) 复验 [112 阶枚举](../completion/weave112.py)，与保存的五个输出逐字节比较。也可单独运行 `python3 -I -B completion/weave112.py data/featured/N112.txt my-results`，输出目录须尚未存在。
+- [大规模例子](../large/check.py) 采用模素数双曲线的分块构造。保留的点满足平移前 $xy\equiv c\pmod p$。若三个点共线，以互素步长参数化直线后模 $p$ 仍是一条直线，与非退化双曲线至多交于两点。因此至少两点模 $p$ 同余。在横、纵跨度均小于 $2p$ 的区域里，同余点的差向量只能沿行、列或两种对角线方向。逐线计数即可排除三点共线。两个例子均不含双曲线外的附加点。
+- 百万阶实例取 $p=500009$、$c=250012$，从 $3(p-1)=1500024$ 点出发，裁边删去 $36+34-4=66$ 个点，剩下 1,499,958 个。另一个实例在 984,453 阶取 $p=492227$、$c=1$，剩下 1,476,676 个。
+
+## Lean 与搜索重放
+
+~~~sh
+lean --version
+lean -j1 lean/S01.lean
+lean -j1 lean/S02.lean
+sh check-lean.sh
+sh fixed/lean.sh
+~~~
+
+若默认 Lean 版本不同，可令 `LEAN` 指向已经安装的 Lean 4.36.0 可执行文件的绝对路径。各见证模块独立编译，文件里包含所需点表。首发重新核过 S01、S02。两项存在性命题列出的公理为 `propext`、`Classical.choice`、`Quot.sound`。这些命题没有断言全局最优。组合脚本还包含其他阶数、斜线界和固定核心的模块。按需运行，耗时可能较长。
+
+~~~sh
+sh search/replay.sh N112
+sh search/replay.sh T05
+sh search/replay.sh S01
+sh search/replay.sh S02
+~~~
+
+重放脚本另接受 T01 至 T04。每个标签对应的程序、种子和截断步数都在 [replay.sh](../search/replay.sh) 中。原运行环境为 Apple clang 16、arm64。跨编译器、标准库或架构时，随机搜索轨迹可能有差异。某些运行一次返回两种对称补法，程序同时检查主输出和补点表。请把重放成功与给定点集的独立数学验证分开记录。
+
+## 更大边长和完整性
+
+[历史表](../survey/best.csv) 的最后四个边长使用 Thomas Prellberg 的存档点集。4000 和 8000 阶原样保留，16000 和 32000 阶分别净增 27 和 64 点。库中只保存相对原图的 [增删表](../survey/edits/)。若已取得同一版本的四张基图，将规范化的零基 TXT 放在同一目录，文件名分别为 4000.txt、8000.txt、16000.txt、32000.txt。
+
+~~~sh
+python3 -I -B survey/check.py /path/to/original/boards
+shasum -a 256 -c SHA256SUMS
+~~~
+
+扩展命令先比对原图 SHA-256，再还原和校验全部 516 张图。首发在具有原图的环境中累计检查 2,131,499,384 个点对。校验表覆盖除其自身以外的版本文件。文件哈希可以发现内容差异，数学正确性需要运行相应检查器。

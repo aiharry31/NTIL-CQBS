@@ -1,0 +1,9 @@
+Wed Dec 16 14:05:40 UTC 2026
+b58e1b75d14c662c533bc4aa6c8f4d2899300c23d4c6081d8d835a47e4fde44f  FourLines.lean
+'GridCost.bound_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCost.at_most_103' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 2.53
+user 0.38
+sys 0.46
+Wed Dec 16 14:05:43 UTC 2026
+status 0
