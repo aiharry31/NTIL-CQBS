@@ -1,6 +1,6 @@
 # NTIL-CQBS · 三点不共线
 
-[逐阶总表 · 1,108 sizes](orders/index.csv) · [超过存档基准的 971 项](orders/improved.csv) · [24 项同阶对照与坐标](orders/README.md) · [百万阶公式与导出](large/README.md)
+[逐阶贡献 · Who did what](orders/credits.csv) · [逐阶总表 · 1,108 sizes](orders/index.csv) · [超过存档基准的 971 项](orders/improved.csv) · [24 项同阶对照与坐标](orders/README.md) · [百万阶公式与导出](large/README.md)
 
 **How many points can we place on a 100 × 100 integer grid if no line may contain three?**
 
@@ -12,20 +12,20 @@ $$192 \leq D(100) \leq 200.$$
 
 **105 阶从 196 点更新到 200 点，115 阶从 214 点更新到 216 点。** 对每个整数 $81\le n\le120$，现在都有 $D(n)/n\ge54/29$。最低构造比例出现在 116 阶。
 
-| 阶数 | 历史有效下界 | 本项目构造 | 比基准多 | 证据 |
-|---:|---:|---:|---:|---|
-| 105 | 188 | 200 | 12 | [坐标](data/band/105.txt) |
-| 112 | 204 | 210 | 6 | [坐标](data/band/112.txt) |
-| 115 | 204 | 216 | 12 | [坐标](data/band/115.txt) |
-| 126 | 225 | 228 | 3 | [坐标](orders/boards/126.txt) |
-| 404 | 633 | 700 | 67 | [坐标](orders/boards/404.txt) |
-| 500 | 856 | 872 | 16 | [坐标](orders/boards/500.txt) |
-| 604 | 896 | 1,024 | 128 | [坐标](orders/boards/604.txt) |
-| 755 | 1,116 | 1,275 | 159 | [坐标](orders/boards/755.txt) |
-| 1,228 | 1,893 | 2,040 | 147 | [坐标](orders/boards/1228.txt) |
-| 16,000 | 26,700 | 26,727 | 27 | [增删表](survey/edits/16000.json) |
-| 32,000 | 52,907 | 52,971 | 64 | [增删表](survey/edits/32000.json) |
-| 1,000,000 | 1,499,934 | 1,499,958 | 24 | [公式与程序](large/README.md) |
+| 阶数 | 历史有效下界 | 本项目构造 | 比基准多 | 达到该点数的路线 | 证据 |
+|---:|---:|---:|---:|---|---|
+| 105 | 188 | 200 | 12 | 教师与 AI 空盘搜索 | [坐标](data/band/105.txt) |
+| 112 | 204 | 210 | 6 | 教师与 AI 搜索、补点 | [坐标](data/band/112.txt) |
+| 115 | 204 | 216 | 12 | 教师与 AI 空盘搜索 | [坐标](data/band/115.txt) |
+| 126 | 225 | 228 | 3 | 校内原版空盘搜索 | [坐标](orders/boards/126.txt) |
+| 404 | 633 | 700 | 67 | 教师与 AI 空盘搜索 | [坐标](orders/boards/404.txt) |
+| 500 | 856 | 872 | 16 | 校内原版从公开图起步 | [坐标](orders/boards/500.txt) |
+| 604 | 896 | 1,024 | 128 | 教师与 AI 空盘搜索 | [坐标](orders/boards/604.txt) |
+| 755 | 1,116 | 1,275 | 159 | 教师侧程序与校内扩容版接力 | [坐标](orders/boards/755.txt) |
+| 1,228 | 1,893 | 2,040 | 147 | 教师与 AI 空盘搜索 | [坐标](orders/boards/1228.txt) |
+| 16,000 | 26,700 | 26,727 | 27 | 教师与 AI 处理公开图 | [增删表](survey/edits/16000.json) |
+| 32,000 | 52,907 | 52,971 | 64 | 教师与 AI 处理公开图 | [增删表](survey/edits/32000.json) |
+| 1,000,000 | 1,499,934 | 1,499,958 | 24 | 教师与 AI 按公开构造裁剪 | [公式与程序](large/README.md) |
 
 对照采用 2026 年 12 月 15 日留存的 [Prellberg 目录](https://thomasprellberg.github.io/ntil/)，含目录推算值。以上均为构造下界。[逐阶合并表](orders/README.md)覆盖的 1,108 个边长中，971 个超过当时基准。同一母图可用于多个边长，百万阶公式另列。
 
@@ -36,14 +36,39 @@ $$192 \leq D(100) \leq 200.$$
 | 参与者 | 具体贡献 |
 |---|---|
 | 两名学生 | 在教师介入前合作得到 [186 点图 C](data/featured/C.txt)，探索旋转对称、随机搜索和局部换点。从公开的 184 点图 P 出发，一次保留的运行能在第 436,246 步重现 C。 |
-| 其他校内参与者 | 提供搜索程序与构造材料。在早期 81–500 阶调查中，校内原版程序从空盘出发有 [295 个边长](orders/school.csv)超过当时的有效下界。[校内 188 点图 A](data/featured/A.txt) 单独留证，个人分工仍待确认。 |
+| 其他校内参与者 | 提供跨阶实验所用的校内原版 C++ 程序和构造材料。[校内 188 点图 A](data/featured/A.txt) 单独留证，个人分工仍待确认。 |
 | 教师 | 转交 [190 点图 E](data/featured/E.txt)，其发现者待核。组织坐标复核与对外学术交流，发起后续空盘搜索、方法对照和局部替换实验。 |
 | AI 工具 | 编写和运行后续搜索与验证程序，协助分析和整理研究结果。教师侧得到 T01–T05 五类 190 点图和 S01、S02 两类 192 点图。两次 192 点搜索均从空盘开始。 |
 | 外部研究者 | kiro_conic 提供公开起点 [P](data/featured/P.txt)。Thomas Prellberg 公开了对照图 [B](data/featured/B.txt) 和构造目录。更多贡献见[来源与引用](docs/provenance.md)。 |
 
 Two students obtained C before the teacher joined. The teacher initiated follow-up studies. AI tools implemented and ran the two 192-point searches from empty grids. The students’ exploration informed the work. Neither run used student code or started from student coordinates.
 
-**各图的共线检查**　C、A、B、E、T01–T05、S01 和 S02 每张图的共线三元组数均为 **0**。下文有冲突的图是为研究删点而临时合并的点集。
+### 其他 970 个阶数，哪些用到了校内原版程序？
+
+**校内原版在 302 个阶数上超过历史基准。其中 262 个仍达到本表最高点数，另外 40 个又有更高的构造。** 这里按程序和起始图追溯。教师发起跨阶实验，AI 负责安排和运行计算，包括原样编译、运行学生一侧提供的 C++ 程序。个人编程分工仍待核实。两名学生早先取得的百阶 186 点单独记载。
+
+从 [971 项改进](orders/improved.csv)中扣除百阶，每个边长只计一次。下表按能达到本表点数的路线归类。并列指点数相同，坐标可以不同。
+
+| 达到本表点数的路线 | 边长数 | 例子 |
+|---|---:|---|
+| 现有记录中仅校内原版达到 | 194 | 126 阶从空盘得到 228 点，500 阶从公开图起步得到 872 点 |
+| 校内原版、教师侧另写的程序分别达到 | 68 | 121 阶各得 222 点，132 阶各得 236 点 |
+| 原版先构造，教师侧程序接着提高 | 2 | 256 阶由 452 增至 453 点，353 阶由 612 增至 613 点 |
+| 教师侧扩充校内程序后接力 | 4 | 512、755、844、1,000 阶。保留原程序贡献，另列扩容和接续工作 |
+| 教师与 AI 的后续搜索和构造 | 141 | 104 阶原版得 192 点，后续程序另从空盘得到 196 点。404 阶原版得 696 点，后续程序得 700 点 |
+| 教师与 AI 批量增删、裁剪公开母图 | 561 | 154 个边长用增删点，407 个边长用裁窗。原图归[目录中的贡献者](survey/catalogue-credits.csv) |
+
+561 项按[增删表](orders/edits.csv)和[裁窗表](orders/windows.csv)计数。141 项中也有利用既有点集的搜索，例如 16,000 和 32,000 阶以公开图起步，101–103 阶用到 E 或它的核心。
+
+[逐阶查贡献与试验编号](orders/credits.csv) · [按来源查阶数、接力过程和 24 项同阶对照](orders/README.md) · [早期原版程序统计](orders/school.csv)
+
+[百万阶公式表](large/README.md)由教师发起、AI 基于公开数学构造编程计算，未调用校内原版。超过历史基准的 970,840 个边长与上表有重叠，分开统计。
+
+Of the 970 improvements outside size 100, the unmodified school program reached the listed score at 262 sizes, including 68 ties with separately implemented searches. Two more scores used a handoff from the original program and four used an expanded version. The remaining 702 came from teacher-led, AI-assisted computations, including 561 edits or crops of credited public boards.
+
+## 百阶图的共线检查
+
+C、A、B、E、T01–T05、S01 和 S02 每张图的共线三元组数均为 **0**。下文有冲突的图是为研究删点而临时合并的点集。
 
 ![Two 192-point configurations on the same grid, shown separately](docs/witnesses.svg)
 

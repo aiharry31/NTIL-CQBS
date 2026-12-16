@@ -19,7 +19,13 @@ Two students obtained the 186-point configuration before the teacher joined the 
 
 [81–120 阶](../data/band/index.csv) 中 81 和 82 阶沿用 Harrison Green 的 80 阶图扩边。101 至 103 阶使用 E 或其 188 点核心。105 和 115 阶改用后续空盘搜索结果，标记为 search。[命中表](../orders/hits.csv)记录对应种子与步数。其他行按复制、扩大边界、裁窗和扩充标注。同一母图可能给出多个边长的结果。历史调查涉及的公开构造另见 [目录署名表](../survey/catalogue-credits.csv)。
 
-[合并索引](../orders/README.md)将旧调查、连续构造、小规模实验、增删点和裁窗分列来源。[母图清单](../orders/bases.csv)给出外部坐标来源与规范化文本哈希，原作者见[目录署名表](../survey/catalogue-credits.csv)。[素数参数](../large/README.md)来自教师发起的后续计算，采用公开的模双曲线构造配合边界补点和裁剪。此前调查中校内程序的作用见[逐阶分工表](../orders/school.csv)。
+[合并索引](../orders/README.md)将旧调查、连续构造、小规模实验、增删点和裁窗分列来源。[母图清单](../orders/bases.csv)给出外部坐标来源与规范化文本哈希，原作者见[目录署名表](../survey/catalogue-credits.csv)。[素数参数](../large/README.md)来自教师发起的后续计算，采用公开的模双曲线构造配合边界补点和裁剪。此前调查中校内程序的作用见[原版程序对照](../orders/school.csv)。
+
+### 跨阶实验的程序与贡献
+
+[逐阶贡献](../orders/credits.csv)按[完整试验记录](../survey/trials.csv)追溯程序和起始图。原版 student-cpp 指学生一侧提供的 C++ 程序原样编译运行。其个人分工和早期辅助编程情况待核，不能将其直接归为两名学生独立编写。百阶 186 点的网页程序另有记录。教师发起后续跨阶实验，AI 组织运行、编写新程序、处理公开构造和核验结果。school-cpp-expanded 沿用校内程序，经教师侧扩容后运行。
+
+[按阶查询及接力实例](../orders/README.md)区分程序来源、输入来源和代表图。只要两条路线各自达到表中点数，就保留并列证据。同阶接续若点数未增，保留运行记录，不重复计入增量。公开母图的贡献仍归原作者。试验编号用于定位证据，不表示发现顺序。公开材料可以复算分类，不包含学生源码。
 
 ## 数据字典
 

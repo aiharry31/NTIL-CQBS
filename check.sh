@@ -20,6 +20,7 @@ python3 -B plot.py > "$tmp/witnesses.svg"
 cmp "$tmp/witnesses.svg" docs/witnesses.svg
 if [ "${1:-}" = "--full" ]; then
     python3 -I -B orders/index.py
+    python3 -I -B orders/credits.py
     python3 -I -B large/range_table.py
     python3 -I -B survey/check.py
     python3 -I -B walk/check.py

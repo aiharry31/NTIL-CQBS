@@ -14,7 +14,8 @@ sh check.sh --full
 
 | Independent command | What the check establishes |
 |---|---|
-| `python3 -I -B orders/index.py` | Rebuild the 1,108-size index, 971 improvements and 420 attribution rows. Check new hit classes and text downloads. |
+| `python3 -I -B orders/index.py` | Rebuild the 1,108-size index, 971 improvements and 420 historical program comparisons. Check new hit classes and text downloads. |
+| `python3 -I -B orders/credits.py` | Trace 2,024 survey runs, retain ties, check the 500-to-512 input and rebuild all 971 credit rows. This checks archived evidence without rerunning student software. |
 | `python3 -I -B large/range_table.py` | Regenerate the 999,991 parameter records and check their canonical digest. |
 | `python3 -I -B survey/check.py` | Rebuild 512 boards from the survey and check 257,052,760 pairs. For the four largest sizes, check edit counts only. |
 | `python3 -I -B walk/check.py` | Verify all 3,237 cores, extension sites, reachability and connected components of the supplied graph. |

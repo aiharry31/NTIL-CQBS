@@ -1,5 +1,10 @@
 # Research snapshots
 
+## 2026-12-17 · Contributions by grid size
+
+- [首页](README.md)与[同阶对照](orders/README.md)区分校内原版、双方分别达到、程序接力、扩容版和教师与 AI 的后续工作。保留公开母图署名。
+- [逐阶贡献表](orders/credits.csv)标出全部 971 项改进的来源。除百阶外，原版在 262 个边长达到表中点数，其中 68 个与教师侧程序并列。新增[按输入链复核的脚本](orders/credits.py)。本次未改动坐标、点数或历史基准。
+
 ## 2026-12-17 · Results across grid sizes
 
 - 更新 [105 阶 200 点](data/band/105.txt)与 [115 阶 216 点](data/band/115.txt)，保留[原坐标](orders/earlier.csv)。连续 40 阶的最低构造比由 214/115 变为 54/29，出现在 116 阶。
