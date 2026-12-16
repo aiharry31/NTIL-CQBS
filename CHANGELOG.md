@@ -1,5 +1,9 @@
 # Research snapshots
 
+## 2026-12-17 · Choosing which orbits to remove
+
+[27 组配对比较](walk/neighbours.md)从上一批固定删法出发，每步调换一个删除选择。以能同时放入的四点组数为首要评分时，22 个起点的终点优于以可选组数为首要评分的结果，5 个持平。两套程序已复核 [54 个终点](walk/moves.csv)。这项试验没有提高百阶下界。
+
 ## 2026-12-17 · Sampling and local exchanges
 
 [项目简介](README.md)分列学生、教师、AI 工具与外部研究者的贡献。增加 E 与 A、B、C 在八种方阵对称下的交集检查。每组最大交集为 4 点。百阶构造下界仍为 192。

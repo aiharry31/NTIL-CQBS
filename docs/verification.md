@@ -19,6 +19,7 @@ sh check.sh --full
 | `python3 -I -B walk/repairs.py` | Reconstruct 789 union classes and check every minimum deletion count. |
 | `python3 -I -B sampling/check.py` | Verify 24 trials, 2,256 level records, five hits, their core IDs and all blocking lines. |
 | `python3 -I -B walk/exchanges.py` | Check both ten-level tables, replay H and J through six exchanges with two implementations and check both refill optima in 36 trials (27 distinct deletions). |
+| `python3 -I -B walk/compare.py` | Replay two rankings from 27 distinct starting deletion sets and verify 54 endpoint optima. |
 | `sh family/check.sh` | Rebuild all 14,334 representatives. Test legality and saturation and compare three file hashes. |
 | `python3 -I -B large/check.py` | Generate and validate two large constructions by modular arithmetic. |
 
