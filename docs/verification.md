@@ -16,6 +16,7 @@ sh check.sh --full
 |---|---|
 | `python3 -I -B survey/check.py` | Rebuild 512 boards from the survey and check 257,052,760 pairs. For the four largest sizes, check edit counts only. |
 | `python3 -I -B walk/check.py` | Verify all 3,237 cores, extension sites, reachability and connected components of the supplied graph. |
+| `python3 -I -B walk/repairs.py` | Reconstruct 789 union classes and check every minimum deletion count. |
 | `sh family/check.sh` | Rebuild all 14,334 representatives. Test legality and saturation and compare three file hashes. |
 | `python3 -I -B large/check.py` | Generate and validate two large constructions by modular arithmetic. |
 

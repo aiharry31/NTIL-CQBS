@@ -21,6 +21,7 @@ cmp "$tmp/witnesses.svg" docs/witnesses.svg
 if [ "${1:-}" = "--full" ]; then
     python3 -I -B survey/check.py
     python3 -I -B walk/check.py
+    python3 -I -B walk/repairs.py
     sh family/check.sh
     python3 -I -B large/check.py
 fi

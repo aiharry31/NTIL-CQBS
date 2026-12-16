@@ -1,5 +1,9 @@
 # Research snapshots
 
+## 2026-12-17 · One-orbit unions
+
+从已经公开的 3,237 个核心重建 [789 类并集及最少删点表](walk/README.md)。新增独立验证器和四个几何引理模块。两种零冲突并集仍对应 S01、S02，百阶下界不变。计算限定于所附的核心集合。
+
 ## 2026-12-17 · Initial public dataset
 
 [Overview](README.md) · [研究摘要](docs/research.md) · [复算](docs/verification.md) · [来源](docs/provenance.md)
