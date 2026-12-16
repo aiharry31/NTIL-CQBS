@@ -1,5 +1,10 @@
 # Research snapshots
 
+## 2026-12-17 · 220 points on the 117 × 117 grid
+
+- [117 阶新图](data/band/117.txt)由教师发起、AI 运行的空盘搜索得到，保留[原 218 点图](orders/earlier.csv)和[命中记录](orders/hits.csv)。校内原版的 215 点与后续搜索分别记录。共线三元组为 0，共检查 1,750,540 组。
+- 更新[逐阶贡献表](orders/credits.csv)与各阶对照。改进的阶数和各方贡献的分类数量不变。复算并更正[连续 40 阶的三元组总数](docs/verification.md)。
+
 ## 2026-12-17 · Contributions by grid size
 
 - [首页](README.md)与[同阶对照](orders/README.md)区分校内原版、双方分别达到、程序接力、扩容版和教师与 AI 的后续工作。保留公开母图署名。

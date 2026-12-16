@@ -17,7 +17,7 @@ Two students obtained the 186-point configuration before the teacher joined the 
 | S01、S02 | 教师发起，AI 辅助实现与运行。两个空盘搜索均未直接运行学生程序或用学生坐标初始化 |
 | N112 | 112 阶的 210 点见证。完整旋转组与对角点对混合搜索，随后做精确补点 |
 
-[81–120 阶](../data/band/index.csv) 中 81 和 82 阶沿用 Harrison Green 的 80 阶图扩边。101 至 103 阶使用 E 或其 188 点核心。105 和 115 阶改用后续空盘搜索结果，标记为 search。[命中表](../orders/hits.csv)记录对应种子与步数。其他行按复制、扩大边界、裁窗和扩充标注。同一母图可能给出多个边长的结果。历史调查涉及的公开构造另见 [目录署名表](../survey/catalogue-credits.csv)。
+[81–120 阶](../data/band/index.csv) 中 81 和 82 阶沿用 Harrison Green 的 80 阶图扩边。101 至 103 阶使用 E 或其 188 点核心。105、115 和 117 阶改用后续空盘搜索结果，标记为 search。[命中表](../orders/hits.csv)记录对应种子与步数。其他行按复制、扩大边界、裁窗和扩充标注。同一母图可能给出多个边长的结果。历史调查涉及的公开构造另见 [目录署名表](../survey/catalogue-credits.csv)。
 
 [合并索引](../orders/README.md)将旧调查、连续构造、小规模实验、增删点和裁窗分列来源。[母图清单](../orders/bases.csv)给出外部坐标来源与规范化文本哈希，原作者见[目录署名表](../survey/catalogue-credits.csv)。[素数参数](../large/README.md)来自教师发起的后续计算，采用公开的模双曲线构造配合边界补点和裁剪。此前调查中校内程序的作用见[原版程序对照](../orders/school.csv)。
 

@@ -52,9 +52,9 @@ def check_hits():
         assert identity not in seen
         seen.add(identity)
         counts[n,k] += 1
-    assert counts == {(105,198):6, (105,200):1, (115,216):21}
+    assert counts == {(105,198):6, (105,200):1, (115,216):21, (117,220):1}
     earlier = rows(HERE/'earlier.csv')
-    assert [(r['n'],r['k']) for r in earlier] == [('105','196'), ('115','214')]
+    assert [(r['n'],r['k']) for r in earlier] == [('105','196'), ('115','214'), ('117','218')]
     for r in earlier:
         n = int(r['n'])
         assert sha(txt(n, decode(r))) == r['sha256']

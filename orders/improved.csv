@@ -31,7 +31,7 @@ n,k,baseline,delta,stored_k,survey_k,change_from_survey,method,base_needed,trial
 114,214,204,10,,208,6,band,,,rot2
 115,216,204,12,,208,8,band,,,rot2
 116,216,206,10,,212,4,band,,,rot4
-117,218,210,8,210,215,3,band,,,rot2
+117,220,210,10,210,215,5,band,,,rot4
 118,220,211,9,,216,4,band,,,rot4
 119,222,214,8,,212,10,band,,,rot2
 120,224,218,6,218,219,5,band,,,rot4
