@@ -98,6 +98,8 @@ def featured():
     require(not boards['S01'] & boards['S02'], 'overlap')
     require(len(boards['P'] & boards['C'])==46,'initial overlap')
     require(max(len(boards['C'] & t) for t in images(100,boards['A'])) == 6, 'C/A overlap')
+    for label in ('C', 'A', 'B'):
+        require(max(len(boards['E'] & t) for t in images(100,boards[label])) == 4, 'E/' + label + ' overlap')
     classes = {min(tuple(sorted(x)) for x in images(100,q)) for q in boards.values() if len(q)==190}
     require(len(classes)==6,'190-point duplicates')
     return boards

@@ -12,7 +12,7 @@ Two students obtained the 186-point configuration before the teacher joined the 
 | C | 两名学生完成的 186 点构造，P 为复现起点。原学生程序未公开 |
 | A | 另存的校内 188 点构造，首次命中经过和个人分工未定 |
 | B | Thomas Prellberg 公开的百阶 188 点对照图，见 [构造目录](https://thomasprellberg.github.io/ntil/#n=100) |
-| E | 教师转来的 190 点构造，来源独立记录，不据此指定发现者 |
+| E | 教师转来的 190 点构造。它与 A、B、C 各自经旋转和反射后最多重合 4 点。原始运行和发现者待核 |
 | T01–T05 | 教师侧后续计算的 190 点代表。算法参考了学生的探索、公开研究和 E 的结构 |
 | S01、S02 | 教师发起，AI 辅助实现与运行。两个空盘搜索均未直接运行学生程序或用学生坐标初始化 |
 | N112 | 112 阶的 210 点见证。完整旋转组与对角点对混合搜索，随后做精确补点 |
@@ -25,6 +25,8 @@ Two students obtained the 186-point configuration before the teacher joined the 
 - [路径](../data/paths/) 的每项有正负号，分别表示加入和移除。用 $100x+y$ 编号。PC、CA、CB 每步处理一对中心对称点，PA 和 out 文件每步处理一个完整的四点旋转轨道。high 表示另一条保留点数较高的路径。out 表示到达与起点不交的图，文件本身不承诺最短。[11 阶例子](../paths/example11.json) 用 $11x+y$ 编号，每步只动一个点。
 - [D 版种子](../family/seeds/) 按文件名顺序连接。每行是编号、两个零、点数及用 $100x+y$ 编号的点。对应的种子来源在 [sources.csv](../family/sources.csv)。按八种方阵对称的字典序最小像去重，所有比较使用完整坐标。
 - [换组图](../walk/) 的 core 文件按编号连接。每行是一个核心的 47 个轨道，前 3,174 行是起点。每个轨道以 $0\le x,y<50$ 的唯一代表编码为 $50x+y$。free 表的第一列是一基行号，第二列是可以单独加入的四个位置所成的轨道。
+- [指定删法与回填](../walk/refill.csv) 从 core 所指的点集移除 removed 中的完整组，沿用上述轨道编号。order 为 4 或 2，分别按四分之一转或半转补点。added 列用 $100x+y$ 记录一种最优补法，total 含保留下来的点。各行的删除选择固定。
+- [24 次分层抽样](../sampling/README.md) 属于教师发起、AI 实现的后续独立实验。每个种子只计一次完整运行。保留分层整数、目标命中和最终点集。该批次与历史调查、核心表可能重叠。
 - [其他输出](../data/other/experiments.txt) 每行先给出运行标签、边长、点数，之后是连续的横纵坐标对。98 个输出包含重复、局部变化和早期结果。同一标签要结合边长、点数阅读。其余四张单图保存了较早的 104、126、352、354 阶构造。
 - [历史试验表](../survey/trials.csv) 的 trial 是本批次的行号。k 为本次结果，effective 为当时目录含推算方式的下界，stored 表示是否有同阶直接收录项。delta 为前两者之差。program 标为 student-cpp 的运行直接使用校内程序，school-cpp-expanded 是另行扩展的版本。start 区分空盘、目录图、前一次试验和其他派生输入。并列时 [代表表](../survey/best.csv) 只选一项。[分块坐标](../survey/boards/) 每行是 trial、边长、点数及连续坐标对。sha256 指向还原后的 TXT。
 - [目录比较](../data/band/catalogue.json) 用 2026-12-16 11:15 UTC 留存的 [Prellberg 目录](https://thomasprellberg.github.io/ntil/) 数值片段。12 月 15 日调查的目录快照与其原始 SHA-256 相同。结果仅与这些历史数值比较。请勿据此推断当前排名。

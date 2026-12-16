@@ -10,15 +10,24 @@ sh check.sh
 sh check.sh --full
 ~~~
 
-第一条命令只检查主要点集和路径。第二条增加 SHA-256、反例测试、小棋盘、固定核心、112 阶补法、斜线整数表和插图。第三条再做下表列出的独立计算，使用临时目录，结束时清理本次生成的文件。形式证明与启发式重放须单独执行。只运行第二条即可复验主要结论。
+第一条命令只检查主要点集和路径。第二条增加 SHA-256、反例测试、小棋盘、固定核心、112 阶补法、斜线整数表和插图。第三条再做下表列出的独立计算，使用临时目录，结束时清理本次生成的文件。形式证明、完整邻域重算和启发式搜索重放须单独执行。只运行第二条即可复验主要结论。
 
 | Independent command | What the check establishes |
 |---|---|
 | `python3 -I -B survey/check.py` | Rebuild 512 boards from the survey and check 257,052,760 pairs. For the four largest sizes, check edit counts only. |
 | `python3 -I -B walk/check.py` | Verify all 3,237 cores, extension sites, reachability and connected components of the supplied graph. |
 | `python3 -I -B walk/repairs.py` | Reconstruct 789 union classes and check every minimum deletion count. |
+| `python3 -I -B sampling/check.py` | Verify 24 trials, 2,256 level records, five hits, their core IDs and all blocking lines. |
+| `python3 -I -B walk/exchanges.py` | Check both ten-level tables, replay H and J through six exchanges with two implementations and check both refill optima in 36 trials (27 distinct deletions). |
 | `sh family/check.sh` | Rebuild all 14,334 representatives. Test legality and saturation and compare three file hashes. |
 | `python3 -I -B large/check.py` | Generate and validate two large constructions by modular arithmetic. |
+
+下列长计算可单独运行。第一条从空盘重跑三个种子。第二条枚举 3,237 个核心各自的六组邻域，并对 H 和 J 完整重跑至十组。可分别使用 `--deep` 和 `--depth 10`。回填程序使用支持 128 位无符号整数的 GCC 或 Clang。运行细节见[抽样](../sampling/README.md)和[换组](../walk/neighbours.md)。
+
+~~~sh
+python3 -I -B sampling/check.py --replay 12 18 21
+python3 -I -B walk/exchanges.py --deep --depth 10
+~~~
 
 ## 直接验算的办法
 

@@ -22,6 +22,8 @@ if [ "${1:-}" = "--full" ]; then
     python3 -I -B survey/check.py
     python3 -I -B walk/check.py
     python3 -I -B walk/repairs.py
+    python3 -I -B sampling/check.py
+    python3 -I -B walk/exchanges.py
     sh family/check.sh
     python3 -I -B large/check.py
 fi
