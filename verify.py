@@ -174,7 +174,9 @@ def band():
         improved += k>old
         triples += math.comb(k,3)
         ratios.append(Fraction(k,n))
-    require(min(ratios)==Fraction(214,115) and improved==36,'interval')
+    require(min(ratios)==Fraction(54,29) and improved==36,'interval')
+    require([n for n,r in enumerate(ratios,81) if r==min(ratios)] == [116], 'minimum')
+    require([int(entries[n-81]['k']) for n in (105,115)] == [200,216], 'new witnesses')
     print('Band:', len(entries),'boards,',triples,'triples, min k/n',min(ratios),'above snapshot',improved)
 
 

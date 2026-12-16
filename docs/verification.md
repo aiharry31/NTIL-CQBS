@@ -14,6 +14,8 @@ sh check.sh --full
 
 | Independent command | What the check establishes |
 |---|---|
+| `python3 -I -B orders/index.py` | Rebuild the 1,108-size index, 971 improvements and 420 attribution rows. Check new hit classes and text downloads. |
+| `python3 -I -B large/range_table.py` | Regenerate the 999,991 parameter records and check their canonical digest. |
 | `python3 -I -B survey/check.py` | Rebuild 512 boards from the survey and check 257,052,760 pairs. For the four largest sizes, check edit counts only. |
 | `python3 -I -B walk/check.py` | Verify all 3,237 cores, extension sites, reachability and connected components of the supplied graph. |
 | `python3 -I -B walk/repairs.py` | Reconstruct 789 union classes and check every minimum deletion count. |
@@ -62,6 +64,8 @@ sh search/replay.sh S02
 重放脚本另接受 T01 至 T04。每个标签对应的程序、种子和截断步数都在 [replay.sh](../search/replay.sh) 中。原运行环境为 Apple clang 16、arm64。跨编译器、标准库或架构时，随机搜索轨迹可能有差异。某些运行一次返回两种对称补法，程序同时检查主输出和补点表。请把重放成功与给定点集的独立数学验证分开记录。
 
 ## 更大边长和完整性
+
+[逐阶说明](../orders/README.md)提供坐标导出、母图版本和全部 643 个增删与裁窗结果的重建命令。例行测试不下载外部母图。另行执行 `python3 -I -B large/anchors.py` 可全面检查边界参数，`python3 -I -B large/range_table.py --samples` 会实际生成并核验六个规模，详见[公式说明](../large/README.md)。
 
 [历史表](../survey/best.csv) 的最后四个边长使用 Thomas Prellberg 的存档点集。4000 和 8000 阶原样保留，16000 和 32000 阶分别净增 27 和 64 点。库中只保存相对原图的 [增删表](../survey/edits/)。若已取得同一版本的四张基图，将规范化的零基 TXT 放在同一目录，文件名分别为 4000.txt、8000.txt、16000.txt、32000.txt。
 

@@ -1,10 +1,33 @@
 # NTIL-CQBS · 三点不共线
 
+[逐阶总表 · 1,108 sizes](orders/index.csv) · [超过存档基准的 971 项](orders/improved.csv) · [24 项同阶对照与坐标](orders/README.md) · [百万阶公式与导出](large/README.md)
+
 **How many points can we place on a 100 × 100 integer grid if no line may contain three?**
 
 We exhibit two disjoint sets of 192 points. Each is invariant under a quarter-turn. An exact check of either set gives a lower bound. The upper bound of 200 follows by counting at most two points per row.
 
 $$192 \leq D(100) \leq 200.$$
+
+## 其他阶数 · Beyond the 100 × 100 grid
+
+**105 阶从 196 点更新到 200 点，115 阶从 214 点更新到 216 点。** 对每个整数 $81\le n\le120$，现在都有 $D(n)/n\ge54/29$。最低构造比例出现在 116 阶。
+
+| 阶数 | 历史有效下界 | 本项目构造 | 比基准多 | 证据 |
+|---:|---:|---:|---:|---|
+| 105 | 188 | 200 | 12 | [坐标](data/band/105.txt) |
+| 112 | 204 | 210 | 6 | [坐标](data/band/112.txt) |
+| 115 | 204 | 216 | 12 | [坐标](data/band/115.txt) |
+| 126 | 225 | 228 | 3 | [坐标](orders/boards/126.txt) |
+| 404 | 633 | 700 | 67 | [坐标](orders/boards/404.txt) |
+| 500 | 856 | 872 | 16 | [坐标](orders/boards/500.txt) |
+| 604 | 896 | 1,024 | 128 | [坐标](orders/boards/604.txt) |
+| 755 | 1,116 | 1,275 | 159 | [坐标](orders/boards/755.txt) |
+| 1,228 | 1,893 | 2,040 | 147 | [坐标](orders/boards/1228.txt) |
+| 16,000 | 26,700 | 26,727 | 27 | [增删表](survey/edits/16000.json) |
+| 32,000 | 52,907 | 52,971 | 64 | [增删表](survey/edits/32000.json) |
+| 1,000,000 | 1,499,934 | 1,499,958 | 24 | [公式与程序](large/README.md) |
+
+对照采用 2026 年 12 月 15 日留存的 [Prellberg 目录](https://thomasprellberg.github.io/ntil/)，含目录推算值。以上均为构造下界。[逐阶合并表](orders/README.md)覆盖的 1,108 个边长中，971 个超过当时基准。同一母图可用于多个边长，百万阶公式另列。
 
 ## 项目简介与各方贡献 · Who did what
 
@@ -13,7 +36,7 @@ $$192 \leq D(100) \leq 200.$$
 | 参与者 | 具体贡献 |
 |---|---|
 | 两名学生 | 在教师介入前合作得到 [186 点图 C](data/featured/C.txt)，探索旋转对称、随机搜索和局部换点。从公开的 184 点图 P 出发，一次保留的运行能在第 436,246 步重现 C。 |
-| 其他校内参与者 | 提供搜索程序与构造材料。[校内 188 点图 A](data/featured/A.txt) 单独留证，个人分工仍待确认。 |
+| 其他校内参与者 | 提供搜索程序与构造材料。在早期 81–500 阶调查中，校内原版程序从空盘出发有 [295 个边长](orders/school.csv)超过当时的有效下界。[校内 188 点图 A](data/featured/A.txt) 单独留证，个人分工仍待确认。 |
 | 教师 | 转交 [190 点图 E](data/featured/E.txt)，其发现者待核。组织坐标复核与对外学术交流，发起后续空盘搜索、方法对照和局部替换实验。 |
 | AI 工具 | 编写和运行后续搜索与验证程序，协助分析和整理研究结果。教师侧得到 T01–T05 五类 190 点图和 S01、S02 两类 192 点图。两次 192 点搜索均从空盘开始。 |
 | 外部研究者 | kiro_conic 提供公开起点 [P](data/featured/P.txt)。Thomas Prellberg 公开了对照图 [B](data/featured/B.txt) 和构造目录。更多贡献见[来源与引用](docs/provenance.md)。 |
@@ -54,10 +77,10 @@ python3 -I -B verify.py
 | 怎样选择要删的组 | 从相同的 27 个起点调整删法。优先看能同时补几组，比优先看有几组可选，22 次补得更多、5 次相同 | [方法与实例](walk/neighbours.md) · [配对数据](walk/moves.csv) |
 | 24 次抽样找到了多少张 188 点图 | 4 次成功，得到 5 类，全部在已有图集中。每个空位至少被两条直线阻挡 | [抽样记录与核验](sampling/README.md) |
 | 同样四组共线，删点代价是否相同 | 441 类含四个共线三元组的并集中，6 类只须删两点，435 类须删四点 | [789 类并集的完整核验](walk/README.md) |
-| 连续边长上的保证 | 对每个整数 $81\le n\le120$，都有 $D(n)/n\ge214/115$。这个范围内最低比值出现在 115 阶 | [逐阶表](data/band/index.csv) · [40 份坐标](data/band/) |
+| 连续边长上的保证 | 对每个整数 $81\le n\le120$，都有 $D(n)/n\ge54/29$。这个范围内最低构造比例出现在 116 阶 | [逐阶表](data/band/index.csv) · [40 份坐标](data/band/) |
 | 固定部分点的代价 | 112 阶一个 200 点核心有 162 种达到 210 点的补法，按方阵对称合并为 45 类 | [计数](completion/expected/counts.csv) · [其他固定核心](fixed/) |
 | 允许中途少一个点的作用 | 11 阶同一起点，保持至少 20 点时最短要 84 步，放宽到至少 19 点只需 10 步 | [两条路径](paths/example11.json) · [独立验证](paths/check.py) |
-| 多个规模的尝试 | 2,024 次完整试验，516 个不同边长。另附边长 984,453 和 1,000,000 的显式构造程序 | [试验汇总](survey/best.csv) · [大规模例子](large/check.py) |
+| 多个规模的尝试 | 早期调查共 2,024 次完整试验，516 个不同边长。另附 10 至 1,000,000 阶的公式参数和坐标生成器 | [历史试验](survey/best.csv) · [公式复算](large/README.md) |
 
 ## 公开范围 · Scope
 
