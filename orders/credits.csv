@@ -17,11 +17,11 @@ n,k,baseline,delta,credit,school_k,followup_k,relay_k,expanded_k,representative,
 100,192,188,4,教师与AI后续计算,188,192,182,188,band,30,band,band
 101,192,188,4,教师与AI后续计算,184,192,,,band,1543,band,band
 102,194,188,6,教师与AI后续计算,184,194,,,band,1333,band,band
-103,194,188,6,教师与AI后续计算,188,194,,,band,1544,band,band
+103,196,188,8,教师与AI后续计算,188,196,,,band,1544,band,band
 104,196,188,8,教师与AI后续计算,192,196,,,band,1128,band,band
 105,200,188,12,教师与AI后续计算,188,200,,,band,1545,band,band
 106,200,188,12,教师与AI后续计算,192,200,,,band,1335,band,band
-107,200,188,12,教师与AI后续计算,192,200,,,band,1546,band,band
+107,202,188,14,教师与AI后续计算,192,202,,,band,1546,band,band
 108,204,188,16,教师与AI后续计算,196,204,196,,band,1336,band,band
 109,204,192,12,教师与AI后续计算,196,204,,,band,1547,band,band
 110,208,196,12,教师与AI后续计算,200,208,,,band,1337,band,band

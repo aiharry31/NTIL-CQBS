@@ -1,0 +1,3 @@
+host,d,all,individual_at_least_d_minus_one,best_F,new_sets,masks,max_boards,minF_at_best,maxF_at_best,no_other_site,extras,even_with_return,unique_D4,one_per_floor
+H,10,5178066751,187183182,23,16,16,17,9,15,15,2,2,17,323629171
+J,10,5178066751,183928964,24,18,19,19,10,18,19,0,0,19,272529829

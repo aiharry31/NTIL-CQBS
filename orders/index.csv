@@ -62,11 +62,11 @@ n,k,baseline,delta,stored_k,survey_k,change_from_survey,method,base_needed,trial
 100,192,188,4,188,188,4,band,,,rot4
 101,192,188,4,,184,8,band,,,none
 102,194,188,6,,184,10,band,,,rot2
-103,194,188,6,,188,6,band,,,none
+103,196,188,8,,188,8,band,,,rot4
 104,196,188,8,188,192,4,band,,,rot4
 105,200,188,12,,188,12,band,,,rot4
 106,200,188,12,,192,8,band,,,rot4
-107,200,188,12,,192,8,band,,,rot4
+107,202,188,14,,192,10,band,,,rot2
 108,204,188,16,,196,8,band,,,rot4
 109,204,192,12,,196,8,band,,,none
 110,208,196,12,,200,8,band,,,rot4

@@ -21,6 +21,14 @@ cmp "$tmp/witnesses.svg" docs/witnesses.svg
 if [ "${1:-}" = "--full" ]; then
     python3 -I -B orders/index.py
     python3 -I -B orders/credits.py
+    python3 -I -B orders/eight/check.py
+    python3 -I -B orders/gallery.py
+    python3 -I -B orders/transfer.py
+    python3 -I -B orders/latest.py
+    python3 -I -B orders/cover.py
+    python3 -I -B walk/paired/check.py
+    python3 -I -B fixed/groups/check.py
+    python3 -I -B fixed/overlap/check.py --sample
     python3 -I -B large/range_table.py
     python3 -I -B survey/check.py
     python3 -I -B walk/check.py

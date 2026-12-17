@@ -176,7 +176,7 @@ def band():
         ratios.append(Fraction(k,n))
     require(min(ratios)==Fraction(54,29) and improved==36,'interval')
     require([n for n,r in enumerate(ratios,81) if r==min(ratios)] == [116], 'minimum')
-    require([int(entries[n-81]['k']) for n in (105,115,117)] == [200,216,220], 'new witnesses')
+    require([int(entries[n-81]['k']) for n in (103,105,107,115,117)] == [196,200,202,216,220], 'new witnesses')
     print('Band:', len(entries),'boards,',triples,'triples, min k/n',min(ratios),'above snapshot',improved)
 
 

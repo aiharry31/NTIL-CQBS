@@ -1,5 +1,12 @@
 # Research snapshots
 
+## 2026-12-17 · 420 consecutive sizes and the 46C update
+
+- [新表](orders/latest.csv)覆盖 1,067 个边长，其中 1,015 个超过存档目录有效下界。保留[旧表](orders/README.md)、校内原版成绩和后续程序的输入来源。补充[点图浏览与导出](orders/updates.md)。
+- [103 阶 196 点](data/band/103.txt)、[107 阶 202 点](data/band/107.txt)与同批六份结果可按种子重放。121 至 160 阶全部超过目录基准。追加空盘搜索得到 [136 阶 252 点](orders/recent/136_252_463136.txt)与 [160 阶 292 点](orders/recent/160_292_463160.txt)。
+- 公开[区间证书](orders/cover.csv)、[逐步补点记录](orders/recent/steps.csv)与[窗口复核程序](orders/transfer.py)。81 至 500 阶全部严格超过 $1.70n$，其中 374 个边长超过存档基准。
+- 新增[百阶的局部限制与两组配对试验](docs/local.md)。百阶构造下界仍为 192。
+
 ## 2026-12-17 · 220 points on the 117 × 117 grid
 
 - [117 阶新图](data/band/117.txt)由教师发起、AI 运行的空盘搜索得到，保留[原 218 点图](orders/earlier.csv)和[命中记录](orders/hits.csv)。校内原版的 215 点与后续搜索分别记录。共线三元组为 0，共检查 1,750,540 组。

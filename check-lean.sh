@@ -5,7 +5,7 @@ lean=${LEAN:-lean}
 "$lean" --version
 out=$(mktemp -d)
 trap 'rm -rf "$out"' EXIT
-for file in lean/S0*.lean lean/T*.lean lean/E.lean lean/N112.lean example24/Example.lean; do
+for file in lean/S0*.lean lean/T*.lean lean/E.lean lean/N112.lean example24/Example.lean orders/eight/Grid*.lean orders/recent/Grid*.lean; do
     echo "$file"
     "$lean" -j1 "$file" > "$out/report"
     cat "$out/report"

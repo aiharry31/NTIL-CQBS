@@ -17,7 +17,7 @@ Two students obtained the 186-point configuration before the teacher joined the 
 | S01、S02 | 教师发起，AI 辅助实现与运行。两个空盘搜索均未直接运行学生程序或用学生坐标初始化 |
 | N112 | 112 阶的 210 点见证。完整旋转组与对角点对混合搜索，随后做精确补点 |
 
-[81–120 阶](../data/band/index.csv) 中 81 和 82 阶沿用 Harrison Green 的 80 阶图扩边。101 至 103 阶使用 E 或其 188 点核心。105、115 和 117 阶改用后续空盘搜索结果，标记为 search。[命中表](../orders/hits.csv)记录对应种子与步数。其他行按复制、扩大边界、裁窗和扩充标注。同一母图可能给出多个边长的结果。历史调查涉及的公开构造另见 [目录署名表](../survey/catalogue-credits.csv)。
+[81–120 阶](../data/band/index.csv) 中 81 和 82 阶沿用 Harrison Green 的 80 阶图扩边。101、102 阶使用 E 或其 188 点核心。103、105、107、115 和 117 阶改用后续空盘搜索结果，标记为 search。[命中表](../orders/hits.csv)记录对应种子与步数。其他行按复制、扩大边界、裁窗和扩充标注。同一母图可能给出多个边长的结果。历史调查涉及的公开构造另见 [目录署名表](../survey/catalogue-credits.csv)。
 
 [合并索引](../orders/README.md)将旧调查、连续构造、小规模实验、增删点和裁窗分列来源。[母图清单](../orders/bases.csv)给出外部坐标来源与规范化文本哈希，原作者见[目录署名表](../survey/catalogue-credits.csv)。[素数参数](../large/README.md)来自教师发起的后续计算，采用公开的模双曲线构造配合边界补点和裁剪。此前调查中校内程序的作用见[原版程序对照](../orders/school.csv)。
 
@@ -39,6 +39,12 @@ Two students obtained the 186-point configuration before the teacher joined the 
 - [历史试验表](../survey/trials.csv) 的 trial 是本批次的行号。k 为本次结果，effective 为当时目录含推算方式的下界，stored 表示是否有同阶直接收录项。delta 为前两者之差。program 标为 student-cpp 的运行直接使用校内程序，school-cpp-expanded 是另行扩展的版本。start 区分空盘、目录图、前一次试验和其他派生输入。并列时 [代表表](../survey/best.csv) 只选一项。[分块坐标](../survey/boards/) 每行是 trial、边长、点数及连续坐标对。sha256 指向还原后的 TXT。
 - [目录比较](../data/band/catalogue.json) 用 2026-12-16 11:15 UTC 留存的 [Prellberg 目录](https://thomasprellberg.github.io/ntil/) 数值片段。12 月 15 日调查的目录快照与其原始 SHA-256 相同。结果仅与这些历史数值比较。请勿据此推断当前排名。
 - 大规模裁剪的数学背景参见 [Kovács、Nagy、Szabó 的构造 2.7 与定理 2.8](https://arxiv.org/pdf/2508.07632#page=7)。[大规模检查程序](../large/check.py) 独立生成两个实例。
+
+## 后续逐阶归属
+
+[新表](../orders/latest.csv)记录每阶所选图的取得方式，另列原程序的同阶点数、母图边长、源程序和试验号。并列看 matches，重用早期成果要沿母图追溯。例如 477 阶的 812 点沿用校内原版第 1739 次试验得到的 475 阶图。174 阶的补点从 172 阶公开图开始。公开图来源见[逐图摘要和链接](../orders/transfer-bases.csv)及[原作者表](../survey/catalogue-credits.csv)。
+
+[后续空盘程序](../orders/eight/)由教师发起，AI 辅助编写和运行。121 至 160 阶沿用算法，按棋盘扩大内部表容量。[配对试验](../walk/paired/)比较同一套后续程序的两种评分。上述计算均未使用学生源码。百阶 E 的发现者和校内程序的个人分工仍待核实。
 
 ## 引用与复核
 

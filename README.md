@@ -1,6 +1,6 @@
 # NTIL-CQBS · 三点不共线
 
-[逐阶贡献 · Who did what](orders/credits.csv) · [逐阶总表 · 1,108 sizes](orders/index.csv) · [超过存档基准的 971 项](orders/improved.csv) · [24 项同阶对照与坐标](orders/README.md) · [百万阶公式与导出](large/README.md)
+[最新点数与贡献 · 1,067 个边长](orders/latest.csv) · [本轮结果与点图导出](orders/updates.md) · [连续区间证书](orders/cover.csv) · [百阶局部限制](docs/local.md) · [历史归档](orders/README.md) · [百万阶公式](large/README.md)
 
 **How many points can we place on a 100 × 100 integer grid if no line may contain three?**
 
@@ -10,15 +10,24 @@ $$192 \leq D(100) \leq 200.$$
 
 ## 其他阶数 · Beyond the 100 × 100 grid
 
-**117 阶从 218 点提高到 220 点。** 校内原版在该阶得到 215 点。教师与 AI 后续从空盘出发，在第 14,443,205 步找到 220 点图。 对每个整数 $81\le n\le120$，现在都有 $D(n)/n\ge54/29$。最低构造比例出现在 116 阶。
+**121 至 160 阶，40 个边长全部超过存档的目录有效下界。** 136 阶达到 252 点，160 阶达到 292 点。两张图都由教师与 AI 的后续程序从空盘得到。对 81 至 164 阶的每个整数边长，已有构造严格超过 $1.8n$ 点。把范围扩大到 81 至 500 阶，仍能保证 $D(n) / n \ge 812/477 > 1.70$。[只用 58 张图就能核查后一个严格不等式](orders/cover.csv)。
 
 | 阶数 | 历史有效下界 | 本项目构造 | 比基准多 | 达到该点数的路线 | 证据 |
 |---:|---:|---:|---:|---|---|
+| 103 | 188 | 196 | 8 | 教师与 AI 空盘搜索，原连续表为 194 点 | [坐标](data/band/103.txt) |
 | 105 | 188 | 200 | 12 | 教师与 AI 空盘搜索 | [坐标](data/band/105.txt) |
+| 107 | 188 | 202 | 14 | 教师与 AI 空盘搜索，原连续表为 200 点 | [坐标](data/band/107.txt) |
 | 112 | 204 | 210 | 6 | 教师与 AI 搜索、补点 | [坐标](data/band/112.txt) |
 | 115 | 204 | 216 | 12 | 教师与 AI 空盘搜索 | [坐标](data/band/115.txt) |
 | 117 | 210 | 220 | 10 | 教师与 AI 空盘搜索 | [坐标](data/band/117.txt) |
-| 126 | 225 | 228 | 3 | 校内原版空盘搜索 | [坐标](orders/boards/126.txt) |
+| 124 | 224 | 228 | 4 | 教师与 AI 空盘搜索 | [坐标](orders/recent/124_228_461124.txt) |
+| 126 | 225 | 232 | 7 | 校内原版先得 [228 点](orders/boards/126.txt)，后续另从空盘得 232 点 | [坐标](orders/recent/126_232_461126.txt) |
+| 127 | 228 | 232 | 4 | 校内原版与教师侧程序分别达到 | [后续坐标](orders/recent/127_232_461127.txt) |
+| 128 | 232 | 236 | 4 | 教师与 AI 空盘搜索 | [坐标](orders/recent/128_236_461128.txt) |
+| 136 | 248 | 252 | 4 | 教师与 AI 空盘搜索 | [坐标](orders/recent/136_252_463136.txt) |
+| 159 | 284 | 290 | 6 | 教师与 AI 空盘搜索 | [坐标](orders/recent/159_290_462159.txt) |
+| 160 | 288 | 292 | 4 | 先沿用 159 阶的 290 点，后从空盘得 292 点 | [坐标](orders/recent/160_292_463160.txt) |
+| 174 | 312 | 313 | 1 | 教师与 AI 将公开图扩边后撤一补二 | [坐标](orders/recent/edit-174.txt) |
 | 404 | 633 | 700 | 67 | 教师与 AI 空盘搜索 | [坐标](orders/boards/404.txt) |
 | 500 | 856 | 872 | 16 | 校内原版从公开图起步 | [坐标](orders/boards/500.txt) |
 | 604 | 896 | 1,024 | 128 | 教师与 AI 空盘搜索 | [坐标](orders/boards/604.txt) |
@@ -28,7 +37,7 @@ $$192 \leq D(100) \leq 200.$$
 | 32,000 | 52,907 | 52,971 | 64 | 教师与 AI 处理公开图 | [增删表](survey/edits/32000.json) |
 | 1,000,000 | 1,499,934 | 1,499,958 | 24 | 教师与 AI 按公开构造裁剪 | [公式与程序](large/README.md) |
 
-对照采用 2026 年 12 月 15 日留存的 [Prellberg 目录](https://thomasprellberg.github.io/ntil/)，含目录推算值。以上均为构造下界。[逐阶合并表](orders/README.md)覆盖的 1,108 个边长中，971 个超过当时基准。同一母图可用于多个边长，百万阶公式另列。
+[最新表](orders/latest.csv)覆盖 81 至 32,000 阶中的 1,067 个不同边长，1,015 个超过存档的 [Prellberg 目录](https://thomasprellberg.github.io/ntil/)有效下界，含 33 个有同阶目录原图的边长。若单独看 81 至 500 阶，374 个超过，46 个持平。比较包含目录按规则推得的数值。同一张图可以用于多个边长。所有点数都是构造下界，未主张当前排名或全局最优。百万阶公式另计。
 
 ## 项目简介与各方贡献 · Who did what
 
@@ -44,28 +53,27 @@ $$192 \leq D(100) \leq 200.$$
 
 Two students obtained C before the teacher joined. The teacher initiated follow-up studies. AI tools implemented and ran the two 192-point searches from empty grids. The students’ exploration informed the work. Neither run used student code or started from student coordinates.
 
-### 其他 970 个阶数，哪些用到了校内原版程序？
+### 其他阶数分别是谁做的？
 
-**校内原版在 302 个阶数上超过历史基准。其中 262 个仍达到本表最高点数，另外 40 个又有更高的构造。** 这里按程序和起始图追溯。教师发起跨阶实验，AI 负责安排和运行计算，包括原样编译、运行学生一侧提供的 C++ 程序。个人编程分工仍待核实。两名学生早先取得的百阶 186 点单独记载。
+**校内原版程序在 302 个边长上超过历史基准，其中 153 个仍达到最新表的点数，另 149 个后来有了更高的构造。** 教师发起跨阶计算，AI 编排并运行试验，包括原样编译运行校内提供的 C++ 程序。结果按程序和输入来源归类。学生提供的程序成果与教师侧另写程序的成果分别记录。校内成员个人编程分工仍待确认。
 
-从 [971 项改进](orders/improved.csv)中扣除百阶，每个边长只计一次。下表按能达到本表点数的路线归类。并列指点数相同，坐标可以不同。
+从 1,015 个超过基准的边长中单列百阶，下表将其余 **1,014** 个边长各计一次。并列表示点数相同，坐标可以不同。
 
-| 达到本表点数的路线 | 边长数 | 例子 |
+| 达到最新点数的路线 | 边长数 | 例子与归属 |
 |---|---:|---|
-| 现有记录中仅校内原版达到 | 194 | 126 阶从空盘得到 228 点，500 阶从公开图起步得到 872 点 |
-| 校内原版、教师侧另写的程序分别达到 | 68 | 121 阶各得 222 点，132 阶各得 236 点 |
-| 原版先构造，教师侧程序接着提高 | 2 | 256 阶由 452 增至 453 点，353 阶由 612 增至 613 点 |
-| 教师侧扩充校内程序后接力 | 4 | 512、755、844、1,000 阶。保留原程序贡献，另列扩容和接续工作 |
-| 教师与 AI 的后续搜索和构造 | 141 | 104 阶原版得 192 点，后续程序另从空盘得到 196 点。404 阶原版得 696 点，后续程序得 700 点 |
-| 教师与 AI 批量增删、裁剪公开母图 | 561 | 154 个边长用增删点，407 个边长用裁窗。原图归[目录中的贡献者](survey/catalogue-credits.csv) |
+| 现有记录中仅校内原版达到 | 123 | 163 阶 296 点，500 阶 872 点 |
+| 校内原版、教师侧程序分别达到 | 30 | 127 阶两边各得 232 点 |
+| 校内原版与教师侧接力 | 1 | 256 阶从 452 点增至 453 点 |
+| 校内程序扩容版接力 | 4 | 512、755、844、1,000 阶。保留原程序和接续工作的贡献 |
+| 教师与 AI 后续搜索和构造 | 164 | 原归档选用 128 项，本轮新空盘搜索选用 36 项 |
+| 沿用小图、裁窗和局部补点 | 131 | 分别为 73、37、21 项。477 阶的 812 点直接沿用校内原版的 475 阶图。412 阶在原版 712 点上补至 714 点 |
+| 教师与 AI 批量处理公开母图 | 561 | 原归档的 154 项增删和 407 项裁窗，保留[原图署名](survey/catalogue-credits.csv) |
 
-561 项按[增删表](orders/edits.csv)和[裁窗表](orders/windows.csv)计数。141 项中也有利用既有点集的搜索，例如 16,000 和 32,000 阶以公开图起步，101–103 阶用到 E 或它的核心。
+[最新贡献表](orders/latest.csv)的 school_k 列出原版在该阶单独达到的点数，parent_credit 和 parent_trial 追溯所用母图。原版参与跨阶构造的贡献也保留在这些列中。旧归档的 [971 项来源](orders/credits.csv)、[原版逐阶成绩](orders/school.csv)及[历次试验](survey/trials.csv)可供前后对照。
 
-[逐阶查贡献与试验编号](orders/credits.csv) · [按来源查阶数、接力过程和 24 项同阶对照](orders/README.md) · [早期原版程序统计](orders/school.csv)
+Across the 1,014 above-baseline sizes other than 100, the unmodified school program attained the selected score at 153 sizes, including 30 ties. The table separates direct results from handoffs and reused boards. For instance, the bound at size 477 uses the school program’s 812-point board at size 475 unchanged.
 
 [百万阶公式表](large/README.md)由教师发起、AI 基于公开数学构造编程计算，未调用校内原版。超过历史基准的 970,840 个边长与上表有重叠，分开统计。
-
-Of the 970 improvements outside size 100, the unmodified school program reached the listed score at 262 sizes, including 68 ties with separately implemented searches. Two more scores used a handoff from the original program and four used an expanded version. The remaining 702 came from teacher-led, AI-assisted computations, including 561 edits or crops of credited public boards.
 
 ## 百阶图的共线检查
 
@@ -98,9 +106,10 @@ python3 -I -B verify.py
 |---|---|---|
 | 百阶探索从哪里开始 | 学生的 186 点、另一份校内 188 点和收到的 190 点分别留证。后续独立计算得到 T01–T05 和 S01、S02 | [原始方位的匿名坐标](data/featured/) |
 | 百阶能构造多少种图 | 按方阵八种对称去重，已给出 14,216 类 190 点、116 类 191 点、2 类 192 点。共 14,334 类 | [重建整组数据](family/) |
-| 188 点核心还能怎样移动 | 从 3,174 个起点出发，每步最多换六组，恰好可达 3,237 类。E 对应的 H 和 J 即使每步允许换十组，也只能互换 | [邻域复核](walk/neighbours.md) |
+| 188 点核心还能怎样移动 | 从 3,174 个起点出发，每步最多换六组，恰好可达 3,237 类。E 对应的 H 和 J 在[至多换十一整组](docs/local.md)时只能互换 | [邻域复核](walk/neighbours.md) |
 | 换一种对称要求能否多补点 | 27 种不同删法中，半转对称比四分之一转对称多补 4 点的有 1 种，多补 2 点的有 9 种，另 17 种相同 | [逐项补法](walk/refill.csv) |
 | 怎样选择要删的组 | 从相同的 27 个起点调整删法。优先看能同时补几组，比优先看有几组可选，22 次补得更多、5 次相同 | [方法与实例](walk/neighbours.md) · [配对数据](walk/moves.csv) |
+| 改动百阶图能否再多放一点 | 要提高 E、S01、S02，分别至少要失去 15、14、13 个原点。另有 1,152 次配对试验比较选点方法 | [条件与验证范围](docs/local.md) |
 | 24 次抽样找到了多少张 188 点图 | 4 次成功，得到 5 类，全部在已有图集中。每个空位至少被两条直线阻挡 | [抽样记录与核验](sampling/README.md) |
 | 同样四组共线，删点代价是否相同 | 441 类含四个共线三元组的并集中，6 类只须删两点，435 类须删四点 | [789 类并集的完整核验](walk/README.md) |
 | 连续边长上的保证 | 对每个整数 $81\le n\le120$，都有 $D(n)/n\ge54/29$。这个范围内最低构造比例出现在 116 阶 | [逐阶表](data/band/index.csv) · [40 份坐标](data/band/) |
