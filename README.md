@@ -1,6 +1,6 @@
 # NTIL-CQBS · 三点不共线
 
-[最新点数与贡献 · 1,067 个边长](orders/latest.csv) · [本轮结果与点图导出](orders/updates.md) · [连续区间证书](orders/cover.csv) · [百阶局部限制](docs/local.md) · [历史归档](orders/README.md) · [百万阶公式](large/README.md)
+[最新 11 个边长的增补](orders/span/README.md) · [46C 点数与贡献 · 1,067 个边长](orders/latest.csv) · [本轮结果与点图导出](orders/updates.md) · [连续区间证书](orders/cover.csv) · [百阶局部限制](docs/local.md) · [历史归档](orders/README.md) · [百万阶公式](large/README.md)
 
 **How many points can we place on a 100 × 100 integer grid if no line may contain three?**
 
@@ -9,6 +9,12 @@ We exhibit two disjoint sets of 192 points. Each is invariant under a quarter-tu
 $$192 \leq D(100) \leq 200.$$
 
 ## 其他阶数 · Beyond the 100 × 100 grid
+
+**12 月 17 日追加结果**　[11 个边长的空盘对照](orders/span/README.md)中，164、165 阶各达 300 点，184 阶达 332 点，188 阶达 340 点，192 阶达 348 点。这五项均来自教师与 AI 的独立搜索。176 阶本轮得到 316 点，仍采用校内原版的 318 点。连续严格超过 $1.8n$ 的范围延伸至 **81 至 166 阶**。
+
+把这 11 项与 46C 按同阶取高，1,067 个边长中有 **1,019 个超过存档基准**。其中目录有同阶原图的为 36 个。原版在 302 个边长上超过历史基准，其中 152 个仍达到合并点数，含 30 个双方分别达到的边长。和下方 46C 分类相比，184 阶由仅原版达到转为教师侧后续提高，另有四个边长首次超过基准。
+
+### 46C 阶段结果
 
 **121 至 160 阶，40 个边长全部超过存档的目录有效下界。** 136 阶达到 252 点，160 阶达到 292 点。两张图都由教师与 AI 的后续程序从空盘得到。对 81 至 164 阶的每个整数边长，已有构造严格超过 $1.8n$ 点。把范围扩大到 81 至 500 阶，仍能保证 $D(n) / n \ge 812/477 > 1.70$。[只用 58 张图就能核查后一个严格不等式](orders/cover.csv)。
 
@@ -37,7 +43,7 @@ $$192 \leq D(100) \leq 200.$$
 | 32,000 | 52,907 | 52,971 | 64 | 教师与 AI 处理公开图 | [增删表](survey/edits/32000.json) |
 | 1,000,000 | 1,499,934 | 1,499,958 | 24 | 教师与 AI 按公开构造裁剪 | [公式与程序](large/README.md) |
 
-[最新表](orders/latest.csv)覆盖 81 至 32,000 阶中的 1,067 个不同边长，1,015 个超过存档的 [Prellberg 目录](https://thomasprellberg.github.io/ntil/)有效下界，含 33 个有同阶目录原图的边长。若单独看 81 至 500 阶，374 个超过，46 个持平。比较包含目录按规则推得的数值。同一张图可以用于多个边长。所有点数都是构造下界，未主张当前排名或全局最优。百万阶公式另计。
+[46C 表](orders/latest.csv)覆盖 81 至 32,000 阶中的 1,067 个不同边长，1,015 个超过存档的 [Prellberg 目录](https://thomasprellberg.github.io/ntil/)有效下界，含 33 个有同阶目录原图的边长。若单独看 81 至 500 阶，374 个超过，46 个持平。比较包含目录按规则推得的数值。同一张图可以用于多个边长。所有点数都是构造下界，未主张当前排名或全局最优。百万阶公式另计。
 
 ## 项目简介与各方贡献 · Who did what
 
@@ -53,13 +59,13 @@ $$192 \leq D(100) \leq 200.$$
 
 Two students obtained C before the teacher joined. The teacher initiated follow-up studies. AI tools implemented and ran the two 192-point searches from empty grids. The students’ exploration informed the work. Neither run used student code or started from student coordinates.
 
-### 其他阶数分别是谁做的？
+### 46C 的其他阶数分别是谁做的？
 
-**校内原版程序在 302 个边长上超过历史基准，其中 153 个仍达到最新表的点数，另 149 个后来有了更高的构造。** 教师发起跨阶计算，AI 编排并运行试验，包括原样编译运行校内提供的 C++ 程序。结果按程序和输入来源归类。学生提供的程序成果与教师侧另写程序的成果分别记录。校内成员个人编程分工仍待确认。
+**校内原版程序在 302 个边长上超过历史基准，其中 153 个仍达到 46C 表的点数，另 149 个后来有了更高的构造。** 教师发起跨阶计算，AI 编排并运行试验，包括原样编译运行校内提供的 C++ 程序。结果按程序和输入来源归类。学生提供的程序成果与教师侧另写程序的成果分别记录。校内成员个人编程分工仍待确认。
 
 从 1,015 个超过基准的边长中单列百阶，下表将其余 **1,014** 个边长各计一次。并列表示点数相同，坐标可以不同。
 
-| 达到最新点数的路线 | 边长数 | 例子与归属 |
+| 达到 46C 点数的路线 | 边长数 | 例子与归属 |
 |---|---:|---|
 | 现有记录中仅校内原版达到 | 123 | 163 阶 296 点，500 阶 872 点 |
 | 校内原版、教师侧程序分别达到 | 30 | 127 阶两边各得 232 点 |
@@ -69,9 +75,9 @@ Two students obtained C before the teacher joined. The teacher initiated follow-
 | 沿用小图、裁窗和局部补点 | 131 | 分别为 73、37、21 项。477 阶的 812 点直接沿用校内原版的 475 阶图。412 阶在原版 712 点上补至 714 点 |
 | 教师与 AI 批量处理公开母图 | 561 | 原归档的 154 项增删和 407 项裁窗，保留[原图署名](survey/catalogue-credits.csv) |
 
-[最新贡献表](orders/latest.csv)的 school_k 列出原版在该阶单独达到的点数，parent_credit 和 parent_trial 追溯所用母图。原版参与跨阶构造的贡献也保留在这些列中。旧归档的 [971 项来源](orders/credits.csv)、[原版逐阶成绩](orders/school.csv)及[历次试验](survey/trials.csv)可供前后对照。
+[46C 贡献表](orders/latest.csv)的 school_k 列出原版在该阶单独达到的点数，parent_credit 和 parent_trial 追溯所用母图。原版参与跨阶构造的贡献也保留在这些列中。旧归档的 [971 项来源](orders/credits.csv)、[原版逐阶成绩](orders/school.csv)及[历次试验](survey/trials.csv)可供前后对照。
 
-Across the 1,014 above-baseline sizes other than 100, the unmodified school program attained the selected score at 153 sizes, including 30 ties. The table separates direct results from handoffs and reused boards. For instance, the bound at size 477 uses the school program’s 812-point board at size 475 unchanged.
+Across the 1,014 above-baseline sizes other than 100, the unmodified school program attained the selected 46C score at 153 sizes, including 30 ties. The table separates direct results from handoffs and reused boards. For instance, the bound at size 477 uses the school program’s 812-point board at size 475 unchanged.
 
 [百万阶公式表](large/README.md)由教师发起、AI 基于公开数学构造编程计算，未调用校内原版。超过历史基准的 970,840 个边长与上表有重叠，分开统计。
 

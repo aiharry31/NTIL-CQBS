@@ -1,6 +1,6 @@
 # 逐阶新结果与验证方法
 
-[首页](../README.md) · [当前总表](latest.csv) · [连续区间](cover.csv) · [原归档与贡献](README.md) · [所有空盘种子与参数](recent/runs.csv)
+[首页](../README.md) · [11 个边长的增补](span/README.md) · [46C 阶段表](latest.csv) · [连续区间](cover.csv) · [原归档与贡献](README.md) · [所有空盘种子与参数](recent/runs.csv)
 
 2026 年 12 月 17 日第 46C 批。表中每个边长只取一次。统计基于本项目留存的 [Prellberg 目录](https://thomasprellberg.github.io/ntil/)有效下界，含目录根据其他阶数推出的下界。81 至 500 阶的比较值与当天北京时间 07:59 留存的版本逐项相符。这些计数不代表世界纪录或目录已收录项目结果。
 

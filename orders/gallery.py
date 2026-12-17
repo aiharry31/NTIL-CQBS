@@ -45,12 +45,22 @@ def stored_boards():
             yield n, list(zip(values[::2],values[1::2]))
 
 
-def package(folder, records, archived):
+def package(folder, records, archived, supplement=False):
     replacements = {}
     if not archived:
         from latest import merge
         data, replacements = merge(folder)
         current = {row['n']: row for row in data}
+    if supplement:
+        for n,entry in lookup(HERE/'span/comparison.csv').items():
+            assert current[n]['k']==int(entry['batch46'])
+            if int(entry['gain'])>0:
+                size,pts = read_board(HERE/f'span/{n}.txt')
+                assert size==n and len(pts)==int(entry['kept'])
+                assert sha((HERE/f'span/{n}.txt').read_text())==entry['sha256']
+                replacements[n] = sorted(pts)
+                current[n].update(k=len(pts),credit='教师与AI追加空盘搜索',origin='',
+                                  previous=int(entry['batch46']))
     archive = dict(stored_boards())
     changes = {'window':lookup(HERE/'windows.csv'), 'edit':lookup(HERE/'edits.csv')}
     cache, items, bases = {}, [], {}
@@ -96,7 +106,7 @@ def package(folder, records, archived):
             label = now['credit']
             if now['origin']:
                 label += f"（取自 {now['origin']} 阶，{now['parent_credit'] or '归档构造'}）"
-            r.update(k=k, source=label, previous=int(row['k']))
+            r.update(k=k, source=label, previous=now.get('previous',int(row['k'])))
         if row['section'] == 'main':
             r['xy'] = [a*n+b for a,b in pts]
         assert len(pts) == len(set(pts)) == k and all(0<=a<n and 0<=b<n for a,b in pts)
@@ -116,7 +126,9 @@ def package(folder, records, archived):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out',type=Path,help='new standalone HTML file')
-    parser.add_argument('--archive',action='store_true',help='show the earlier 1,067-board survey')
+    view = parser.add_mutually_exclusive_group()
+    view.add_argument('--span',action='store_true',help='include the eleven additional empty starts')
+    view.add_argument('--archive',action='store_true',help='show the earlier 1,067-board survey')
     group = parser.add_mutually_exclusive_group()
     group.add_argument('--bases',type=Path,help='local folder with the catalogue boards')
     group.add_argument('--fetch',action='store_true',help='fetch required public boards for this run')
@@ -148,7 +160,7 @@ def main():
                     (folder/f'{n}.rle').write_bytes(resp.read(2_000_000))
                 if n in required:
                     source(folder,n)
-        html = package(folder,data,args.archive)
+        html = package(folder,data,args.archive,args.span)
         with args.out.open('x',encoding='utf-8') as f:
             f.write(html)
 

@@ -20,6 +20,7 @@ sh check.sh --full
 | `python3 -I -B orders/gallery.py` | Rebuild the archived main and supplementary indexes. |
 | `python3 -I -B orders/transfer.py` | Check aggregate window counts and scores. Use the local bases option for full enumeration and local search. |
 | `python3 -I -B orders/latest.py` | Check empty starts and all intermediate local edits, scan new windows and rebuild the current scores. Catalogue-only ties require local originals for their coordinates. |
+| `python3 -I -B orders/span/check.py` | Check 11 additional boards and count the saved symmetry classes. |
 | `python3 -I -B orders/cover.py` | Rebuild the intervals covered by each selected witness with strict integer inequalities. |
 | `python3 -I -B walk/paired/check.py` | Reconstruct the small examples and the paired starts. Audit both sets of outcomes. |
 | `python3 -I -B fixed/groups/check.py` | Check zero-break cases and aggregate identities for 30 archived layers. |

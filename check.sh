@@ -26,6 +26,7 @@ if [ "${1:-}" = "--full" ]; then
     python3 -I -B orders/transfer.py
     python3 -I -B orders/latest.py
     python3 -I -B orders/cover.py
+    python3 -I -B orders/span/check.py
     python3 -I -B walk/paired/check.py
     python3 -I -B fixed/groups/check.py
     python3 -I -B fixed/overlap/check.py --sample

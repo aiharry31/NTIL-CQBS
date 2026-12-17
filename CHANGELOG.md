@@ -1,5 +1,10 @@
 # Research snapshots
 
+## 2026-12-17 · Eleven additional empty starts
+
+- [增补对照](orders/span/README.md)公开首批 11 个边长的所有终图。164、165、184、188、192 阶提高。保留 46C 原表及其贡献统计，点图生成器增加 `--span` 选项。
+- 增补 [132 阶 244 点的 Lean 证明](orders/recent/Grid132_244.lean)。
+
 ## 2026-12-17 · 420 consecutive sizes and the 46C update
 
 - [新表](orders/latest.csv)覆盖 1,067 个边长，其中 1,015 个超过存档目录有效下界。保留[旧表](orders/README.md)、校内原版成绩和后续程序的输入来源。补充[点图浏览与导出](orders/updates.md)。
