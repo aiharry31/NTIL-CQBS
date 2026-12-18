@@ -1,5 +1,11 @@
 # Research snapshots
 
+## 2026-12-18 · 362 points and a finite interval certificate
+
+- [362 points at n = 200](orders/range201/README.md). The same coordinates close the strict 1.8n bound through n = 201. Includes 71 witnesses with source credits, TXT, CSV and RLE for the endpoint, a Python verifier and a separate integer determinant check.
+- [Updated table](orders/batch53/current.csv) and [38 gains](orders/batch53/README.md). Retains both previous snapshots and the school program scores. Includes the final configurations of 282 runs, 72 paired comparisons, ten local edit paths and the `--current` gallery option.
+- [Replayable searches and fixed-core completions](orders/cycles/README.md), [rotation comparisons](orders/rotation/README.md), [100-grid pilot and core tests](walk/pilot/README.md) and [numerical interval summaries](docs/research.md). The verified 100-grid lower bound remains 192.
+
 ## 2026-12-17 · Eleven additional empty starts
 
 - [增补对照](orders/span/README.md)公开首批 11 个边长的所有终图。164、165、184、188、192 阶提高。保留 46C 原表及其贡献统计，点图生成器增加 `--span` 选项。

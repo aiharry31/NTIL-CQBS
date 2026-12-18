@@ -2,6 +2,12 @@
 
 [首页](../README.md) · [研究摘要](research.md) · [复算指南](verification.md)
 
+## 2 至 201 阶及后续计算
+
+[区间表](../orders/range201/cover.csv)逐张标注来源。27 张直接来自 Flammenkamp 集合、Thomas Prellberg、Mitchell Riley、Harrison Green 和 kiro_conic 等公开来源，另 44 张选自项目档案。172 阶 312 点曾作为校内原版运行的输出归档，但与 [kiro_conic 的公开图](https://rstation.ai/problems/no_three_in_line/papers/22) 逐点相同，因此按原作者标注。后来 172 阶的 [314 点](../orders/cycles/172/b100.txt) 来自独立空盘搜索。教师发起后续空盘搜索，AI 编写并运行程序。学生的百阶探索和对称性讨论提供启发。其他同学亦使用 AI 参与计算探索，不据此推定特定程序或某一阶的发现者。
+
+[当前表](../orders/batch53/current.csv)保留此前选图及校内原版的点数。161、162 阶独立空盘搜索得到同分图，旧表保留原来的跨阶来源。200 阶的原版成绩为 360，后续 Ray200 的 362 点由独立空盘运行取得。201 至 206 阶直接沿用同一图。各类来源和复核范围见[当前试验说明](../orders/batch53/README.md)。
+
 ## 贡献与公开范围
 
 Two students obtained the 186-point configuration before the teacher joined the verification effort. Other participants contributed code and examples. The teacher initiated follow-up experiments, with AI assistance in implementation, analysis, writing and verification. The public labels describe evidence and do not determine manuscript authorship.
@@ -42,7 +48,7 @@ Two students obtained the 186-point configuration before the teacher joined the 
 
 ## 后续逐阶归属
 
-[新表](../orders/latest.csv)记录每阶所选图的取得方式，另列原程序的同阶点数、母图边长、源程序和试验号。并列看 matches，重用早期成果要沿母图追溯。例如 477 阶的 812 点沿用校内原版第 1739 次试验得到的 475 阶图。174 阶的补点从 172 阶公开图开始。公开图来源见[逐图摘要和链接](../orders/transfer-bases.csv)及[原作者表](../survey/catalogue-credits.csv)。
+[46C 历史表](../orders/latest.csv)记录每阶所选图的取得方式，另列原程序的同阶点数、母图边长、源程序和试验号。并列看 matches，重用早期成果要沿母图追溯。例如 477 阶的 812 点沿用校内原版第 1739 次试验得到的 475 阶图。174 阶的补点从 172 阶公开图开始。公开图来源见[逐图摘要和链接](../orders/transfer-bases.csv)及[原作者表](../survey/catalogue-credits.csv)。
 
 [后续空盘程序](../orders/eight/)由教师发起，AI 辅助编写和运行。121 至 160 阶沿用算法，按棋盘扩大内部表容量。[配对试验](../walk/paired/)比较同一套后续程序的两种评分。上述计算均未使用学生源码。百阶 E 的发现者和校内程序的个人分工仍待核实。
 

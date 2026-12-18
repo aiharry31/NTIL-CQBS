@@ -1,6 +1,20 @@
 # NTIL-CQBS · 三点不共线
 
-[最新 11 个边长的增补](orders/span/README.md) · [46C 点数与贡献 · 1,067 个边长](orders/latest.csv) · [本轮结果与点图导出](orders/updates.md) · [连续区间证书](orders/cover.csv) · [百阶局部限制](docs/local.md) · [历史归档](orders/README.md) · [百万阶公式](large/README.md)
+[200 阶 362 点](orders/range201/points/200_362.txt) · [2 至 201 阶证明](orders/range201/README.md) · [1,067 阶点数与贡献](orders/batch53/current.csv) · [逐阶改进与点图下载](orders/batch53/README.md) · [研究摘要](docs/research.md) · [复核方法](docs/verification.md)
+
+## New results · 2026-12-18
+
+**We found [362 points on a 200 × 200 grid](orders/range201/README.md) with no three collinear.** The construction has half-turn symmetry. It consists of 90 complete quarter-turn orbits and one pair of opposite points. [TXT](orders/range201/points/200_362.txt) · [CSV](orders/range201/points/200_362.csv) · [RLE](orders/range201/points/200_362.rle) · [Replay the search](orders/cycles/README.md)
+
+Combining 27 configurations from the public catalogue with 44 from our project archive, we verified that
+
+$$D(n)>1.8n \qquad (2\le n\le 201,\ n\in\mathbb Z).$$
+
+Here $D(n)$ is the maximum number of points on an $n \times n$ integer grid with no three collinear. Each [row of the certificate](orders/range201/cover.csv) gives a configuration that works throughout an interval. The last one still fits at $n=201$, where $5\cdot362-9\cdot201=1$. The result covers this finite range only.
+
+Run `python3 -I -B orders/range201/check.py` from the repository root to verify all 71 configurations offline with Python 3.10+.
+
+## 100 × 100 · 百阶起点
 
 **How many points can we place on a 100 × 100 integer grid if no line may contain three?**
 
@@ -9,6 +23,28 @@ We exhibit two disjoint sets of 192 points. Each is invariant under a quarter-tu
 $$192 \leq D(100) \leq 200.$$
 
 ## 其他阶数 · Beyond the 100 × 100 grid
+
+**200 阶从 360 点提高到 362 点。** 教师发起、AI 编写并运行的 Ray200 程序从空盘出发，在第 1,596,974 步首次命中。逐一检验 7,840,920 组三点，均不共线。该图允许 180° 旋转，若保留完整的 90° 旋转组则为 360 点。[16 阶对照](orders/rotation/README.md)
+
+**每个整数边长 2 ≤ n ≤ 201 都可以严格超过 1.8n 点。** [71 张图及来源](orders/range201/README.md)覆盖 200 个边长，其中 27 张直接采用公开目录的构造，44 张选自项目档案。200 阶的 362 点放到 201 阶仍然够用。
+
+相对[上次发布](orders/span/README.md)，[38 个边长的选图点数提高](orders/batch53/README.md)，另有 161、162 阶的同分空盘图。1,067 个边长中，1,045 个高于存档目录的有效下界。除去百阶后，有同阶目录条目且高于有效下界的共 [40 个边长](orders/batch53/direct.csv)。这些数字基于固定的历史比较值，未主张当前排名或最优性。
+
+| 边长 | 校内原版 | 上版选图 | 当前坐标 | 取得方式 |
+|---:|---:|---:|---:|---|
+| 172 | 312 | 312 | [314](orders/batch53/boards/172.txt) | Free200 从空盘搜索 |
+| 176 | 318 | 318 | [320](orders/batch53/boards/176.txt) | Span200 从空盘搜索 |
+| 180 | 324 | 324 | [326](orders/batch53/boards/180.txt) | Ray200 从空盘搜索 |
+| 184 | 330 | 332 | [334](orders/batch53/boards/184.txt) | 从 185 阶裁窗 |
+| 196 | 352 | 352 | [355](orders/batch53/boards/196.txt) | 局部换点后从 197 阶裁窗 |
+| 200 | 360 | 360 | [362](orders/batch53/boards/200.txt) | Ray200 从空盘搜索 |
+
+**百阶的局部试验**　[四批共 197 类 188 点图](walk/pilot/README.md)均无法靠一次删去至多五点再补点来提高点数。此结论只对这组输入成立。百阶下界仍为 192。
+
+[282 次空盘搜索及终图](orders/batch53/README.md) · [172 与 200 阶的全部固定核心补法](orders/cycles/README.md) · [百阶补点与失败样本](walk/pilot/README.md) · [百万阶公式](large/README.md)
+
+<details>
+<summary>历史快照 · 12 月 17 日首批 11 个边长与 46C</summary>
 
 **12 月 17 日追加结果**　[11 个边长的空盘对照](orders/span/README.md)中，164、165 阶各达 300 点，184 阶达 332 点，188 阶达 340 点，192 阶达 348 点。这五项均来自教师与 AI 的独立搜索。176 阶本轮得到 316 点，仍采用校内原版的 318 点。连续严格超过 $1.8n$ 的范围延伸至 **81 至 166 阶**。
 
@@ -45,6 +81,8 @@ $$192 \leq D(100) \leq 200.$$
 
 [46C 表](orders/latest.csv)覆盖 81 至 32,000 阶中的 1,067 个不同边长，1,015 个超过存档的 [Prellberg 目录](https://thomasprellberg.github.io/ntil/)有效下界，含 33 个有同阶目录原图的边长。若单独看 81 至 500 阶，374 个超过，46 个持平。比较包含目录按规则推得的数值。同一张图可以用于多个边长。所有点数都是构造下界，未主张当前排名或全局最优。百万阶公式另计。
 
+</details>
+
 ## 项目简介与各方贡献 · Who did what
 
 这项研究从两名学生带来的 **186 点图** 开始。研究随后围绕两个问题展开。怎样独立核实每张图？如果一张图已经加不进一个点，换掉一部分旧点，能否走得更远？
@@ -52,12 +90,19 @@ $$192 \leq D(100) \leq 200.$$
 | 参与者 | 具体贡献 |
 |---|---|
 | 两名学生 | 在教师介入前合作得到 [186 点图 C](data/featured/C.txt)，探索旋转对称、随机搜索和局部换点。从公开的 184 点图 P 出发，一次保留的运行能在第 436,246 步重现 C。 |
-| 其他校内参与者 | 提供跨阶实验所用的校内原版 C++ 程序和构造材料。[校内 188 点图 A](data/featured/A.txt) 单独留证，个人分工仍待确认。 |
+| 其他同学 | 运用 AI 工具参与计算探索。校内还提供了跨阶实验所用的原版 C++ 程序和构造材料。[校内 188 点图 A](data/featured/A.txt) 单独留证，个人分工仍待确认。 |
 | 教师 | 转交 [190 点图 E](data/featured/E.txt)，其发现者待核。组织坐标复核与对外学术交流，发起后续空盘搜索、方法对照和局部替换实验。 |
 | AI 工具 | 编写和运行后续搜索与验证程序，协助分析和整理研究结果。教师侧得到 T01–T05 五类 190 点图和 S01、S02 两类 192 点图。两次 192 点搜索均从空盘开始。 |
 | 外部研究者 | kiro_conic 提供公开起点 [P](data/featured/P.txt)。Thomas Prellberg 公开了对照图 [B](data/featured/B.txt) 和构造目录。更多贡献见[来源与引用](docs/provenance.md)。 |
 
-Two students obtained C before the teacher joined. The teacher initiated follow-up studies. AI tools implemented and ran the two 192-point searches from empty grids. The students’ exploration informed the work. Neither run used student code or started from student coordinates.
+Two students obtained C before the teacher joined. Other students also used AI tools to explore computational approaches. The teacher initiated follow-up studies. AI tools implemented and ran the two 192-point searches from empty grids. The students’ exploration informed the work. Neither run used student code or started from student coordinates.
+
+### 当前逐阶贡献
+
+[逐阶表](orders/batch53/current.csv)的 `school_k` 记录校内原版单独达到的点数，`credit` 说明本版选图来源。原版在 302 个边长超过历史基准，其中 151 个仍达到本版选图点数，包括 30 个由双方分别达到的边长。另 151 个后来得到更高分。本轮 38 项提高中，23 项由教师侧后续程序在同阶从空盘得到，9 项扩边、4 项局部换点、2 项裁窗。每次扩边沿用母图贡献。
+
+<details>
+<summary>历史贡献统计 · 46C</summary>
 
 ### 46C 的其他阶数分别是谁做的？
 
@@ -80,6 +125,8 @@ Two students obtained C before the teacher joined. The teacher initiated follow-
 Across the 1,014 above-baseline sizes other than 100, the unmodified school program attained the selected 46C score at 153 sizes, including 30 ties. The table separates direct results from handoffs and reused boards. For instance, the bound at size 477 uses the school program’s 812-point board at size 475 unchanged.
 
 [百万阶公式表](large/README.md)由教师发起、AI 基于公开数学构造编程计算，未调用校内原版。超过历史基准的 970,840 个边长与上表有重叠，分开统计。
+
+</details>
 
 ## 百阶图的共线检查
 

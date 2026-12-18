@@ -1,0 +1,72 @@
+first,last,order,size,margin,board,sha256,credit,ref
+2,2,2,4,2,points/2_4.txt,b094b208e99efb7a75a55e1d4c7341b534aefb31c8584fbe239568f326bab04f,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+3,3,3,6,3,points/3_6.txt,da80f9b6daa4e85e21bf0998e5ac8334c862843de06a450e5ca02ba3216165a0,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+4,4,4,8,4,points/4_8.txt,bee3f9791a1371598198a0ec42f9c9cfff5367d42a8216634b3cdfe2740c418f,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+5,5,5,10,5,points/5_10.txt,228c5fe30cf573499d3a7334863689f4627c89342680c5c55c3631743cbcfdcb,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+6,6,6,12,6,points/6_12.txt,39b2ca1a6a3cb533e4dd7b9351c381d8385d9ad29fa8de7b55c598c7e29174a7,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+7,7,7,14,7,points/7_14.txt,d05393b9bd48c30e2a980e9052b35e78c74de18ac16cb6b79a6b5f117509cfdc,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+8,8,8,16,8,points/8_16.txt,723805f27fce190cfcc25ccd7899d89090b472c5286c9b3430e5d0066593dc46,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+9,9,9,18,9,points/9_18.txt,9d7c159db10049c12d350e7fa2d1597b2b911d817bc2488e50106b24b0e02ff7,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+10,11,10,20,1,points/10_20.txt,4eabc1b24a5c575ee1bc9f73c2a1e354756b3746d95b5f595caf6eb625717bef,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+12,13,12,24,3,points/12_24.txt,07b25159ad75ba447a7a5cd92a5f11ab1f4cc33d7d790ab5041f091c675636f7,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+14,15,14,28,5,points/14_28.txt,4ec01661ba4d6e990d7dc88fd93fb9296a8a0d5d21b7c531f9861c49e1aa8dd0,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+16,17,16,32,7,points/16_32.txt,6bd1da4c41cdae1164da8f8b46249a116a2e48b9ce2781f83eadb4cba48a456e,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+18,19,18,36,9,points/18_36.txt,e90376a8b22393b1f60f556c65321b97767cbce9fd34391dbfdf126e23cfd394,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+20,22,20,40,2,points/20_40.txt,5aab0fe41d09220abb1527d058b480a5d7080b3d6d6bbf0d78ee3233b2490141,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+23,25,23,46,5,points/23_46.txt,f105fae1407a60a65688f49d5896aa8c5c92ef2758d746020be086f1c7eb0e6f,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+26,28,26,52,8,points/26_52.txt,3996d9d48201ca3ca9a8f023825493d7cf66f3228c1a5be178ab85edd7fec3e4,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+29,32,29,58,2,points/29_58.txt,5b4249c9ffd7b1f74f578697fa42822e8c603351cd1d6c63bb3ce030f945a45f,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+33,36,33,66,6,points/33_66.txt,0c0688ca70b70e7c42d3e918357a4576a55c5b9d7ecfe5d5eedd545900383580,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+37,41,37,74,1,points/37_74.txt,b806f7e4366d7671d6c386932b34886d7da5cc25c779f720952dfd2cfa89d1da,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+42,46,42,84,6,points/42_84.txt,3da0b9e3d3831dcffaaa1c4cc83028d9c6b01dad2ea5c39052d4079a5778114e,Flammenkamp collection,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html
+47,52,47,94,2,points/47_94.txt,4bf0f30c9d08084b6626b3c044ed41716ae170fb35baf6034340cb19bea61451,Thomas Prellberg,https://oeis.org/A272651/a272651_15.txt
+53,58,53,106,8,points/53_106.txt,de0e9323bef1632f5cd1f528d0cd71ef325a3e771e0fd5073ca467988ab9dfa5,Thomas Prellberg,https://oeis.org/A272651/a272651_15.txt
+59,65,59,118,5,points/59_118.txt,fbe81f7219df0ebc01a23a546deda3983a615cfb8b550587b7f5bfff5e68eb1d,Thomas Prellberg,https://oeis.org/A272651/a272651_15.txt
+66,73,66,132,3,points/66_132.txt,ee6fad36d79827e6795700ba5861224131c5d67b35a1a567243976de45504720,Thomas Prellberg & Mitchell Riley,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html#f
+74,82,74,148,2,points/74_148.txt,7289b31b962a88d6efb02b7833ff027214181276e4782d6c660c8fac9c78b0eb,Thomas Prellberg,https://wwwhomes.uni-bielefeld.de/achim/no3in/readme.html#C
+83,88,80,160,8,points/80_160.txt,8fbbde1a853323aeb0b16eb45410e9bd291ae5c77774b30e68e71e90be1640e5,Harrison Green,https://thomasprellberg.github.io/ntil/
+89,93,89,169,8,points/89_169.txt,0459c016ac9d2eae39572eb10fef4c15415688d5e27b91a059fa53c0c4fec8f5,项目存档 · 项目留存构造,
+94,98,94,178,8,points/94_178.txt,ab110534ec7c708665e0bff39ed723328871270db4e1f7d549ddb91ca7416df7,项目存档 · 项目留存构造,
+99,104,99,188,4,points/99_188.txt,cb7bad806a3bf29abefac1b698027d70709b68679bb919f3dfb90d7f56d6db7b,项目存档 · 大棋盘裁窗,
+105,111,105,200,1,points/105_200.txt,d636329584c57dfb5f9985ed28559ca7649b92e21c680c84c8b1ff43dffdfc5d,项目存档 · 空盘搜索,
+112,116,112,210,6,points/112_210.txt,3092afd476a16a7510f05bed1a640b3066ca5afc71138b251f4fb124c291992d,项目存档 · 项目留存构造,
+117,122,117,220,2,points/117_220.txt,9826d14aa07d7c24357c83903cc34d6062483da5be9f56fb107194197ff2d12d,项目存档 · 空盘搜索,
+123,126,123,228,6,points/123_228.txt,31428b5d2b824334df5cea4fc06684078ef040e8d897b7fd09c95709e59c008f,项目存档 · 从空盘搜索,
+127,128,127,232,8,points/127_232.txt,9ffabf831538375e578c4293ac632c0234ee72ad7776e0556192612b02f292dd,项目存档 · 校内原版 C++,
+129,131,129,236,1,points/129_236.txt,c4fa62e7e2787f35040f6526fc1c13cdb3bd1f6b3c3dc173b468eea8127e180a,项目存档 · 从空盘搜索,
+132,135,132,244,5,points/132_244.txt,35e5e019a37a3c3537d21d76553fd76ff6435ae05904a4a2c0ab18bc5374afaf,项目存档 · 从空盘搜索,
+136,139,136,252,9,points/136_252.txt,1888b51bacd6a167d3d90c2eade92fcfcb672f837b4a3868b38a50a95347f1f6,项目存档 · 从空盘搜索,
+140,142,140,256,2,points/140_256.txt,523bb5aca232727b09087af1a3b99f27bc78c6232fb0876c84ad4bdaf439018e,项目存档 · 从空盘搜索,
+143,144,143,260,4,points/143_260.txt,4eb408a15b2db202c8208e87183d2d3b8ebd35c1a6ed656437818f555e66c9da,项目存档 · 从空盘搜索,
+145,147,145,266,7,points/145_266.txt,660a9860e2c90e0d1b01881dd899f23bd1e623a318b41b777b9337ba7c9bef6c,项目存档 · 从空盘搜索,
+148,151,148,272,1,points/148_272.txt,b55115ff25ff473accab6cfe423501ce6c5e272734595b0e7bbdc95619c47518,项目存档 · 从空盘搜索,
+152,153,152,276,3,points/152_276.txt,7b47ca86fe0e41359f4aecb7b16d4377a6573e6ed323c6f10787b152e6f0c8c8,项目存档 · 从空盘搜索,
+154,155,154,280,5,points/154_280.txt,2a1d23a63e213fb58a35d18805f4caeab5d6ed833f70df1c426e855b58edb204,项目存档 · 从空盘搜索,
+156,157,156,284,7,points/156_284.txt,bba60e6ba9c7f3b00ce25aca7cb516c37416760ddce048a4670ee8658f4c8692,项目存档 · 从空盘搜索,
+158,159,158,288,9,points/158_288.txt,c094fa7ff44834df174d26f998743422e9f0d45e46e98e2dbb91c33e94d37f7f,项目存档 · 从空盘搜索,
+160,162,160,292,2,points/160_292.txt,94b7f1907fde3458fe6ecae4eb0827b9ff90e0d3d786fcc4bdffcba72a552363,项目存档 · 从空盘搜索,
+163,164,163,296,4,points/163_296.txt,2036c73e2803bb60ca5066004688b860cc6d93f7090537b8017081647675c220,项目存档 · 校内原版 C++,
+165,166,165,300,6,points/165_300.txt,ec3366776f51bc7a5e0dd6a753b2ee441f2ff9dc486302149a384ce375f9faf8,从空盘搜索 · Span200A,
+167,168,167,304,8,points/167_304.txt,04be949364c2a808bf9de895aaad2b4f07be62ad901e3612da64097ff9053fe4,从空盘搜索 · Span200A,
+169,171,168,308,1,points/168_308.txt,620572a02ff83d5d9d106da3101801cebb908a838783ce9b6e434b2c0859ecf4,从空盘搜索 · Span200B,
+172,173,172,312,3,points/172_312.txt,c6597c508ceecd6967df0bd1e2f264aada17554d3dad508386b9dbea92ee4221,kiro_conic (rStation),https://rstation.ai/problems/no_three_in_line/papers/22
+174,174,174,314,4,points/174_314.txt,58491783d67298128bdaa7c5cbda5e8bebe30aef09bd9109d7f62b7d2ed95651,从空盘搜索 · Span200A,
+175,175,175,316,5,points/175_316.txt,9ce8eca3e3b90441e6db0411cbe1534bf654afc9cf58e9d424b8e25321c32917,从空盘搜索 · Span200A,
+176,177,176,320,7,points/176_320.txt,9b5507b8a4e6cfe8158e5342ae53c824b3dbe655fd3daf46a911aabe855b557b,从空盘搜索 · Span200B,
+178,179,178,324,9,points/178_324.txt,250dd7be5c36ef2676d74bbb01c10ea942921544deb8319401aef39c80a4c6ca,从空盘搜索 · Paired49,
+180,181,180,326,1,points/180_326.txt,2356f8e405d21cd2624e87f79d93c89fb90c5e58a930612af8c5bad2314f1b98,从空盘搜索 · Ray200A,
+182,183,182,330,3,points/182_330.txt,9390358fa15e85726a4f456a55f1cfdc3f2828b0d89c3f06b636e65d51e80b34,从空盘搜索 · Ray200A,
+184,184,184,332,4,points/184_332.txt,6807d7de7173add66191a55dce34708a0809d6e609c4cb0c2f152e9fe280e542,从空盘搜索 · Span200A,
+185,186,185,336,6,points/185_336.txt,d012fb1867c3e03a0cafe0a1c42d2ba748276bebdbb4d1b1ccf09f683db8d0bc,从空盘搜索 · Span200A,
+187,187,187,338,7,points/187_338.txt,2e60a31c972ee140caf981e1187365d80d2cfadb07ff3fcd2d0c1b76ab4d336d,从空盘搜索 · Ray200A,
+188,188,188,340,8,points/188_340.txt,0b8fa66eba3b79056721c381c72471c1298e6943fdce330c3e35e28ac02c9ac3,从空盘搜索 · Span200A,
+189,189,189,341,4,points/189_341.txt,6400c4bbdefb1915791e97a43b12dc5e66e262851aef2b76dd8fcbd93d19169a,局部换点 · Gain51B,
+190,191,190,344,1,points/190_344.txt,9bba608119eb6240e0930e7fe6888117b431c9b55a4a49ea35dbda3f5f3aa8de,从空盘搜索 · Chase51A,
+192,193,192,348,3,points/192_348.txt,6dd1a1f56a6fbbe232368876e266a043fa76bb68ff64be38c3835f68c76576bd,从空盘搜索 · Span200A,
+194,194,194,350,4,points/194_350.txt,71dc564d00c395648014ad8b67c1696bf348750e0db85e05abf6585da4a6da82,局部换点 · Bulk50C,
+195,195,195,352,5,points/195_352.txt,90ed9dc8f970c4a15ea4e17400ab1333987c5d1f1397f5780e2e69c803ab55dc,从空盘搜索 · Span200A,
+196,196,196,354,6,points/196_354.txt,da2925f74ea48e0abe11cb907c176c400cb7900265b8a7883f4f0c5ffbbbda9a,从空盘搜索 · Paired49,
+197,197,197,356,7,points/197_356.txt,376b16ef5a645a7502d30a2f968f111cf2a4d22cd94139a52069d464ab2f67ee,从空盘搜索 · Chase51A,
+198,198,198,357,3,points/198_357.txt,5118fd0238e1e5789bb0269f7411d90ba6b111b8ffe3d52b43adcdca9959e2bd,局部换点 · Gain51C,
+199,199,199,360,9,points/199_360.txt,ed39e2b5a91b1e2050cf8b12aa0b8ba702d091700b966f1141b5500cc1093dda,从空盘搜索 · Ray200A,
+200,201,200,362,1,points/200_362.txt,d1864fe37b174201bd1fedd569b86274faad15b929624ae9d1934ac309fb6849,从空盘搜索 · Chase51A,

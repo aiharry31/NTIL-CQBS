@@ -1,0 +1,271 @@
+[
+ {
+  "n": 100,
+  "paper": 184,
+  "catalogue": 188,
+  "selected": 192,
+  "core": 192,
+  "sym": 90,
+  "removed": [],
+  "full_path": "100_192.txt",
+  "full_hash": "0952fdbe77eb19badc4fc1d8e224733dc30db17bb024a95a97d1acf1d96171c9",
+  "core_path": "100_192.txt",
+  "core_hash": "0952fdbe77eb19badc4fc1d8e224733dc30db17bb024a95a97d1acf1d96171c9",
+  "source": "空盘搜索 S01"
+ },
+ {
+  "n": 104,
+  "paper": 188,
+  "catalogue": 188,
+  "selected": 196,
+  "core": 196,
+  "sym": 90,
+  "removed": [],
+  "full_path": "104_196.txt",
+  "full_hash": "40d33c9c789f7dbb5d6fae840f4946f3382f1dd97c4fb377d6f44c2b0bcda5d2",
+  "core_path": "104_196.txt",
+  "core_hash": "40d33c9c789f7dbb5d6fae840f4946f3382f1dd97c4fb377d6f44c2b0bcda5d2",
+  "source": "项目留存构造"
+ },
+ {
+  "n": 112,
+  "paper": 204,
+  "catalogue": 204,
+  "selected": 210,
+  "core": 208,
+  "sym": 180,
+  "removed": [
+   [
+    15,
+    15
+   ],
+   [
+    96,
+    96
+   ]
+  ],
+  "full_path": "112_210.txt",
+  "full_hash": "3092afd476a16a7510f05bed1a640b3066ca5afc71138b251f4fb124c291992d",
+  "core_path": "112_208.txt",
+  "core_hash": "b850093bd900e29f511d83ef2cb19f8bf9ce0995f4a7792aad6be0255224d900",
+  "source": "项目留存构造"
+ },
+ {
+  "n": 120,
+  "paper": 216,
+  "catalogue": 218,
+  "selected": 224,
+  "core": 224,
+  "sym": 90,
+  "removed": [],
+  "full_path": "120_224.txt",
+  "full_hash": "f57401ce40742a39a83b41c4308870d2e0c6c64d3bbdccbf805d5de452a18356",
+  "core_path": "120_224.txt",
+  "core_hash": "f57401ce40742a39a83b41c4308870d2e0c6c64d3bbdccbf805d5de452a18356",
+  "source": "项目留存构造"
+ },
+ {
+  "n": 124,
+  "paper": 224,
+  "catalogue": 224,
+  "selected": 228,
+  "core": 228,
+  "sym": 90,
+  "removed": [],
+  "full_path": "124_228.txt",
+  "full_hash": "df7166681ce2f3f62440f12a90a7ba925fbbd167043073ddf1632080f704607d",
+  "core_path": "124_228.txt",
+  "core_hash": "df7166681ce2f3f62440f12a90a7ba925fbbd167043073ddf1632080f704607d",
+  "source": "从空盘搜索"
+ },
+ {
+  "n": 128,
+  "paper": 232,
+  "catalogue": 232,
+  "selected": 236,
+  "core": 236,
+  "sym": 90,
+  "removed": [],
+  "full_path": "128_236.txt",
+  "full_hash": "27a7898d3707c1ffc6d7c857067ed3125b63013803a664fc38e27095cc9e14ed",
+  "core_path": "128_236.txt",
+  "core_hash": "27a7898d3707c1ffc6d7c857067ed3125b63013803a664fc38e27095cc9e14ed",
+  "source": "从空盘搜索"
+ },
+ {
+  "n": 136,
+  "paper": 248,
+  "catalogue": 248,
+  "selected": 252,
+  "core": 252,
+  "sym": 90,
+  "removed": [],
+  "full_path": "136_252.txt",
+  "full_hash": "1888b51bacd6a167d3d90c2eade92fcfcb672f837b4a3868b38a50a95347f1f6",
+  "core_path": "136_252.txt",
+  "core_hash": "1888b51bacd6a167d3d90c2eade92fcfcb672f837b4a3868b38a50a95347f1f6",
+  "source": "从空盘搜索"
+ },
+ {
+  "n": 140,
+  "paper": 252,
+  "catalogue": 252,
+  "selected": 256,
+  "core": 256,
+  "sym": 90,
+  "removed": [],
+  "full_path": "140_256.txt",
+  "full_hash": "523bb5aca232727b09087af1a3b99f27bc78c6232fb0876c84ad4bdaf439018e",
+  "core_path": "140_256.txt",
+  "core_hash": "523bb5aca232727b09087af1a3b99f27bc78c6232fb0876c84ad4bdaf439018e",
+  "source": "从空盘搜索"
+ },
+ {
+  "n": 144,
+  "paper": 260,
+  "catalogue": 260,
+  "selected": 262,
+  "core": 260,
+  "sym": 180,
+  "removed": [
+   [
+    24,
+    24
+   ],
+   [
+    119,
+    119
+   ]
+  ],
+  "full_path": "144_262.txt",
+  "full_hash": "f0c349fb08433d2e6d1ee68119196bb878b1e010c0abdd4cc7d90c742be4ca70",
+  "core_path": "144_260.txt",
+  "core_hash": "e28f427acb51643d4f2609e4aebffc72389e6cf19034061d5aa00788f8b1b8e1",
+  "source": "从空盘搜索"
+ },
+ {
+  "n": 148,
+  "paper": 268,
+  "catalogue": 268,
+  "selected": 272,
+  "core": 272,
+  "sym": 90,
+  "removed": [],
+  "full_path": "148_272.txt",
+  "full_hash": "b55115ff25ff473accab6cfe423501ce6c5e272734595b0e7bbdc95619c47518",
+  "core_path": "148_272.txt",
+  "core_hash": "b55115ff25ff473accab6cfe423501ce6c5e272734595b0e7bbdc95619c47518",
+  "source": "从空盘搜索"
+ },
+ {
+  "n": 160,
+  "paper": 288,
+  "catalogue": 288,
+  "selected": 292,
+  "core": 292,
+  "sym": 90,
+  "removed": [],
+  "full_path": "160_292.txt",
+  "full_hash": "94b7f1907fde3458fe6ecae4eb0827b9ff90e0d3d786fcc4bdffcba72a552363",
+  "core_path": "160_292.txt",
+  "core_hash": "94b7f1907fde3458fe6ecae4eb0827b9ff90e0d3d786fcc4bdffcba72a552363",
+  "source": "从空盘搜索"
+ },
+ {
+  "n": 164,
+  "paper": 296,
+  "catalogue": 296,
+  "selected": 300,
+  "core": 300,
+  "sym": 90,
+  "removed": [],
+  "full_path": "164_300.txt",
+  "full_hash": "953d9261cd767d49fb459bdf53bd0a94650e0fd1c75e1580e36092daff3c9481",
+  "core_path": "164_300.txt",
+  "core_hash": "953d9261cd767d49fb459bdf53bd0a94650e0fd1c75e1580e36092daff3c9481",
+  "source": "四点组搜索"
+ },
+ {
+  "n": 168,
+  "paper": 304,
+  "catalogue": 304,
+  "selected": 308,
+  "core": 308,
+  "sym": 90,
+  "removed": [],
+  "full_path": "168_308.txt",
+  "full_hash": "620572a02ff83d5d9d106da3101801cebb908a838783ce9b6e434b2c0859ecf4",
+  "core_path": "168_308.txt",
+  "core_hash": "620572a02ff83d5d9d106da3101801cebb908a838783ce9b6e434b2c0859ecf4",
+  "source": "四点组搜索"
+ },
+ {
+  "n": 172,
+  "paper": 312,
+  "catalogue": 312,
+  "selected": 314,
+  "core": 312,
+  "sym": 180,
+  "removed": [
+   [
+    36,
+    36
+   ],
+   [
+    135,
+    135
+   ]
+  ],
+  "full_path": "172_314.txt",
+  "full_hash": "e7bb9fc7290263b454d293a80e7ef579e1cca603ff5889f15fbf4b6c77badeec",
+  "core_path": "172_312.txt",
+  "core_hash": "2063a1c3d6ce4f96032b2753e14cdef2ce546eba53736972d7714d6152db3f46",
+  "source": "自由选择半转对"
+ },
+ {
+  "n": 180,
+  "paper": 324,
+  "catalogue": 324,
+  "selected": 326,
+  "core": 324,
+  "sym": 180,
+  "removed": [
+   [
+    37,
+    37
+   ],
+   [
+    142,
+    142
+   ]
+  ],
+  "full_path": "180_326.txt",
+  "full_hash": "2356f8e405d21cd2624e87f79d93c89fb90c5e58a930612af8c5bad2314f1b98",
+  "core_path": "180_324.txt",
+  "core_hash": "9bf70ea1b317258ce9c15d28753e5ef9d89d59d1cc9d370a778fb53f55be8fee",
+  "source": "指定直线上的半转对"
+ },
+ {
+  "n": 200,
+  "paper": 360,
+  "catalogue": 360,
+  "selected": 362,
+  "core": 360,
+  "sym": 180,
+  "removed": [
+   [
+    52,
+    52
+   ],
+   [
+    147,
+    147
+   ]
+  ],
+  "full_path": "200_362.txt",
+  "full_hash": "d1864fe37b174201bd1fedd569b86274faad15b929624ae9d1934ac309fb6849",
+  "core_path": "200_360.txt",
+  "core_hash": "65f43a0a2e8ae83f7af6a313882fce92c64daf425c3d2498faed197bbfa6e273",
+  "source": "指定直线上的半转对"
+ }
+]

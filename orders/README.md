@@ -1,5 +1,7 @@
 # 逐阶归档 · Archived results by grid size
 
+**[当前逐阶表](batch53/current.csv) · [各阶构造和来源](batch53/README.md) · [2 至 201 阶证书](range201/README.md)**
+
 **[11 个边长的增补](span/README.md) · [查看 46C 点数和各方贡献](latest.csv) · [连续区间与本轮方法](updates.md)**
 
 本页保留第 43 批归档时的代表图、贡献分类和同阶对照。后续跨阶沿用、补点和空盘搜索均在新表中另列。例 126 阶在此处为校内原版 228 点，在新表中为独立空盘搜索 232 点。

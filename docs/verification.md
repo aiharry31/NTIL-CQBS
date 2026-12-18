@@ -2,6 +2,8 @@
 
 [首页](../README.md) · [研究问题](research.md) · [数据来源](provenance.md)
 
+To verify the [finite certificate](../orders/range201/README.md) alone, run `python3 -I -B orders/range201/check.py`. Run `python3 -I -B orders/range201/formats.py` for the 362-point TXT, CSV and RLE. Both are included in `sh check.sh`. To **repeat the searches** for 172 and 200, see [the separate replay instructions](../orders/cycles/README.md).
+
 Run all commands from the repository root. Use Python 3.10+ with assertions enabled. The short check needs only the standard library. The shell scripts target macOS or Linux with a POSIX shell, `cmp`, `mktemp` and `shasum`. For the extended tests install a C++20 compiler. The formal proofs use Lean 4.36.0 with Std. No network access is required during the checks.
 
 ~~~sh
@@ -14,12 +16,18 @@ sh check.sh --full
 
 | Independent command | What the check establishes |
 |---|---|
+| `python3 -I -B orders/batch53/check.py` | Validate 282 final point sets, 72 pairs, ten local changes and the current 1,067-size table. |
+| `python3 -I -B orders/rotation/check.py` | Compare 16 selected boards and their quarter-turn cores with the archived table. |
+| `python3 -I -B orders/rotation/corners.py` | Check 21 configurations and two examples after filling the missing corners. |
+| `python3 -B orders/cycles/cycles57.py` | Enumerate both sets of 4,096 possible subsets and check the 12 maximum completions. |
+| `python3 -I -B orders/cycles/switch.py` | Compare two-step exchanges on the 38 and 200 grids. |
+| `python3 -I -B walk/pilot/check.py` | Check 197 distinct pilot boards, a rejected candidate and the free sites in 102 core tests. |
 | `python3 -I -B orders/index.py` | Rebuild the 1,108-size index, 971 improvements and 420 historical program comparisons. Check new hit classes and text downloads. |
 | `python3 -I -B orders/credits.py` | Trace 2,024 survey runs, retain ties, check the 500-to-512 input and rebuild all 971 credit rows. This checks archived evidence without rerunning student software. |
 | `python3 -I -B orders/eight/check.py` | Check eight final boards against command lines, symmetries and the coordinate lists in the Lean files. |
 | `python3 -I -B orders/gallery.py` | Rebuild the archived main and supplementary indexes. |
 | `python3 -I -B orders/transfer.py` | Check aggregate window counts and scores. Use the local bases option for full enumeration and local search. |
-| `python3 -I -B orders/latest.py` | Check empty starts and all intermediate local edits, scan new windows and rebuild the current scores. Catalogue-only ties require local originals for their coordinates. |
+| `python3 -I -B orders/latest.py` | Check empty starts and all intermediate local edits, scan new windows and rebuild the 46C scores. Catalogue-only ties require local originals for their coordinates. |
 | `python3 -I -B orders/span/check.py` | Check 11 additional boards and count the saved symmetry classes. |
 | `python3 -I -B orders/cover.py` | Rebuild the intervals covered by each selected witness with strict integer inequalities. |
 | `python3 -I -B walk/paired/check.py` | Reconstruct the small examples and the paired starts. Audit both sets of outcomes. |

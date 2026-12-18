@@ -45,13 +45,13 @@ def stored_boards():
             yield n, list(zip(values[::2],values[1::2]))
 
 
-def package(folder, records, archived, supplement=False):
+def package(folder, records, archived, supplement=False, batch53=False):
     replacements = {}
     if not archived:
         from latest import merge
         data, replacements = merge(folder)
         current = {row['n']: row for row in data}
-    if supplement:
+    if supplement or batch53:
         for n,entry in lookup(HERE/'span/comparison.csv').items():
             assert current[n]['k']==int(entry['batch46'])
             if int(entry['gain'])>0:
@@ -61,6 +61,18 @@ def package(folder, records, archived, supplement=False):
                 replacements[n] = sorted(pts)
                 current[n].update(k=len(pts),credit='教师与AI追加空盘搜索',origin='',
                                   previous=int(entry['batch46']))
+    if batch53:
+        for n,entry in lookup(HERE/'batch53/changes.csv').items():
+            now = current[n]
+            assert now['k'] == int(entry['previous'])
+            file = HERE/'batch53'/entry['file']
+            size,pts = read_board(file)
+            assert size == n and len(pts) == int(entry['k'])
+            assert sha(file.read_text()) == entry['sha256']
+            replacements[n] = sorted(pts)
+            origin = int(entry['origin'])
+            now.update(k=len(pts), credit=entry['credit'], previous=now['k'],
+                       origin=origin if origin != n else '', parent_credit='教师与AI后续计算')
     archive = dict(stored_boards())
     changes = {'window':lookup(HERE/'windows.csv'), 'edit':lookup(HERE/'edits.csv')}
     cache, items, bases = {}, [], {}
@@ -116,7 +128,7 @@ def package(folder, records, archived, supplement=False):
     assert len(bases) == 11 and sum(t['k'] for t in items) == expected
     high = 0
     for item in items:
-        if item['k'] > high:
+        if item['k'] > high or (batch53 and item['k'] == high):
             high, origin = item['k'], item['n']
         item['pad'], item['from'] = high, origin
     data = json.dumps(dict(items=items,bases=bases), ensure_ascii=False, separators=(',',':'))
@@ -127,6 +139,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out',type=Path,help='new standalone HTML file')
     view = parser.add_mutually_exclusive_group()
+    view.add_argument('--current',action='store_true',help='include the full 121–200 study and transfers')
     view.add_argument('--span',action='store_true',help='include the eleven additional empty starts')
     view.add_argument('--archive',action='store_true',help='show the earlier 1,067-board survey')
     group = parser.add_mutually_exclusive_group()
@@ -160,7 +173,7 @@ def main():
                     (folder/f'{n}.rle').write_bytes(resp.read(2_000_000))
                 if n in required:
                     source(folder,n)
-        html = package(folder,data,args.archive,args.span)
+        html = package(folder,data,args.archive,args.span,args.current)
         with args.out.open('x',encoding='utf-8') as f:
             f.write(html)
 

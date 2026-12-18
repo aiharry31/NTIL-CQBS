@@ -1,0 +1,888 @@
+[
+ {
+  "label": "Bulk50A",
+  "n": 196,
+  "k": 354,
+  "source": {
+   "line": 65,
+   "source_sha": "8331a1226832cca5351c688afb6e136eea8213e96242550e981ad14754b4f0a0",
+   "engine": "Span200",
+   "seed": 470196
+  },
+  "input": "Bulk50A_196_initial.txt",
+  "output": "Bulk50A_196_result.txt",
+  "sha0": "3514cc8f9c993ec51e800359bf12bf528e8e59cf83d90c3bf0a0e43a415ff5fd",
+  "sha": "759a4ff9fc7ce94221c32c722b19ef08c33ee00eb0c4d2faf24222997e4c1186",
+  "steps": [
+   {
+    "type": "edit",
+    "n": 196,
+    "old_n": 196,
+    "start": 352,
+    "end": 353,
+    "deleted": [
+     [
+      2,
+      121
+     ],
+     [
+      26,
+      181
+     ]
+    ],
+    "added": [
+     [
+      2,
+      104
+     ],
+     [
+      32,
+      91
+     ],
+     [
+      163,
+      181
+     ]
+    ],
+    "sha": "daacd2f1756f1812f56e35d3ac31530b57c4b1fce6d23a20751fd5c9dfb305c8"
+   },
+   {
+    "type": "edit",
+    "n": 196,
+    "old_n": 196,
+    "start": 353,
+    "end": 354,
+    "deleted": [
+     [
+      6,
+      46
+     ],
+     [
+      36,
+      55
+     ]
+    ],
+    "added": [
+     [
+      6,
+      171
+     ],
+     [
+      11,
+      80
+     ],
+     [
+      24,
+      163
+     ]
+    ],
+    "sha": "759a4ff9fc7ce94221c32c722b19ef08c33ee00eb0c4d2faf24222997e4c1186"
+   }
+  ]
+ },
+ {
+  "label": "Bulk50B",
+  "n": 190,
+  "k": 342,
+  "source": {
+   "line": 310,
+   "source_sha": "8eb01894175a7872b0d470085852c29b6446d51aeefbd4234299c5a78a18c2e4",
+   "engine": "Span200",
+   "seed": 470190
+  },
+  "input": "Bulk50B_190_initial.txt",
+  "output": "Bulk50B_190_result.txt",
+  "sha0": "fff4f107a79d93dd0ce846a24b37c704448af6aa50c40da3dc47c624bf06b806",
+  "sha": "bedd621a20f417f52a78da729f09fbeb9e4cf4fba71f596214ecba7dc4b6b9e9",
+  "steps": [
+   {
+    "type": "edit",
+    "n": 190,
+    "old_n": 190,
+    "start": 340,
+    "end": 341,
+    "deleted": [
+     [
+      17,
+      96
+     ],
+     [
+      125,
+      161
+     ]
+    ],
+    "added": [
+     [
+      38,
+      173
+     ],
+     [
+      81,
+      128
+     ],
+     [
+      151,
+      122
+     ]
+    ],
+    "sha": "aaf599723e8505f6794ff1fbe51eb5583e3386d20355020e6bf0f9ec2761e67f"
+   },
+   {
+    "type": "edit",
+    "n": 190,
+    "old_n": 190,
+    "start": 341,
+    "end": 342,
+    "deleted": [
+     [
+      28,
+      125
+     ],
+     [
+      93,
+      17
+     ]
+    ],
+    "added": [
+     [
+      16,
+      38
+     ],
+     [
+      61,
+      81
+     ],
+     [
+      67,
+      151
+     ]
+    ],
+    "sha": "bedd621a20f417f52a78da729f09fbeb9e4cf4fba71f596214ecba7dc4b6b9e9"
+   }
+  ]
+ },
+ {
+  "label": "Bulk50C",
+  "n": 194,
+  "k": 350,
+  "source": {
+   "line": 9,
+   "source_sha": "3c96a360eb7d7168c07b3d10c7e58fce3a67fbc876f900e6c1f519a7a5382638",
+   "engine": "Span200",
+   "seed": 470194
+  },
+  "input": "Bulk50C_194_initial.txt",
+  "output": "Bulk50C_194_result.txt",
+  "sha0": "245d01793f04d8bca0f5fd5b9e33ed9aa95ac4078669b6c57b49d4f6a73a3029",
+  "sha": "71dc564d00c395648014ad8b67c1696bf348750e0db85e05abf6585da4a6da82",
+  "steps": [
+   {
+    "type": "edit",
+    "n": 194,
+    "old_n": 194,
+    "start": 348,
+    "end": 349,
+    "deleted": [
+     [
+      8,
+      43
+     ],
+     [
+      136,
+      22
+     ]
+    ],
+    "added": [
+     [
+      5,
+      40
+     ],
+     [
+      132,
+      43
+     ],
+     [
+      153,
+      5
+     ]
+    ],
+    "sha": "c2c57443dee9bdd04fba5fdf40f7adca64778c29eaad3d2d5482c74b100dde31"
+   },
+   {
+    "type": "edit",
+    "n": 194,
+    "old_n": 194,
+    "start": 349,
+    "end": 350,
+    "deleted": [
+     [
+      57,
+      171
+     ],
+     [
+      185,
+      150
+     ]
+    ],
+    "added": [
+     [
+      40,
+      188
+     ],
+     [
+      61,
+      150
+     ],
+     [
+      188,
+      153
+     ]
+    ],
+    "sha": "71dc564d00c395648014ad8b67c1696bf348750e0db85e05abf6585da4a6da82"
+   }
+  ]
+ },
+ {
+  "label": "Gain51A",
+  "n": 196,
+  "k": 354,
+  "source": {
+   "line": 9,
+   "source_sha": "8331a1226832cca5351c688afb6e136eea8213e96242550e981ad14754b4f0a0",
+   "engine": "Span200",
+   "seed": 470196
+  },
+  "input": "Gain51A_196_initial.txt",
+  "output": "Gain51A_196_result.txt",
+  "sha0": "36cffbc0fd226c8f97643a318954090e5b59bec378939ea9e1a0f2c3fd8c4230",
+  "sha": "1ada785229652dd6888ed3d96d6cccff7685b69e0718398fb30e852fe9af48f0",
+  "steps": [
+   {
+    "type": "edit",
+    "n": 196,
+    "old_n": 196,
+    "start": 352,
+    "end": 354,
+    "deleted": [
+     [
+      6,
+      46
+     ],
+     [
+      24,
+      6
+     ],
+     [
+      26,
+      181
+     ],
+     [
+      169,
+      14
+     ],
+     [
+      171,
+      189
+     ],
+     [
+      189,
+      149
+     ]
+    ],
+    "added": [
+     [
+      6,
+      116
+     ],
+     [
+      24,
+      163
+     ],
+     [
+      32,
+      14
+     ],
+     [
+      79,
+      6
+     ],
+     [
+      116,
+      189
+     ],
+     [
+      163,
+      181
+     ],
+     [
+      171,
+      32
+     ],
+     [
+      189,
+      79
+     ]
+    ],
+    "sha": "1ada785229652dd6888ed3d96d6cccff7685b69e0718398fb30e852fe9af48f0"
+   }
+  ]
+ },
+ {
+  "label": "Gain51B",
+  "n": 189,
+  "k": 341,
+  "source": {
+   "line": 56,
+   "source_sha": "4b9e5fab9420051cf79ddd0af6cb0e61ebb8b0a1af036ef997299634ab7cd3b8",
+   "engine": "Span200",
+   "seed": 470189
+  },
+  "input": "Gain51B_189_initial.txt",
+  "output": "Gain51B_189_result.txt",
+  "sha0": "24f538a249377fe7d9bdaac2f0e7bcf794c929c339c4f5ea968f3afdd3fcf7c7",
+  "sha": "6400c4bbdefb1915791e97a43b12dc5e66e262851aef2b76dd8fcbd93d19169a",
+  "steps": [
+   {
+    "type": "edit",
+    "n": 189,
+    "old_n": 189,
+    "start": 340,
+    "end": 341,
+    "deleted": [
+     [
+      0,
+      64
+     ],
+     [
+      20,
+      17
+     ],
+     [
+      60,
+      44
+     ],
+     [
+      159,
+      160
+     ]
+    ],
+    "added": [
+     [
+      20,
+      19
+     ],
+     [
+      20,
+      50
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      138,
+      20
+     ],
+     [
+      168,
+      169
+     ]
+    ],
+    "sha": "6400c4bbdefb1915791e97a43b12dc5e66e262851aef2b76dd8fcbd93d19169a"
+   }
+  ]
+ },
+ {
+  "label": "Gain51B",
+  "n": 190,
+  "k": 342,
+  "source": {
+   "line": 312,
+   "source_sha": "8eb01894175a7872b0d470085852c29b6446d51aeefbd4234299c5a78a18c2e4",
+   "engine": "Span200",
+   "seed": 470190
+  },
+  "input": "Gain51B_190_initial.txt",
+  "output": "Gain51B_190_result.txt",
+  "sha0": "26fdf83228357bb4edf261295e633ecbe8dbed707c2320e2008cc703fbf0ca36",
+  "sha": "1f4288c9cd14967c83aeb872c42fe0d3ff924b49771e064b78f35894939cfbb2",
+  "steps": [
+   {
+    "type": "edit",
+    "n": 190,
+    "old_n": 190,
+    "start": 340,
+    "end": 342,
+    "deleted": [
+     [
+      2,
+      103
+     ],
+     [
+      28,
+      125
+     ],
+     [
+      38,
+      173
+     ],
+     [
+      64,
+      28
+     ],
+     [
+      86,
+      2
+     ],
+     [
+      93,
+      17
+     ],
+     [
+      172,
+      93
+     ],
+     [
+      173,
+      151
+     ]
+    ],
+    "added": [
+     [
+      5,
+      103
+     ],
+     [
+      20,
+      107
+     ],
+     [
+      38,
+      67
+     ],
+     [
+      61,
+      81
+     ],
+     [
+      67,
+      151
+     ],
+     [
+      82,
+      20
+     ],
+     [
+      86,
+      5
+     ],
+     [
+      107,
+      169
+     ],
+     [
+      108,
+      61
+     ],
+     [
+      169,
+      82
+     ]
+    ],
+    "sha": "1f4288c9cd14967c83aeb872c42fe0d3ff924b49771e064b78f35894939cfbb2"
+   }
+  ]
+ },
+ {
+  "label": "Gain51B",
+  "n": 191,
+  "k": 345,
+  "source": {
+   "line": 248,
+   "source_sha": "299d71c4153af8c5f8122d7aee6699d8b6ed62807f94abfe997d469d26a31bfa",
+   "engine": "Span200",
+   "seed": 470191
+  },
+  "input": "Gain51B_191_initial.txt",
+  "output": "Gain51B_191_result.txt",
+  "sha0": "ba7a65d6dc3d004b339faeff02f2f401644c4d6189c2759590856ce238326acf",
+  "sha": "d366af4eb32e87115033be2fab546b10cc6a7ba230ad8272993517a350e72a58",
+  "steps": [
+   {
+    "type": "edit",
+    "n": 191,
+    "old_n": 191,
+    "start": 344,
+    "end": 345,
+    "deleted": [
+     [
+      53,
+      57
+     ],
+     [
+      133,
+      14
+     ],
+     [
+      140,
+      12
+     ],
+     [
+      161,
+      158
+     ]
+    ],
+    "added": [
+     [
+      8,
+      12
+     ],
+     [
+      53,
+      14
+     ],
+     [
+      68,
+      158
+     ],
+     [
+      146,
+      20
+     ],
+     [
+      161,
+      84
+     ]
+    ],
+    "sha": "d366af4eb32e87115033be2fab546b10cc6a7ba230ad8272993517a350e72a58"
+   }
+  ]
+ },
+ {
+  "label": "Gain51C",
+  "n": 194,
+  "k": 350,
+  "source": {
+   "line": 6,
+   "source_sha": "3c96a360eb7d7168c07b3d10c7e58fce3a67fbc876f900e6c1f519a7a5382638",
+   "engine": "Span200",
+   "seed": 470194
+  },
+  "input": "Gain51C_194_initial.txt",
+  "output": "Gain51C_194_result.txt",
+  "sha0": "878de67dc639538e7ead60685243510366fc680ab1845533200f5750eb2cbf70",
+  "sha": "6e04daea839d28d4be4eb10c93375f9c6c3e3ee3eb1700edbd8227d8489f753d",
+  "steps": [
+   {
+    "type": "edit",
+    "n": 194,
+    "old_n": 194,
+    "start": 348,
+    "end": 350,
+    "deleted": [
+     [
+      5,
+      118
+     ],
+     [
+      22,
+      57
+     ],
+     [
+      43,
+      185
+     ],
+     [
+      75,
+      5
+     ],
+     [
+      118,
+      188
+     ],
+     [
+      150,
+      8
+     ],
+     [
+      171,
+      136
+     ],
+     [
+      188,
+      75
+     ]
+    ],
+    "added": [
+     [
+      5,
+      40
+     ],
+     [
+      27,
+      96
+     ],
+     [
+      40,
+      188
+     ],
+     [
+      43,
+      61
+     ],
+     [
+      96,
+      166
+     ],
+     [
+      97,
+      27
+     ],
+     [
+      150,
+      132
+     ],
+     [
+      153,
+      5
+     ],
+     [
+      166,
+      97
+     ],
+     [
+      188,
+      153
+     ]
+    ],
+    "sha": "6e04daea839d28d4be4eb10c93375f9c6c3e3ee3eb1700edbd8227d8489f753d"
+   }
+  ]
+ },
+ {
+  "label": "Gain51C",
+  "n": 198,
+  "k": 357,
+  "source": {
+   "line": 10,
+   "source_sha": "b8e1681ca00fc337155e60c17359131f9cab45a120b69d5661e3701d8d486794",
+   "engine": "Span200",
+   "seed": 470198
+  },
+  "input": "Gain51C_198_initial.txt",
+  "output": "Gain51C_198_result.txt",
+  "sha0": "9e9439afb2b4f9d96485f47737a8f029ccf0d7e3e5239299c1c805484d74859b",
+  "sha": "5118fd0238e1e5789bb0269f7411d90ba6b111b8ffe3d52b43adcdca9959e2bd",
+  "steps": [
+   {
+    "type": "edit",
+    "n": 198,
+    "old_n": 198,
+    "start": 356,
+    "end": 357,
+    "deleted": [
+     [
+      3,
+      141
+     ],
+     [
+      4,
+      46
+     ],
+     [
+      13,
+      36
+     ],
+     [
+      46,
+      193
+     ]
+    ],
+    "added": [
+     [
+      4,
+      173
+     ],
+     [
+      13,
+      142
+     ],
+     [
+      23,
+      46
+     ],
+     [
+      46,
+      12
+     ],
+     [
+      173,
+      193
+     ]
+    ],
+    "sha": "5118fd0238e1e5789bb0269f7411d90ba6b111b8ffe3d52b43adcdca9959e2bd"
+   }
+  ]
+ },
+ {
+  "label": "Gain52A",
+  "n": 197,
+  "k": 355,
+  "source": {
+   "line": 91,
+   "source_sha": "8331a1226832cca5351c688afb6e136eea8213e96242550e981ad14754b4f0a0",
+   "engine": "Span200",
+   "seed": 470196
+  },
+  "input": "Gain52A_197_initial.txt",
+  "output": "Gain52A_197_result.txt",
+  "sha0": "8b55d39b44d1783a52bd2b29943157433777f75eaa60b31f7294dbffd76885e3",
+  "sha": "76c245579caaac90e650791a19e261fc411415d08e62d7325f0728f4a4c090c5",
+  "steps": [
+   {
+    "type": "edit",
+    "n": 196,
+    "old_n": 196,
+    "start": 352,
+    "end": 354,
+    "deleted": [
+     [
+      0,
+      41
+     ],
+     [
+      6,
+      46
+     ],
+     [
+      32,
+      14
+     ],
+     [
+      46,
+      189
+     ],
+     [
+      149,
+      6
+     ],
+     [
+      163,
+      181
+     ],
+     [
+      189,
+      149
+     ],
+     [
+      195,
+      154
+     ]
+    ],
+    "added": [
+     [
+      0,
+      83
+     ],
+     [
+      6,
+      53
+     ],
+     [
+      24,
+      6
+     ],
+     [
+      26,
+      181
+     ],
+     [
+      32,
+      24
+     ],
+     [
+      163,
+      171
+     ],
+     [
+      169,
+      14
+     ],
+     [
+      171,
+      189
+     ],
+     [
+      189,
+      142
+     ],
+     [
+      195,
+      112
+     ]
+    ],
+    "sha": "3b0e04e3ce022b0b33849c4d4813d9d723c1b912ae8c1c925edfd21faf3fdadc"
+   },
+   {
+    "type": "shift",
+    "old_n": 196,
+    "n": 197,
+    "start": 354,
+    "end": 354,
+    "offset": [
+     0,
+     0
+    ],
+    "sha": "202e60c54e102d7833da8a6d5a6b5d6cb22fd1beeab23c7a0dbdbd178a92822c"
+   },
+   {
+    "type": "edit",
+    "n": 197,
+    "old_n": 197,
+    "start": 354,
+    "end": 355,
+    "deleted": [
+     [
+      81,
+      141
+     ],
+     [
+      92,
+      184
+     ],
+     [
+      137,
+      195
+     ],
+     [
+      189,
+      79
+     ]
+    ],
+    "added": [
+     [
+      45,
+      184
+     ],
+     [
+      46,
+      169
+     ],
+     [
+      83,
+      195
+     ],
+     [
+      160,
+      150
+     ],
+     [
+      189,
+      149
+     ]
+    ],
+    "sha": "76c245579caaac90e650791a19e261fc411415d08e62d7325f0728f4a4c090c5"
+   }
+  ]
+ }
+]

@@ -2,6 +2,8 @@
 
 [首页](../README.md) · [11 个边长的增补](span/README.md) · [46C 阶段表](latest.csv) · [连续区间](cover.csv) · [原归档与贡献](README.md) · [所有空盘种子与参数](recent/runs.csv)
 
+最新结果请看[完整 121 至 200 阶试验](batch53/README.md)、[当前总表](batch53/current.csv)与[连续 200 个边长的证书](range201/README.md)。下文保留历史选图。
+
 2026 年 12 月 17 日第 46C 批。表中每个边长只取一次。统计基于本项目留存的 [Prellberg 目录](https://thomasprellberg.github.io/ntil/)有效下界，含目录根据其他阶数推出的下界。81 至 500 阶的比较值与当天北京时间 07:59 留存的版本逐项相符。这些计数不代表世界纪录或目录已收录项目结果。
 
 | 边长范围 | 边长数 | 超过有效下界 | 其中目录有同阶原图 | 与有效下界持平 |

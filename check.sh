@@ -5,6 +5,8 @@ cd "$(dirname "$0")"
 shasum -a 256 -c SHA256SUMS >/dev/null
 python3 -B -m unittest test_verify
 python3 -I -B verify.py
+python3 -I -B orders/range201/check.py
+python3 -I -B orders/range201/formats.py
 python3 -I -B paths/check.py
 python3 -I -B example24/verify24.py example24
 sh fixed/check.sh
@@ -27,6 +29,24 @@ if [ "${1:-}" = "--full" ]; then
     python3 -I -B orders/latest.py
     python3 -I -B orders/cover.py
     python3 -I -B orders/span/check.py
+    python3 -I -B orders/batch53/check.py
+    python3 -I -B orders/rotation/check.py
+    python3 -I -B orders/rotation/corners.py
+    python3 -I -B orders/cycles/switch.py
+    python3 -B orders/cycles/cycles57.py
+    python3 -I -B walk/pilot/check.py
+    c++ -O3 -std=c++20 walk/pilot/lift2.cpp -o "$tmp/lift"
+    (cd "$tmp" && ./lift 100 5 0) < walk/pilot/inputs.txt
+    cmp "$tmp/spectrum.tsv" walk/pilot/spectrum.txt
+    mkdir "$tmp/later"
+    (cd "$tmp/later" && "$tmp/lift" 100 5 0) < walk/pilot/later.txt
+    cmp "$tmp/later/spectrum.tsv" walk/pilot/later-spectrum.txt
+    c++ -O3 -std=c++17 orders/range201/triples.cpp -o "$tmp/triples"
+    "$tmp/triples" orders/range201/points/*.txt > "$tmp/det"
+    awk '{t+=$4; b+=$5} END {if (NR!=71 || t!=205825024 || b) exit 1}' "$tmp/det"
+    c++ -O3 -std=c++17 orders/cycles/twelve57.cpp -o "$tmp/twelve"
+    (cd orders/cycles && "$tmp/twelve") > "$tmp/cycles"
+    cmp "$tmp/cycles" orders/cycles/local.txt
     python3 -I -B walk/paired/check.py
     python3 -I -B fixed/groups/check.py
     python3 -I -B fixed/overlap/check.py --sample
