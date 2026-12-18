@@ -1,0 +1,31 @@
+name: NTIL contributions
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    name: NTIL configuration checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Get the trusted checker and published archive
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: ${{ github.event.pull_request.base.sha || github.sha }}
+          path: reference
+          persist-credentials: false
+      - name: Get the candidate tree
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          path: proposal
+          persist-credentials: false
+      - name: Test validator and archive lookup
+        working-directory: reference
+        run: python3 -I -B test_submissions.py
+      - name: Validate coordinates, credits, duplicates and SHA256SUMS
+        run: python3 -I -B reference/check_submissions.py proposal

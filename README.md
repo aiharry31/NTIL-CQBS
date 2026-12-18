@@ -1,5 +1,7 @@
 # NTIL-CQBS · 三点不共线
 
+[参与研究 · Contributing](CONTRIBUTING.md) · [贡献记录与分工](submissions/README.md) · [报告问题](https://github.com/aiharry31/NTIL-CQBS/issues)
+
 **[构型库](atlas/README.md) · [按边长查询](atlas/orders.csv) · [按点数查询](atlas/counts.csv) · [百阶 192 点的 259 类坐标](atlas/100-192.csv)**
 
 本次收录 **1,147 个边长、1,222,864 类构型**，包括同分图、搜索中途的合法点图和公开对照图。按同阶方阵的旋转和镜像去重。100 阶 192 点有 259 类，200 阶 362 点有[两类](atlas/README.md)。类数增加，两个边长的构造下界不变。全部 1,067 份选图均可离线取出。
