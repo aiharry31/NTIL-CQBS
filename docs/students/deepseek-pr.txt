@@ -1,0 +1,303 @@
+三点不共线  |  GitHub 项目怎样协作，如何用 DeepSeek 提交第一个 PR
+NTIL-CQBS 学生指南  ·  项目示例版本 e32b161
+先读第 1、2 节理解原理，再读第 3 至 5 节看实例。使用 AI 时，从第 6 节开始，每次只复制一段提示词。
+第 8 节有正式公开授权，练习时不要发送。
+项目首页  https://github.com/aiharry31/NTIL-CQBS
+接受邀请  https://github.com/aiharry31/NTIL-CQBS/invitations
+项目规则  https://github.com/aiharry31/NTIL-CQBS/blob/main/CONTRIBUTING.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1  两张图都有 362 个点，留哪张？
+打开我们的三点不共线项目，先看一件真实发生的事。两张图都留下来了。
+
+两张图都没有三点共线，即使旋转或镜像也不能让它们完全重合。
+两张 200 × 200 图各有 362 个点，按文件原方位比较，重合 358 个。
+第一张独有    [(7, 31), (31, 192), (168, 7), (192, 168)]
+第二张独有    [(13, 168), (31, 13), (168, 186), (186, 31)]
+
+为什么项目要保留两张图？
+
+只写“362 点”，下一位同学就看不到换了哪四个点，也没法验证结果。有了两套坐标，他可以复算、比较，还能追问哪些点可以一起替换。我们因此保留了两类构型。构型多了一类。已知至少能放下 362 个点，能否再多放一个仍值得研究。
+
+一个 GitHub 项目里，除了文件还有什么？
+
+仓库（repository）保存项目文件和版本历史。Git 管理这些版本，GitHub 让大家在网上围绕改动讨论和审核。在 aiharry31/NTIL-CQBS 中，斜线前是所有者，后面是仓库名。
+README.md    从这里看研究问题、已有结果和验证方法。
+atlas/    保存已经整理的构型和索引，上面两张图就来自这里。
+submissions/    同学提交新图的地方。坐标和贡献说明要配对。
+CONTRIBUTING.md    说明提交格式、隐私要求和本机检查方法。
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2  我改了文件，大家的版本就变了吗？
+项目把大家共同使用的版本放在主分支 main。你可以先在个人分支上试验。
+
+假设你和同学都从版本 A 出发。你准备补交一张点图，同学在修正另一份说明。怎样让这两件事分别接受检查，又不互相覆盖？
+
+main      A ─────── C ─────── M
+           ╲                 ╱
+个人分支     B ────────── D
+A 为共同起点，B 提交点图，C 是同学的修正，D 补充来源，M 表示审核后合入。
+
+PR 到底在比较什么？
+
+分支指向一串提交中的某个版本。你在个人分支上保存 B、D 时，main 可以独立走到 C。PR（Pull Request，合并请求）把你的分支和目标分支联系起来，请大家审查你想合入的改动。
+
+图中两条分支最近的共同起点是 A。PR 的 Files changed 会展示从 A 到 D 的文件变化。C 是同学的修正。你没改那份说明，所以它不会出现在你这次 PR 的改动里。
+
+五个动作，各改变了什么？
+add   暂存    选出准备进入下一次提交的内容。只改文件，还没有形成版本。
+commit   提交    把选中的内容记为本地版本 B。此时老师看不到这次提交。
+push   推送    把 B 发到 GitHub 的个人分支。它可能已公开，main 仍保持原样。
+开 PR   请求合并    同学和老师可以看差异、提意见。再推送 D，原 PR 会随之更新。
+merge   合并    把审核通过的改动纳入 main。其他人的电脑还要同步才会更新。
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+3  什么时候开 Issue，什么时候提 PR？
+先判断这次要交给大家的是什么。提问题、记录复现和提交新文件，用到的入口不同。
+
+如果你也找到了 200 阶 362 点图
+
+先对照第 1 页的两张图。调换坐标的排列次序、旋转或镜像，可能让相同构型看起来不同。我们用仓库的程序复查第二张图，按 demo 这个名字测试，得到以下提示。
+
+demo duplicates atlas 200 362 index 2
+
+这说明构型库里已有第 2 类。它仍然是合法图。如果你的方法不同，可以记录这次独立复现。
+
+Issue    讨论问题或报告复现
+点 Issues，再点 New issue。附原图链接、方法和复核结果。未确定的归属可以先在这里讨论。
+
+PR    提议修改仓库文件
+若图合法且与已收录的图不同，即使点数相同，也可以提出 PR。修正文档和补充证明也可以提 PR。
+
+本机练习   /   用一张 5 × 5 的图跑一遍
+
+使用项目指南中的四点示例。下面是 submissions/ 文件夹内的两个文件。
+
+submissions/grid5-demo.txt
+
+5 4
+0 0
+1 2
+2 1
+4 3
+
+submissions/grid5-demo.json
+
+{
+  "idea": "匿名甲提出选点顺序",
+  "implementation": "无",
+  "execution": "匿名乙手工摆点",
+  "ai": "无",
+  "review": "待独立复核",
+  "source": "从空盘开始",
+  "method": "逐点加入，每次检查新点与已有点对"
+}
+
+首行 5 4 表示边长 5、共 4 点。
+
+图可以交给程序核对，贡献要由你自己说清
+坐标从 0 开始。JSON 记录分工和来源。示例只供本机练习，切勿用它发起真实 PR。
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+4  从两个文件到一份待审核的改动
+以下按已加入项目、已安装 Git 和 Python 3.10 或更高版本来演示。每次执行一行。
+
+01    从 main 出发，建自己的分支
+
+在空文件夹里打开 Git Bash 或终端。YOUR_ID 换成你的 GitHub 用户名。未受邀时请先Fork（在自己账号下建立副本），并把下载地址里的 aiharry31 改成你的用户名。
+
+git clone -c core.autocrlf=false https://github.com/aiharry31/NTIL-CQBS.git
+cd NTIL-CQBS
+git switch -c search/first-YOUR_ID
+git status -sb
+
+检查当前分支以 search/first- 开头、没有其他改动。用纯文本编辑器在 submissions/ 里保存第 3 页的两个文件，编码选 UTF-8。Windows 注意检查扩展名，避免存成 .json.txt。
+
+02    只选这两个文件，然后更新清单
+
+git add submissions/grid5-demo.txt submissions/grid5-demo.json
+python3 -I -B check_submissions.py --update-manifest
+git add SHA256SUMS
+python3 -I -B check_submissions.py
+git diff --cached --stat
+git diff --cached
+
+Windows 可把 python3 换成已安装的 python 或 py -3。查看差异时按 q 可以退出。
+
+03    为什么加两份文件，却会看到三个改动？
+
+前两份是图和贡献说明。第三份 SHA256SUMS 是全库的文件校验清单。每个文件对应一个由内容算出的摘要，哪怕只改一个坐标，摘要通常也会改变。校验清单由程序生成。
+
+检查器另行判断图是否合法、是否重复。单独测试示例会看到 Checked 1 submission pairs。如果目录中已有别人的投稿，数字会更大。确认没有报错，差异里也没有无关文件。
+
+练习到这里就完成了
+不用 commit、push 或开 PR。正式投稿请另用干净副本，换成自己的获准公开的构型和说明。
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+5  怎样把真实成果交给老师？
+沿用第 4 页的流程，换成你自己的文件。以下用“又得到一张 200 阶 362 点图”作假设。
+
+01    在个人分支提交并推送
+
+假设你已确认新图与库内构型不等价，检查通过、来源清楚，并获得公开许可。先检查分支、昵称和邮箱。若出现 main、私人邮箱或其他人的改动，请停下来。以下命令仅用于正式投稿。
+
+git branch --show-current
+git var GIT_AUTHOR_IDENT
+git commit -m "Add a 362-point configuration for n=200"
+git push -u origin HEAD
+
+02    在 GitHub 比较分支，核对方向
+
+点 Compare & pull request。没有提示时，到原仓库点 Pull requests，再点 New pull request。如果用的是 Fork，点 compare across forks，右侧选择你自己的副本和分支。
+
+左侧 base    aiharry31/NTIL-CQBS 的 main
+右侧 compare    你实际推送的分支，例如 search/first-YOUR_ID
+
+03    点 Create pull request，填写模板
+
+先检查文件差异。下面给出一个写法，方括号处换成自己的内容，边长和点数也要据实改。
+
+PR 写法示意，未实际提交。
+标题    200 阶 362 点构型，申请收录同分新图
+来源    从［公开母图链接或空盘］出发，采用［方法］得到。
+文件    submissions/［文件主名］.txt 和同名 .json。分工详见 JSON。
+复核    在［代码版本］运行检查，结果为［实际输出］。待核事项为［说明］。
+结论    点数仍为 362。请老师复核它与已有两类图的差异。
+
+确认创建后，把 PR 链接发给老师。在 Checks 看自动检查，在 Conversation 看老师的意见。老师会核对来源、贡献和数学结论。需要补充时，在原分支修改，重做检查并提交、推送。老师重新批准后才可合入。看到 Merged 说明已合入。维护者还要另行整理构型库和索引。
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+6  让 DeepSeek 带你做第一个 PR
+在同一个对话里分段发送。每次只复制灰色框内的正文。不要把整本说明书一次发给 AI。
+
+先选一种配合方式
+普通聊天中，AI 给步骤，你在电脑上操作。工具支持本机终端时，只授权与本次投稿有关的操作。登录和公开前的检查由你自己完成。练习只用提示词 1、2，第 8 页的提示词 3 包含发布授权。
+
+提示词 1     先发这段，让 DeepSeek 了解任务
+【开始】
+请用中文带我向三点不共线项目提交一张构型图，最后拿到 PR 链接。
+原仓库 https://github.com/aiharry31/NTIL-CQBS，目标分支 main。
+先告诉我，你能否实际读取项目文件、运行本机命令、查看 GitHub？
+没有这些能力时，每次只给我一个操作，说清在哪里做、成功时看到什么。
+等我回复再继续。没看到真实输出就说“待核实”，不要模拟成功。
+
+先问我用 Windows 还是 macOS、是否接受邀请、这次练习还是真实投稿。
+检查 Git、Python 3.10 以上版本和登录状态。还没有本地仓库就指导我下载。
+若能操作电脑，先只读核对项目路径、分支、工作区、远端和登录账号。
+我已加入就用原仓库的个人分支，未加入先帮我查看邀请或指导我 Fork。
+不要动 main，不覆盖已有改动，不强推，不合并，不修改仓库权限。
+先读 CONTRIBUTING.md 和 .github/pull_request_template.md。
+读不到就请我复制公开规则。命令按我的系统给，每次解释它会改什么。
+
+只处理本次指定的公开材料。不要索取密码、验证码、令牌或学生源码。
+不要扫描私人文件，不要把未公开的数据发往外部。登录由我自己完成。
+先指导我做本机检查，展示改动、公开署名和拟提交内容，然后暂停。
+练习只做到本机检查。正式投稿也要等我明确同意才能提交、推送、建 PR。
+先让我说清楚当前分支和目标分支。现在只做第一步，先问我所需信息。
+【结束】
+
+可以这样回答它
+
+“我用 Windows，已经接受邀请。先按第 3 页的四点示例在本机练习。我自己执行命令，请先帮我检查环境。” 若需要示例，可以粘贴第 3 页已经公开的文件内容。
+只提供脱敏后的报错。不要把身份资料、私人通信或登录凭据贴进对话。
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+7  让 AI 帮你核对文件和差异
+先讲清图是怎样得到的，再整理文件。只在本机练习的同学做到这一页就结束。
+
+提示词 2     确认环境后，再发这一段
+【开始】
+请先问清我这张图的边长、点数、坐标从 0 还是 1 开始，以及来源和分工。
+坐标留在本机。我自己保存文件，或授权本机工具处理我指定的文件。
+先核对 Git 的公开作者名和 noreply 邮箱。新投稿用干净的个人分支。
+以原仓库最新 main 为起点。已有本次分支就继续用它，遇到无关改动先停下。
+
+帮我在 submissions/ 里准备同名的 .txt 和 .json，一张图对应一对文件。
+TXT 首行是 n k，后面恰好 k 行 x y，两个数用空格隔开，坐标从 0 开始。
+若原图从 1 开始，先征求我同意，在新副本中两列各减 1，保留原件。
+JSON 要有 idea、implementation、execution、ai、review、source、method。
+逐项问我，区分提出方法、写程序、运行、AI 辅助、复核、来源与步骤。
+未确认写“待核”，未使用写“无”。AI 只帮忙操作 Git 时也要如实说明。
+不要编造作者、实验过程、首次发现或最优性。不要直接修改我的点集。
+若与库中构型重复，请指出原图并建议怎样用 Issue 记录复现，不要开新图 PR。
+
+只暂存本次两份文件，按仓库规则更新 SHA256SUMS，再单独暂存清单。
+运行检查并核对差异。若失败，指出第一条报错和最小修正办法，再停下。
+若通过，告诉我分支、三份文件、检查结果和拟公开的内容，等我审核。
+现在不要 commit、push 或创建 PR。
+【结束】
+
+检查命令顺序
+
+把 ID 换成实际文件主名。Windows 可将 python3 换成 python 或 py -3，需 Python 3.10 或以上。
+
+git add submissions/ID.txt submissions/ID.json
+python3 -I -B check_submissions.py --update-manifest
+git add SHA256SUMS
+python3 -I -B check_submissions.py
+git diff --cached --stat
+git diff --cached
+
+通常只改 TXT、JSON、SHA256SUMS。若出现无关文件或报错，先停下来。练习图不要上传。正式投稿前自己核对点集、公开署名和来源。
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+8  本人确认后，再让 AI 协助发布
+分支上传到 GitHub 后就可能公开。请把第 5 页的目标、文件和检查结果再对照一次。
+
+第 3 段会授权公开，请先确认
+只有成果获准公开、提交身份和文件没有隐私信息、检查通过时，才发送下面的第 3 段。不要把它用于练习。如果只想继续检查，请明确告诉 AI 暂不发布。
+
+提示词 3     本人核对后，正式投稿才发
+【开始】
+我已核对这次的分支、三份文件、署名和差异，确认可以公开本次成果。
+请只为刚才核对过的内容提交、推送当前个人分支，并向原仓库
+aiharry31/NTIL-CQBS 的 main 建立一个 PR。若内容变了，先停下让我复核。
+先查同一分支是否有打开的 PR。有就只更新，否则用网页或 gh pr create 新建。
+按模板写标题和正文，列出边长、点数、坐标路径、来源、分工、复核命令、
+实际结果和待核事项。只有实际做过的检查才能打勾。不要替老师批准或合并。
+
+普通聊天请一步一步指导我操作。有本机授权时，先核对 origin 指向的仓库，
+再执行。最后按证据分别报告本地提交、远端分支、PR 编号和链接、检查状态。
+看不到真实 PR 链接就告诉我还差哪一步。不要把检查通过写成已经合并。
+【结束】
+
+提示词 4     如果报错或老师要求修改
+【开始】
+请根据我提供的脱敏报错或老师意见，先定位具体问题，一次只改一处。
+保留原始数据，不替我删点或换点。遇到重复图，先告诉我对应的已有构型。
+在原分支重新生成校验清单、复查并展示差异，等我确认后再推送。
+如果已有 PR，就在原 PR 上继续，不新建、不强推、不自行合并。
+【结束】
+
+最后交给老师什么？
+
+复制真实 PR 页面的网址发给老师。它应当指向原项目，结尾有实际编号。https://github.com/aiharry31/NTIL-CQBS/pull/实际编号
+
+Open 表示已提出请求。Checks 通过后仍需老师审核，Merged 才表示已合入。如果老师要求修改，先读清意见，再使用第 4 段提示词。
+
+资料与入口
+项目首页    https://github.com/aiharry31/NTIL-CQBS
+第一张坐标    https://github.com/aiharry31/NTIL-CQBS/blob/e32b161c15d926df5407d11d004fa470ee4df0b4/atlas/200-1.txt
+第二张坐标    https://github.com/aiharry31/NTIL-CQBS/blob/e32b161c15d926df5407d11d004fa470ee4df0b4/atlas/200-2.txt
+仓库是什么    https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories
+GitHub 协作流程    https://docs.github.com/en/get-started/using-github/github-flow
+PR 原理    https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests
+分支与差异    https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-comparing-branches-in-pull-requests
+项目审核人    https://github.com/aiharry31/NTIL-CQBS/blob/main/.github/CODEOWNERS
+报告问题或复现    https://github.com/aiharry31/NTIL-CQBS/issues
+学生投稿规则    https://github.com/aiharry31/NTIL-CQBS/blob/main/CONTRIBUTING.md
+提交目录    https://github.com/aiharry31/NTIL-CQBS/tree/main/submissions
+检查程序    https://github.com/aiharry31/NTIL-CQBS/blob/main/check_submissions.py
+参与指南    https://github.com/aiharry31/NTIL-CQBS/blob/main/CONTRIBUTING.md
+提交邮箱设置    https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address
+创建 Fork    https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo
+接受邀请    https://github.com/aiharry31/NTIL-CQBS/invitations
+新建 PR    https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request
+从 Fork 提交    https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork
+项目 PR 模板    https://github.com/aiharry31/NTIL-CQBS/blob/main/.github/pull_request_template.md
+查看项目 PR    https://github.com/aiharry31/NTIL-CQBS/pulls
+项目参与指南    https://github.com/aiharry31/NTIL-CQBS/blob/main/CONTRIBUTING.md
+贡献说明    https://github.com/aiharry31/NTIL-CQBS/blob/main/submissions/README.md
+PR 模板    https://github.com/aiharry31/NTIL-CQBS/blob/main/.github/pull_request_template.md
+项目 PR 列表    https://github.com/aiharry31/NTIL-CQBS/pulls
+查看检查    https://github.com/aiharry31/NTIL-CQBS/actions

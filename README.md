@@ -1,5 +1,7 @@
 # NTIL-CQBS · 三点不共线
 
+**[学生参与](docs/students/README.md)** · [注册 GitHub，提交第一个 PR（PDF）](docs/students/github-pr.pdf) · [PR 原理与 DeepSeek 实例（PDF）](docs/students/deepseek-pr.pdf) · [逐段复制提示词](docs/students/README.md#提示词-1)
+
 [参与研究 · Contributing](CONTRIBUTING.md) · [贡献记录与分工](submissions/README.md) · [报告问题](https://github.com/aiharry31/NTIL-CQBS/issues)
 
 **[构型库](atlas/README.md) · [按边长查询](atlas/orders.csv) · [按点数查询](atlas/counts.csv) · [百阶 192 点的 259 类坐标](atlas/100-192.csv)**
