@@ -20,7 +20,13 @@ python3 -I -B diagonals/src/diagproof.py diagonals/checks/WeightsA/b*.json > "$t
 cmp "$tmp/result.json" diagonals/checks/WeightsA/proof.json
 python3 -B plot.py > "$tmp/witnesses.svg"
 cmp "$tmp/witnesses.svg" docs/witnesses.svg
+python3 -I -B atlas/read.py 100 192 255 --seen > "$tmp/student"
+cmp "$tmp/student" atlas/student-run.txt
 if [ "${1:-}" = "--full" ]; then
+    python3 -I -B atlas/read.py --check
+    c++ -O3 -std=c++17 atlas/validate.cpp -o "$tmp/atlas"
+    python3 -I -B atlas/read.py --derived > "$tmp/recipe-input"
+    "$tmp/atlas" --derived < "$tmp/recipe-input"
     python3 -I -B orders/index.py
     python3 -I -B orders/credits.py
     python3 -I -B orders/eight/check.py

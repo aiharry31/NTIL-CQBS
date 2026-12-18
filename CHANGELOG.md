@@ -1,5 +1,11 @@
 # Research snapshots
 
+## 2026-12-18 · Configuration archive through SET6
+
+- [1,222,864 classes over 1,147 sizes](atlas/orders.csv). Includes all 13,328 classes from the 282-run study. All 1,067 selections can now be recovered offline.
+- [259 classes at 100 × 100 with 192 points](atlas/100-192.csv), including a separately credited student run, and both 362-point classes at 200 × 200. The lower bounds for these sizes are unchanged.
+- [Extraction, source flags and independent geometry checks](atlas/README.md). Earlier counts remain attached to their original experiments.
+
 ## 2026-12-18 · 362 points and a finite interval certificate
 
 - [362 points at n = 200](orders/range201/README.md). The same coordinates close the strict 1.8n bound through n = 201. Includes 71 witnesses with source credits, TXT, CSV and RLE for the endpoint, a Python verifier and a separate integer determinant check.

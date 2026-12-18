@@ -1,5 +1,11 @@
 # NTIL-CQBS · 三点不共线
 
+**[构型库](atlas/README.md) · [按边长查询](atlas/orders.csv) · [按点数查询](atlas/counts.csv) · [百阶 192 点的 259 类坐标](atlas/100-192.csv)**
+
+本次收录 **1,147 个边长、1,222,864 类构型**，包括同分图、搜索中途的合法点图和公开对照图。按同阶方阵的旋转和镜像去重。100 阶 192 点有 259 类，200 阶 362 点有[两类](atlas/README.md)。类数增加，两个边长的构造下界不变。全部 1,067 份选图均可离线取出。
+
+The [configuration archive](atlas/README.md) covers 1,147 grid sizes. Its 259 classes of 192 points on the 100 × 100 grid include 258 from the teacher-led, AI-assisted work and one distinct [student-run result](atlas/student-run.txt). The archive counts recorded configurations up to square symmetry. Exhaustiveness and optimality remain open.
+
 [200 阶 362 点](orders/range201/points/200_362.txt) · [2 至 201 阶证明](orders/range201/README.md) · [1,067 阶点数与贡献](orders/batch53/current.csv) · [逐阶改进与点图下载](orders/batch53/README.md) · [研究摘要](docs/research.md) · [复核方法](docs/verification.md)
 
 ## New results · 2026-12-18
@@ -18,7 +24,7 @@ Run `python3 -I -B orders/range201/check.py` from the repository root to verify 
 
 **How many points can we place on a 100 × 100 integer grid if no line may contain three?**
 
-We exhibit two disjoint sets of 192 points. Each is invariant under a quarter-turn. An exact check of either set gives a lower bound. The upper bound of 200 follows by counting at most two points per row.
+Two early examples, S01 and S02, are disjoint sets of 192 points. Each is invariant under a quarter-turn. An exact check of either set gives a lower bound. The upper bound of 200 follows by counting at most two points per row.
 
 $$192 \leq D(100) \leq 200.$$
 
@@ -90,12 +96,13 @@ $$192 \leq D(100) \leq 200.$$
 | 参与者 | 具体贡献 |
 |---|---|
 | 两名学生 | 在教师介入前合作得到 [186 点图 C](data/featured/C.txt)，探索旋转对称、随机搜索和局部换点。从公开的 184 点图 P 出发，一次保留的运行能在第 436,246 步重现 C。 |
+| 学生自主运行 | [百阶 192 点](atlas/student-run.txt)与教师侧 258 类均不等价。此处确认的是学生亲自运行，程序作者与算法来源待核实。 |
 | 其他同学 | 运用 AI 工具参与计算探索。校内还提供了跨阶实验所用的原版 C++ 程序和构造材料。[校内 188 点图 A](data/featured/A.txt) 单独留证，个人分工仍待确认。 |
 | 教师 | 转交 [190 点图 E](data/featured/E.txt)，其发现者待核。组织坐标复核与对外学术交流，发起后续空盘搜索、方法对照和局部替换实验。 |
-| AI 工具 | 编写和运行后续搜索与验证程序，协助分析和整理研究结果。教师侧得到 T01–T05 五类 190 点图和 S01、S02 两类 192 点图。两次 192 点搜索均从空盘开始。 |
+| AI 工具 | 编写和运行后续搜索与验证程序，协助分析和整理研究结果。教师侧早期得到 T01–T05 五类 190 点图，S01、S02 两次 192 点搜索均从空盘开始。后续搜索与固定核心补点使教师侧的 192 点构型合计达到 258 类。 |
 | 外部研究者 | kiro_conic 提供公开起点 [P](data/featured/P.txt)。Thomas Prellberg 公开了对照图 [B](data/featured/B.txt) 和构造目录。更多贡献见[来源与引用](docs/provenance.md)。 |
 
-Two students obtained C before the teacher joined. Other students also used AI tools to explore computational approaches. The teacher initiated follow-up studies. AI tools implemented and ran the two 192-point searches from empty grids. The students’ exploration informed the work. Neither run used student code or started from student coordinates.
+Two students obtained C before the teacher joined. Other students also used AI tools to explore computational approaches. The teacher initiated follow-up studies. AI tools implemented and ran the original S01 and S02 searches from empty grids. The students’ exploration informed the work. Neither run used student code or started from student coordinates.
 
 ### 当前逐阶贡献
 
@@ -158,7 +165,7 @@ python3 -I -B verify.py
 | 问题 | 这批数据能回答什么 | 入口 |
 |---|---|---|
 | 百阶探索从哪里开始 | 学生的 186 点、另一份校内 188 点和收到的 190 点分别留证。后续独立计算得到 T01–T05 和 S01、S02 | [原始方位的匿名坐标](data/featured/) |
-| 百阶能构造多少种图 | 按方阵八种对称去重，已给出 14,216 类 190 点、116 类 191 点、2 类 192 点。共 14,334 类 | [重建整组数据](family/) |
+| 百阶能构造多少种图 | 本次归档有 14,310 类 190 点、116 类 191 点和 259 类 192 点。含其他点数共 80,737 类 | [全表](atlas/counts.csv) · [早期 14,334 类](family/) |
 | 188 点核心还能怎样移动 | 从 3,174 个起点出发，每步最多换六组，恰好可达 3,237 类。E 对应的 H 和 J 在[至多换十一整组](docs/local.md)时只能互换 | [邻域复核](walk/neighbours.md) |
 | 换一种对称要求能否多补点 | 27 种不同删法中，半转对称比四分之一转对称多补 4 点的有 1 种，多补 2 点的有 9 种，另 17 种相同 | [逐项补法](walk/refill.csv) |
 | 怎样选择要删的组 | 从相同的 27 个起点调整删法。优先看能同时补几组，比优先看有几组可选，22 次补得更多、5 次相同 | [方法与实例](walk/neighbours.md) · [配对数据](walk/moves.csv) |

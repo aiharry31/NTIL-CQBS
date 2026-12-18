@@ -1,5 +1,7 @@
 # 从摆点到换点
 
+[SET6 与学生自主运行的百阶 192 点构型](../atlas/100-192.csv)合计 259 类。各项早期试验仍按当时的输入集计数。[逐阶构型库](../atlas/README.md)
+
 [返回首页](../README.md) · [复算方法](verification.md) · [来源与归属](provenance.md)
 
 ## 当前结果

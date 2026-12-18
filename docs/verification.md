@@ -1,5 +1,7 @@
 # 复算指南 · Reproduction
 
+[构型库的提取与整数复核](../atlas/README.md)涵盖同分图、已留存的中途命中与 1,067 份选图。
+
 [首页](../README.md) · [研究问题](research.md) · [数据来源](provenance.md)
 
 To verify the [finite certificate](../orders/range201/README.md) alone, run `python3 -I -B orders/range201/check.py`. Run `python3 -I -B orders/range201/formats.py` for the 362-point TXT, CSV and RLE. Both are included in `sh check.sh`. To **repeat the searches** for 172 and 200, see [the separate replay instructions](../orders/cycles/README.md).
