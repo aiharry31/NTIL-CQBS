@@ -22,6 +22,8 @@ python3 -B plot.py > "$tmp/witnesses.svg"
 cmp "$tmp/witnesses.svg" docs/witnesses.svg
 python3 -I -B atlas/read.py 100 192 255 --seen > "$tmp/student"
 cmp "$tmp/student" atlas/student-run.txt
+python3 -I -B atlas/read.py 100 192 260 --seen > "$tmp/student2"
+cmp "$tmp/student2" atlas/student-run-2.txt
 if [ "${1:-}" = "--full" ]; then
     python3 -I -B atlas/read.py --check
     c++ -O3 -std=c++17 atlas/validate.cpp -o "$tmp/atlas"

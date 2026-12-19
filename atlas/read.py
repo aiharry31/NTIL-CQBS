@@ -10,7 +10,7 @@ from pathlib import Path
 import sys
 
 ROOT = Path(__file__).resolve().parent
-STREAM_HASH = '249d2d642808eac64e0c6a733a2b8ddb42f3b48fe828ead7d03211adfeddf1a5'
+STREAM_HASH = '65b98b388db7d12d12168280c658055ada78355b7a128c445436769172b69c42'
 
 
 def require(condition, reason):
@@ -93,8 +93,8 @@ def integers(raw):
     require(not shift, 'truncated integer')
 
 
-def records(size=None, points=None):
-    for b in table('blocks.csv'):
+def blocks(index, size, points):
+    for b in table(index):
         if size is not None and not int(b['first']) <= size <= int(b['last']):
             continue
         j = int(b['block'])
@@ -125,6 +125,44 @@ def records(size=None, points=None):
         require(next(it,None) is None, f'extra data {j}')
 
 
+def merged(size=None, points=None):
+    """Merge two canonical streams. A repeated class may add sources and poses."""
+    base = blocks('blocks.csv', size, points)
+    updates = blocks('updates.csv', size, points)
+    a, b = next(base, None), next(updates, None)
+    while a is not None and b is not None:
+        left, right = (a[0], a[1], a[-1]), (b[0], b[1], b[-1])
+        if left < right:
+            yield a
+            a = next(base, None)
+        elif right < left:
+            yield b
+            b = next(updates, None)
+        else:
+            n,k,m,s,r,c,v = a
+            require(r == b[4], 'inconsistent rotation')
+            yield n,k,m | b[2],s | b[3],r,c + b[5],v
+            a, b = next(base, None), next(updates, None)
+    if a is not None:
+        yield a
+        yield from base
+    if b is not None:
+        yield b
+        yield from updates
+
+
+def records(size=None, points=None):
+    # Preserve the published file numbers for lookups, including PR duplicate reports.
+    if (size, points) == (100, 192):
+        by_hash = {sha(text(100, transform(100, row[-1], 0))): row
+                   for row in merged(size, points)}
+        for item in table('100-192.csv'):
+            yield by_hash.pop(item['sha256'])
+        require(not by_hash, 'unindexed 192-point class')
+    else:
+        yield from merged(size, points)
+
+
 def transform(n, v, op):
     result = []
     for q in v:
@@ -139,7 +177,13 @@ def transform(n, v, op):
 
 def audit(stream):
     counts = {}
-    peaks = list(table('100-192.csv'))
+    peaks = {}
+    for i,p in enumerate(table('100-192.csv'), 1):
+        require(int(p['index']) == i and p['path'] == f'100/{i:03d}.txt', '192 index')
+        require(p['sha256'] not in peaks, 'duplicate 192-point class')
+        peaks[p['sha256']] = p
+    students = {'student_run': 'student-run.txt', 'student_run_2': 'student-run-2.txt'}
+    teacher_ids = set()
     h = hashlib.sha256()
     for n,k,m,s,r,c,v in records():
         line = (' '.join(map(str,(n,k,m,s,r,c,*v))) + '\n').encode()
@@ -156,14 +200,17 @@ def audit(stream):
         if (n,k) == (200,362):
             require(text(n,transform(n,v,0)) == (ROOT/f'200-{a[0]}.txt').read_bytes(), '362')
         if (n,k) == (100,192):
-            if m & (1 << 20):
-                require(s == 16 and text(n,transform(n,v,4)) ==
-                        (ROOT/'student-run.txt').read_bytes(), 'student-run')
-            p = peaks[a[0]-1]
             data = text(n,transform(n,v,0))
-            require(int(p['index']) == a[0] and int(p['rotation']) == r
-                    and (ROOT/p['path']).read_bytes() == data and sha(data) == p['sha256'], '192')
-    require(h.hexdigest() == STREAM_HASH and len(peaks) == counts[100,192][0], 'stream hash')
+            p = peaks.pop(sha(data))
+            require(int(p['rotation']) == r and (ROOT/p['path']).read_bytes() == data, '192')
+            if m & (1 << 20):
+                original = ROOT / students.pop(p['example'])
+                require(not p['SET11'] and s == 16 and
+                        text(n,transform(n,v,4)) == original.read_bytes(), 'student-run')
+            else:
+                teacher_ids.add(int(p['SET11']))
+    require(not peaks and not students and teacher_ids == set(range(1,354)), 'SET11')
+    require(h.hexdigest() == STREAM_HASH, 'stream hash')
     require(counts == {(int(b['n']),int(b['k'])): list(map(int,list(b.values())[2:]))
                        for b in table('counts.csv')}, 'counts')
     require({key:a[7] for key,a in counts.items() if a[7]} ==

@@ -1,5 +1,11 @@
 # Research snapshots
 
+## 2026-12-19 · Configuration archive through SET11
+
+- [15,086 additional classes at 12 grid sizes](atlas/changes-20261219.csv), bringing the archive to 1,237,950 classes. The maximum point count at each size is unchanged.
+- [355 classes of 192 points at n = 100](atlas/100-192.csv). Files 001–259 are unchanged. File 260 records the second student run. Files 261–355 cover 95 additional teacher-led, AI-assisted results, including 76 local variants.
+- The [archive reader](atlas/read.py) merges the new blocks with the base archive for extraction, verification and duplicate checks.
+
 ## 2026-12-18 · Configuration archive through SET6
 
 - [1,222,864 classes over 1,147 sizes](atlas/orders.csv). Includes all 13,328 classes from the 282-run study. All 1,067 selections can now be recovered offline.
