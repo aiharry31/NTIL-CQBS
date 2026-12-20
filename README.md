@@ -4,6 +4,8 @@
 
 [参与研究 · Contributing](CONTRIBUTING.md) · [贡献记录与分工](submissions/README.md) · [报告问题](https://github.com/aiharry31/NTIL-CQBS/issues)
 
+**[浏览百阶 192 点图册](atlas/gallery/README.md)** · [从第 001 张开始](atlas/gallery/view/001.md) · [按组看缩略图](atlas/gallery/001.md) · 学生自主运行 [255](atlas/gallery/view/255.md) · [260](atlas/gallery/view/260.md)
+
 **[构型库](atlas/README.md) · [按边长查询](atlas/orders.csv) · [按点数查询](atlas/counts.csv) · [百阶 192 点的 394 类坐标](atlas/100-192.csv) · [国际公开目录收录](#international-catalogue)**
 
 **2026-12-21 更新**　100 × 100 方格上的 192 点构型从 355 类增至 **394 类**。其中 392 类来自教师发起、AI 辅助的研究，另两类来自学生自主运行（[第 255 类](atlas/student-run.txt)、[第 260 类](atlas/student-run-2.txt)）。[新增的 39 类](atlas/100-192.csv)编号为 356–394。原有编号和坐标不变。

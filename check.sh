@@ -3,6 +3,7 @@ set -eu
 export LC_ALL=C
 cd "$(dirname "$0")"
 shasum -a 256 -c SHA256SUMS >/dev/null
+python3 -I -B atlas/gallery.py
 python3 -B -m unittest test_verify
 python3 -I -B verify.py
 python3 -I -B orders/range201/check.py
