@@ -10,7 +10,7 @@ from pathlib import Path
 import sys
 
 ROOT = Path(__file__).resolve().parent
-STREAM_HASH = '65b98b388db7d12d12168280c658055ada78355b7a128c445436769172b69c42'
+STREAM_HASH = '16ea465e18156efd879140d4b160047d9599c6457f3373c2518dc580e38265b2'
 
 
 def require(condition, reason):
@@ -125,10 +125,8 @@ def blocks(index, size, points):
         require(next(it,None) is None, f'extra data {j}')
 
 
-def merged(size=None, points=None):
+def combine(base, updates):
     """Merge two canonical streams. A repeated class may add sources and poses."""
-    base = blocks('blocks.csv', size, points)
-    updates = blocks('updates.csv', size, points)
     a, b = next(base, None), next(updates, None)
     while a is not None and b is not None:
         left, right = (a[0], a[1], a[-1]), (b[0], b[1], b[-1])
@@ -149,6 +147,13 @@ def merged(size=None, points=None):
     if b is not None:
         yield b
         yield from updates
+
+
+def merged(size=None, points=None):
+    result = blocks('blocks.csv', size, points)
+    for index in ('updates.csv', 'updates-20261221.csv'):
+        result = combine(result, blocks(index, size, points))
+    return result
 
 
 def records(size=None, points=None):
@@ -175,6 +180,44 @@ def transform(n, v, op):
     return sorted(result)
 
 
+def check_190():
+    # Each recorded extension can be replayed from a published 188-point representative.
+    pairs = {int(p['index_190']): p for p in table('100-190-pairs.csv')}
+    methods = {int(p['index_190']): p for p in table('100-190-student-method.csv')}
+    require(len(pairs) == 2821 and len(methods) == 7 and
+            len(pairs.keys() & methods.keys()) == 5, '190 sources')
+    needed = {int(p['index_188']) for p in pairs.values()}
+    bases = {i: v for i,(_,_,m,_,_,_,v) in enumerate(records(100,188), 1)
+             if i in needed and m & (1 << 22)}
+    old = {tuple(row[-1]) for row in combine(blocks('blocks.csv',100,190),
+                                             blocks('updates.csv',100,190))}
+    require(len(old) == 14310, 'previous 190 count')
+    observed = 0
+    for i,(_,_,m,s,_,_,v) in enumerate(records(100,190), 1):
+        require(bool(m & (1 << 23)) == (i in pairs) and
+                bool(m & (1 << 24)) == (i in methods), '190 flags')
+        previous = tuple(v) in old
+        require(previous or i in pairs or i in methods, 'missing 190 source')
+        if i in pairs:
+            p = pairs.pop(i)
+            b = bases[int(p['index_188'])]
+            q = int(p['point_id'])
+            u, w = int(p['pose_188']), int(p['pose_190'])
+            require(0 <= u < 8 and 0 <= w < 8 and 0 <= q < 10000 and
+                    int(p['in_previous_190']) == previous, 'pair reference')
+            restored = transform(100,b,u) + [divmod(q,100), divmod(9999-q,100)]
+            require(sorted(restored) == transform(100,v,w), 'pair replay')
+        if i in methods:
+            p = methods.pop(i)
+            ops = set(map(int,p['observed_poses'].split()))
+            require(not previous and int(p['also_paired']) == bool(m & (1 << 23))
+                    and p['sha256'] == sha(text(100,transform(100,v,0)))
+                    and ops and all(0 <= op < 8 and s & (1 << op) for op in ops),
+                    'student method')
+            observed += len({tuple(transform(100,v,op)) for op in ops})
+    require(not pairs and not methods and observed == 13, '190 coverage')
+
+
 def audit(stream):
     counts = {}
     peaks = {}
@@ -184,6 +227,8 @@ def audit(stream):
         peaks[p['sha256']] = p
     students = {'student_run': 'student-run.txt', 'student_run_2': 'student-run-2.txt'}
     teacher_ids = set()
+    changes = {int(p['k']): p for p in table('changes-20261221.csv')}
+    sources = {k: [0]*5 for k in changes}
     h = hashlib.sha256()
     for n,k,m,s,r,c,v in records():
         line = (' '.join(map(str,(n,k,m,s,r,c,*v))) + '\n').encode()
@@ -197,6 +242,10 @@ def audit(stream):
         a[{4:3,2:4,1:5}[r]] += 1
         for i,bit in enumerate((2,3,6,7,8,12,16,17,18,20),6):
             a[i] += (m >> bit) & 1
+        if m >> 21:
+            require(n == 100 and k in changes, 'unexpected update')
+            for j in range(5):
+                sources[k][j] += (m >> (21+j)) & 1
         if (n,k) == (200,362):
             require(text(n,transform(n,v,0)) == (ROOT/f'200-{a[0]}.txt').read_bytes(), '362')
         if (n,k) == (100,192):
@@ -205,11 +254,21 @@ def audit(stream):
             require(int(p['rotation']) == r and (ROOT/p['path']).read_bytes() == data, '192')
             if m & (1 << 20):
                 original = ROOT / students.pop(p['example'])
-                require(not p['SET11'] and s == 16 and
+                require(not p['SET11'] and not p['teacher_id'] and
+                        not (m & (1 << 21)) and s == 16 and
                         text(n,transform(n,v,4)) == original.read_bytes(), 'student-run')
             else:
-                teacher_ids.add(int(p['SET11']))
-    require(not peaks and not students and teacher_ids == set(range(1,354)), 'SET11')
+                j = int(p['teacher_id'])
+                require(m & (1 << 21) and p['SET11'] == (str(j) if j <= 353 else ''),
+                        'teacher cross-reference')
+                teacher_ids.add(j)
+    require(not peaks and not students and teacher_ids == set(range(1,393)), '192 coverage')
+    for k,p in changes.items():
+        require(int(p['n']) == 100 and int(p['before']) + int(p['added']) ==
+                int(p['after']) == counts[100,k][0] and
+                sources[k] == list(map(int,list(p.values())[5:])), '100 changes')
+    require(sum(int(p['added']) for p in changes.values()) == 18299, '100 additions')
+    check_190()
     require(h.hexdigest() == STREAM_HASH, 'stream hash')
     require(counts == {(int(b['n']),int(b['k'])): list(map(int,list(b.values())[2:]))
                        for b in table('counts.csv')}, 'counts')

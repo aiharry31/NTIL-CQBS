@@ -4,15 +4,37 @@
 
 [参与研究 · Contributing](CONTRIBUTING.md) · [贡献记录与分工](submissions/README.md) · [报告问题](https://github.com/aiharry31/NTIL-CQBS/issues)
 
-**[构型库](atlas/README.md) · [按边长查询](atlas/orders.csv) · [按点数查询](atlas/counts.csv) · [百阶 192 点的 355 类坐标](atlas/100-192.csv)**
+**[构型库](atlas/README.md) · [按边长查询](atlas/orders.csv) · [按点数查询](atlas/counts.csv) · [百阶 192 点的 394 类坐标](atlas/100-192.csv) · [国际公开目录收录](#international-catalogue)**
 
-**2026-12-19 更新**　100 × 100 方格上，192 点构型从 259 类增至 **355 类**。教师发起、AI 辅助的搜索累计得到 353 类。学生自主运行得到的[第一张](atlas/student-run.txt)和[第二张](atlas/student-run-2.txt)各成一类。按正方形的旋转和镜像去重，百阶目前仍以 192 点为最高。
+**2026-12-21 更新**　100 × 100 方格上的 192 点构型从 355 类增至 **394 类**。其中 392 类来自教师发起、AI 辅助的研究，另两类来自学生自主运行（[第 255 类](atlas/student-run.txt)、[第 260 类](atlas/student-run-2.txt)）。[新增的 39 类](atlas/100-192.csv)编号为 356–394。原有编号和坐标不变。
 
-[本次增量表](atlas/changes-20261219.csv)列出 12 个边长新增的 15,086 类构型，其中包括百阶 188 点的 14,180 类。各阶最高点数保持不变。全库覆盖 **1,147 个边长、1,237,950 类构型**，包括同分图、搜索中途的合法点图和公开对照图。200 阶 362 点有[两类](atlas/README.md)。全部 1,067 份选图均可离线取出。
+本次在百阶[净增 18,299 类](atlas/changes-20261221.csv)，其中 188 点增加 13,506 类，190 点增加 2,719 类，192 点增加 39 类，其他点数增加 2,035 类。按正方形的旋转和镜像去重，百阶共 **113,672 类**，已收录的最高点数仍为 192。全库覆盖 **1,147 个边长、1,256,249 类构型**。
 
-The [configuration archive](atlas/README.md) covers 1,147 grid sizes. The 355 classes of 192 points on the 100 × 100 grid include 353 from teacher-led, AI-assisted work and two distinct student runs ([first](atlas/student-run.txt), [second](atlas/student-run-2.txt)). The archive counts recorded configurations up to square symmetry. Exhaustiveness and optimality remain open.
+The [archive](atlas/README.md) now contains 394 distinct classes of 192 points on the 100 × 100 grid up to rotations and reflections. Teacher-led, AI-assisted work accounts for 392 classes. Students obtained the other two in their own runs. The archive includes intermediate configurations and ties. Optimality remains open.
 
 [200 阶 362 点](orders/range201/points/200_362.txt) · [2 至 201 阶证明](orders/range201/README.md) · [1,067 阶点数与贡献](orders/batch53/current.csv) · [逐阶改进与点图下载](orders/batch53/README.md) · [研究摘要](docs/research.md) · [复核方法](docs/verification.md)
+
+<a id="international-catalogue"></a>
+
+## International Catalogue · 国际公开目录收录
+
+截至 2026-12-21，Thomas Prellberg 教授维护的 [No three in line 目录](https://thomasprellberg.github.io/ntil/)收录了本项目以下 11 个边长的代表构型。点击边长可查看目录中的点图与署名，点击提交编号可查阅原始记录。各阶点数给出构造下界，目录会随新结果更新。
+
+The grid links open the live catalogue. Each issue links to the original submission and its attribution.
+
+| 方格 · Grid | 点数 · Points | 原始提交 · Issue |
+|---:|---:|---:|
+| [100 × 100](https://thomasprellberg.github.io/ntil/#n=100) | 192 | [#6](https://github.com/ThomasPrellberg/ntil/issues/6) |
+| [200 × 200](https://thomasprellberg.github.io/ntil/#n=200) | 362 | [#7](https://github.com/ThomasPrellberg/ntil/issues/7) |
+| [387 × 387](https://thomasprellberg.github.io/ntil/#n=387) | 672 | [#9](https://github.com/ThomasPrellberg/ntil/issues/9) |
+| [404 × 404](https://thomasprellberg.github.io/ntil/#n=404) | 700 | [#15](https://github.com/ThomasPrellberg/ntil/issues/15) |
+| [500 × 500](https://thomasprellberg.github.io/ntil/#n=500) | 872 | [#16](https://github.com/ThomasPrellberg/ntil/issues/16) |
+| [512 × 512](https://thomasprellberg.github.io/ntil/#n=512) | 886 | [#17](https://github.com/ThomasPrellberg/ntil/issues/17) |
+| [604 × 604](https://thomasprellberg.github.io/ntil/#n=604) | 1,024 | [#14](https://github.com/ThomasPrellberg/ntil/issues/14) |
+| [620 × 620](https://thomasprellberg.github.io/ntil/#n=620) | 1,048 | [#10](https://github.com/ThomasPrellberg/ntil/issues/10) |
+| [755 × 755](https://thomasprellberg.github.io/ntil/#n=755) | 1,275 | [#11](https://github.com/ThomasPrellberg/ntil/issues/11) |
+| [844 × 844](https://thomasprellberg.github.io/ntil/#n=844) | 1,422 | [#13](https://github.com/ThomasPrellberg/ntil/issues/13) |
+| [1228 × 1228](https://thomasprellberg.github.io/ntil/#n=1228) | 2,040 | [#12](https://github.com/ThomasPrellberg/ntil/issues/12) |
 
 ## New results · 2026-12-18
 
@@ -102,10 +124,11 @@ $$192 \leq D(100) \leq 200.$$
 | 参与者 | 具体贡献 |
 |---|---|
 | 两名学生 | 在教师介入前合作得到 [186 点图 C](data/featured/C.txt)，探索旋转对称、随机搜索和局部换点。从公开的 184 点图 P 出发，一次保留的运行能在第 436,246 步重现 C。 |
-| 学生自主运行 | 百阶 192 点的[第 255 类](atlas/100/255.txt)与[第 260 类](atlas/100/260.txt)彼此不等价，也与教师侧 353 类均不等价。此处确认的是学生亲自运行，程序作者与算法来源待核实。 |
+| 学生自主运行 | 百阶 192 点的[第 255 类](atlas/100/255.txt)与[第 260 类](atlas/100/260.txt)彼此不等价，也与教师侧 392 类均不等价。此处确认的是学生亲自运行，程序作者与算法来源待核实。 |
+| 学生提出的搜索与评分方案 | 教师发起对照实验，AI 按学生方案编程并运行。得到的 13 个不同坐标集归为 [7 类 190 点图](atlas/100-190-student-method.csv)，其中 5 类也能从已存的 188 点图补点得到。两条来源均保留，每类只计一次。 |
 | 其他同学 | 运用 AI 工具参与计算探索。校内还提供了跨阶实验所用的原版 C++ 程序和构造材料。[校内 188 点图 A](data/featured/A.txt) 单独留证，个人分工仍待确认。 |
 | 教师 | 转交 [190 点图 E](data/featured/E.txt)，其发现者待核。组织坐标复核与对外学术交流，发起后续空盘搜索、方法对照和局部替换实验。 |
-| AI 工具 | 编写和运行后续搜索与验证程序，协助分析和整理研究结果。教师侧早期得到 T01–T05 五类 190 点图，S01、S02 两次 192 点搜索均从空盘开始。后续搜索与固定核心补点使教师侧的 192 点构型合计达到 353 类，含由已知构型局部换点得到的变体。 |
+| AI 工具 | 编写和运行后续搜索与验证程序，协助分析和整理研究结果。教师侧早期得到 T01–T05 五类 190 点图，S01、S02 两次 192 点搜索均从空盘开始。后续搜索与固定核心补点使教师侧的 192 点构型合计达到 392 类，含由已知构型局部换点得到的变体。 |
 | 外部研究者 | kiro_conic 提供公开起点 [P](data/featured/P.txt)。Thomas Prellberg 公开了对照图 [B](data/featured/B.txt) 和构造目录。更多贡献见[来源与引用](docs/provenance.md)。 |
 
 Two students obtained C before the teacher joined. Other students also used AI tools to explore computational approaches. The teacher initiated follow-up studies. AI tools implemented and ran the original S01 and S02 searches from empty grids. The students’ exploration informed the work. Neither run used student code or started from student coordinates.
@@ -171,7 +194,7 @@ python3 -I -B verify.py
 | 问题 | 这批数据能回答什么 | 入口 |
 |---|---|---|
 | 百阶探索从哪里开始 | 学生的 186 点、另一份校内 188 点和收到的 190 点分别留证。后续独立计算得到 T01–T05 和 S01、S02 | [原始方位的匿名坐标](data/featured/) |
-| 百阶能构造多少种图 | 本次归档有 14,310 类 190 点、116 类 191 点和 355 类 192 点。含其他点数共 95,373 类 | [全表](atlas/counts.csv) · [早期 14,334 类](family/) |
+| 百阶能构造多少种图 | 本次归档有 17,029 类 190 点、116 类 191 点和 394 类 192 点。含其他点数共 113,672 类 | [全表](atlas/counts.csv) · [早期 14,334 类](family/) |
 | 188 点核心还能怎样移动 | 从 3,174 个起点出发，每步最多换六组，恰好可达 3,237 类。E 对应的 H 和 J 在[至多换十一整组](docs/local.md)时只能互换 | [邻域复核](walk/neighbours.md) |
 | 换一种对称要求能否多补点 | 27 种不同删法中，半转对称比四分之一转对称多补 4 点的有 1 种，多补 2 点的有 9 种，另 17 种相同 | [逐项补法](walk/refill.csv) |
 | 怎样选择要删的组 | 从相同的 27 个起点调整删法。优先看能同时补几组，比优先看有几组可选，22 次补得更多、5 次相同 | [方法与实例](walk/neighbours.md) · [配对数据](walk/moves.csv) |
@@ -185,4 +208,4 @@ python3 -I -B verify.py
 
 ## 公开范围 · Scope
 
-This is a research snapshot. No claim of global priority, optimality, peer review or acceptance into an external catalogue is made. The repository contains anonymous coordinates, project-side code and research summaries. Student source code and full manuscripts are excluded. See [sources and attribution](docs/provenance.md) before citing or reusing results.
+This is a research snapshot. The [11 catalogue entries](#international-catalogue) document specific constructions. Global priority, optimality and peer review are separate questions. The repository contains anonymous coordinates, project-side code and research summaries. Student source code and full manuscripts are excluded. See [sources and attribution](docs/provenance.md) before citing or reusing results.

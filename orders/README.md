@@ -183,4 +183,4 @@ python3 -I -B orders/index.py --bases boards --board 178 --out n178.txt
 python3 -I -B orders/index.py --bases boards --verify-derived
 ~~~
 
-index.py 重算总表、筛选表和历史原版程序表，逐一验证小规模构造与命中，校对单图下载和历史数据。credits.py 追溯全部调查试验的输入链，重算逐阶贡献表。完整坐标检查见[复算指南](../docs/verification.md)。本项目未向外部目录提交这些结果。
+index.py 重算总表、筛选表和历史原版程序表，逐一验证小规模构造与命中，校对单图下载和历史数据。credits.py 追溯全部调查试验的输入链，重算逐阶贡献表。完整坐标检查见[复算指南](../docs/verification.md)。本页保留历史对照。后来收录的 11 项见[国际公开目录收录](../README.md#international-catalogue)。

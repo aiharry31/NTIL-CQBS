@@ -1,5 +1,12 @@
 # Research snapshots
 
+## 2026-12-21 · 100 × 100 archive and international catalogue
+
+- [18,299 additional classes](atlas/changes-20261221.csv) bring the 100 × 100 archive to 113,672 classes and the full archive to 1,256,249 across 1,147 sizes. The maximum point counts are unchanged.
+- [192 points](atlas/100-192.csv) now have 394 classes. Files 001–355 are unchanged. Files 356–394 extend the teacher-led, AI-assisted series to 392. Student runs retain numbers 255 and 260.
+- [2,821 paired extensions](atlas/100-190-pairs.csv) reproduce 190-point configurations from 188-point bases. Of these, 104 were already archived. [Seven classes from a student-proposed method](atlas/100-190-student-method.csv) overlap five paired extensions, for 2,719 additions at 190 points. The reader checks every extension and the overlapping credits offline.
+- The [international catalogue section](README.md#international-catalogue) links 11 grids and their submission records.
+
 ## 2026-12-19 · Configuration archive through SET11
 
 - [15,086 additional classes at 12 grid sizes](atlas/changes-20261219.csv), bringing the archive to 1,237,950 classes. The maximum point count at each size is unchanged.
