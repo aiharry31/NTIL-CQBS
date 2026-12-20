@@ -20,23 +20,46 @@ The [archive](atlas/README.md) now contains 394 distinct classes of 192 points o
 
 ## International Catalogue · 国际公开目录收录
 
-截至 2026-12-21，Thomas Prellberg 教授维护的 [No three in line 目录](https://thomasprellberg.github.io/ntil/)收录了本项目以下 11 个边长的代表构型。点击边长可查看目录中的点图与署名，点击提交编号可查阅原始记录。各阶点数给出构造下界，目录会随新结果更新。
+截至 2026-12-21，Thomas Prellberg 教授维护的 [No three in line 目录](https://thomasprellberg.github.io/ntil/)已直接收录本项目 **21 个边长**的代表构型。点击方格查看实时点图与署名，点击提交编号查看当时的来源和方法。另有 2 项待人工审核，单独列在表后。
 
-The grid links open the live catalogue. Each issue links to the original submission and its attribution.
+The catalogue lists **21 direct contributions** from our project. Each grid links to its live entry and each issue to the original submission. Two larger grids are awaiting manual review.
 
 | 方格 · Grid | 点数 · Points | 原始提交 · Issue |
 |---:|---:|---:|
 | [100 × 100](https://thomasprellberg.github.io/ntil/#n=100) | 192 | [#6](https://github.com/ThomasPrellberg/ntil/issues/6) |
+| [112 × 112](https://thomasprellberg.github.io/ntil/#n=112) | 210 | [#26](https://github.com/ThomasPrellberg/ntil/issues/26) |
+| [117 × 117](https://thomasprellberg.github.io/ntil/#n=117) | 220 | [#24](https://github.com/ThomasPrellberg/ntil/issues/24) |
+| [126 × 126](https://thomasprellberg.github.io/ntil/#n=126) | 232 | [#25](https://github.com/ThomasPrellberg/ntil/issues/25) |
 | [200 × 200](https://thomasprellberg.github.io/ntil/#n=200) | 362 | [#7](https://github.com/ThomasPrellberg/ntil/issues/7) |
+| [256 × 256](https://thomasprellberg.github.io/ntil/#n=256) | 453 | [#23](https://github.com/ThomasPrellberg/ntil/issues/23) |
 | [387 × 387](https://thomasprellberg.github.io/ntil/#n=387) | 672 | [#9](https://github.com/ThomasPrellberg/ntil/issues/9) |
 | [404 × 404](https://thomasprellberg.github.io/ntil/#n=404) | 700 | [#15](https://github.com/ThomasPrellberg/ntil/issues/15) |
+| [453 × 453](https://thomasprellberg.github.io/ntil/#n=453) | 784 | [#22](https://github.com/ThomasPrellberg/ntil/issues/22) |
 | [500 × 500](https://thomasprellberg.github.io/ntil/#n=500) | 872 | [#16](https://github.com/ThomasPrellberg/ntil/issues/16) |
 | [512 × 512](https://thomasprellberg.github.io/ntil/#n=512) | 886 | [#17](https://github.com/ThomasPrellberg/ntil/issues/17) |
 | [604 × 604](https://thomasprellberg.github.io/ntil/#n=604) | 1,024 | [#14](https://github.com/ThomasPrellberg/ntil/issues/14) |
 | [620 × 620](https://thomasprellberg.github.io/ntil/#n=620) | 1,048 | [#10](https://github.com/ThomasPrellberg/ntil/issues/10) |
 | [755 × 755](https://thomasprellberg.github.io/ntil/#n=755) | 1,275 | [#11](https://github.com/ThomasPrellberg/ntil/issues/11) |
 | [844 × 844](https://thomasprellberg.github.io/ntil/#n=844) | 1,422 | [#13](https://github.com/ThomasPrellberg/ntil/issues/13) |
+| [1000 × 1000](https://thomasprellberg.github.io/ntil/#n=1000) | 1,732 | [#27](https://github.com/ThomasPrellberg/ntil/issues/27) |
 | [1228 × 1228](https://thomasprellberg.github.io/ntil/#n=1228) | 2,040 | [#12](https://github.com/ThomasPrellberg/ntil/issues/12) |
+| [1440 × 1440](https://thomasprellberg.github.io/ntil/#n=1440) | 2,368 | [#18](https://github.com/ThomasPrellberg/ntil/issues/18) |
+| [1648 × 1648](https://thomasprellberg.github.io/ntil/#n=1648) | 2,696 | [#19](https://github.com/ThomasPrellberg/ntil/issues/19) |
+| [2375 × 2375](https://thomasprellberg.github.io/ntil/#n=2375) | 3,860 | [#20](https://github.com/ThomasPrellberg/ntil/issues/20) |
+| [2400 × 2400](https://thomasprellberg.github.io/ntil/#n=2400) | 3,868 | [#21](https://github.com/ThomasPrellberg/ntil/issues/21) |
+
+**待人工审核 · Pending manual review**
+
+| 方格 · Grid | 提交点数 · Proposed | 附件与记录 · Issue |
+|---:|---:|---:|
+| 16000 × 16000 | 26,727 | [#28](https://github.com/ThomasPrellberg/ntil/issues/28) |
+| 32000 × 32000 | 52,971 | [#29](https://github.com/ThomasPrellberg/ntil/issues/29) |
+
+**方法与贡献 · Methods and contributions**
+
+[453 阶 784 点](https://github.com/ThomasPrellberg/ntil/issues/22)由学生原版 C++ 程序从空盘得到。[256 阶](https://github.com/ThomasPrellberg/ntil/issues/23)由原版先到 452 点，教师与 AI 的后续搜索提高至 453 点，原版再从该结果生成提交图。[1000 阶](https://github.com/ThomasPrellberg/ntil/issues/27)从 Prellberg 的 1,730 点图出发，教师与 AI 提高至 1,731 点，校内程序扩容版再到 1,732 点。详见[试验记录](survey/trials.csv)。
+
+The students’ original C++ program found 784 points from an empty 453 × 453 grid. The submissions for grids 256 and 1000 document how the original or extended program and teacher-led, AI-assisted searches contributed at different steps.
 
 ## New results · 2026-12-18
 

@@ -1,5 +1,9 @@
 # Research snapshots
 
+## 2026-12-21 · Ten additional catalogue entries
+
+- The [international catalogue](README.md#international-catalogue) now lists 21 direct entries. The ten additions are at grid sizes 112, 117, 126, 256, 453, 1000, 1440, 1648, 2375 and 2400. The two larger submissions at 16000 and 32000 are listed separately pending manual review.
+
 ## 2026-12-21 · 100 × 100 archive and international catalogue
 
 - [18,299 additional classes](atlas/changes-20261221.csv) bring the 100 × 100 archive to 113,672 classes and the full archive to 1,256,249 across 1,147 sizes. The maximum point counts are unchanged.
