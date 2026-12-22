@@ -8,6 +8,10 @@
 
 **[构型库](atlas/README.md) · [按边长查询](atlas/orders.csv) · [按点数查询](atlas/counts.csv) · [百阶 192 点的 394 类坐标](atlas/100-192.csv) · [国际公开目录收录](#international-catalogue)**
 
+**百阶局部结构与国际交流**　[394 类的阻挡直线统计](docs/blocking.md)给出可复算的逐图表。按每张图中阻挡线最少的空位计，最小值为 1、2、3 的分别有 347、41、6 类。学生自主运行的第 255 类与 S01 同属最小值为 3 的六类，第 260 类的最小值为 2。
+
+Ed Pegg 在 [Wolfram Community 编辑精选文章](https://community.wolfram.com/t/perfect-mondrian-partitions-equal-area-rectangle-dissections-and-new-bounds-for-the-mondrian-art-problem/28906)中署名引用并计算分析了 [S01（第 055 类）](atlas/gallery/view/055.md)。入选 Staff Picks 的是 Ed Pegg 的文章，作者获列 Featured Authors 并获得 Staff-Pick 徽章。详见[原文与统计](docs/blocking.md)。
+
 **2026-12-21 更新**　100 × 100 方格上的 192 点构型从 355 类增至 **394 类**。其中 392 类来自教师发起、AI 辅助的研究，另两类来自学生自主运行（[第 255 类](atlas/student-run.txt)、[第 260 类](atlas/student-run-2.txt)）。[新增的 39 类](atlas/100-192.csv)编号为 356–394。原有编号和坐标不变。
 
 本次在百阶[净增 18,299 类](atlas/changes-20261221.csv)，其中 188 点增加 13,506 类，190 点增加 2,719 类，192 点增加 39 类，其他点数增加 2,035 类。按正方形的旋转和镜像去重，百阶共 **113,672 类**，已收录的最高点数仍为 192。全库覆盖 **1,147 个边长、1,256,249 类构型**。

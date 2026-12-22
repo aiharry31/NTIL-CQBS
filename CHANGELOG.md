@@ -1,5 +1,10 @@
 # Research snapshots
 
+## 2026-12-22 · Blocking lines and external discussion
+
+- [Blocking-line statistics](docs/blocking.md) for the 394 existing 192-point classes give minimum counts 1, 2 and 3 in 347, 41 and 6 classes. The per-board table includes the complete histogram over 9,808 empty sites, integer verification and independent checks for S01 and the two student-run boards.
+- Added the link to Ed Pegg's December 18 Wolfram Community Staff Picks article and confirmed the cited example is S01 (055). Student-run boards 255 and 260 keep their existing provenance. The archive coordinates, identifiers and best known point counts are unchanged.
+
 ## 2026-12-21 · Ten additional catalogue entries
 
 - The [international catalogue](README.md#international-catalogue) now lists 21 direct entries. The ten additions are at grid sizes 112, 117, 126, 256, 453, 1000, 1440, 1648, 2375 and 2400. The two larger submissions at 16000 and 32000 are listed separately pending manual review.

@@ -29,3 +29,7 @@ jobs:
         run: python3 -I -B test_submissions.py
       - name: Validate coordinates, credits, duplicates and SHA256SUMS
         run: python3 -I -B reference/check_submissions.py proposal
+      - name: Recompute archived blocking-line statistics
+        if: github.event_name != 'pull_request'
+        working-directory: reference
+        run: python3 -I -B atlas/blocking.py

@@ -4,6 +4,8 @@
 
 This snapshot contains **1,256,249 classes on 1,147 grid sizes**. A class identifies point sets up to the eight symmetries of a square of fixed size. It includes intermediate hits, ties, benchmark configurations and derived boards. These counts describe the archive and do not establish optimality or exhaustive enumeration.
 
+[百阶394类阻挡直线统计与复核](../docs/blocking.md) · [逐图统计 CSV](100-192-blocking.csv) · [整数复核程序](blocking.py)
+
 ## 先看点图
 
 **[百阶 192 点图册](gallery/README.md)**　点击编号查看单张图和对应坐标，也可以从[第一组缩略图](gallery/001.md)开始浏览。
