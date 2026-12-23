@@ -24,9 +24,11 @@ The [archive](atlas/README.md) now contains 394 distinct classes of 192 points o
 
 ## International Catalogue · 国际公开目录收录
 
-截至 2026-12-21，Thomas Prellberg 教授维护的 [No three in line 目录](https://thomasprellberg.github.io/ntil/)已直接收录本项目 **21 个边长**的代表构型。点击方格查看实时点图与署名，点击提交编号查看当时的来源和方法。另有 2 项待人工审核，单独列在表后。
+截至 2026-12-23，Thomas Prellberg 教授维护的 [No three in line 目录](https://thomasprellberg.github.io/ntil/)累计收录了本项目 **23 个边长**的构型，其中 **21 项**列在当前榜单，**2 项**保存在历史档案。最新收录的是 16,000 阶 26,727 点和 32,000 阶 52,971 点。
 
-The catalogue lists **21 direct contributions** from our project. Each grid links to its live entry and each issue to the original submission. Two larger grids are awaiting manual review.
+The catalogue has accepted our configurations for **23 grid sizes**. As of 23 December 2026, 21 are current entries and two are archived. The two latest additions are the 16,000 and 32,000 grids.
+
+### 当前收录 · Current entries
 
 | 方格 · Grid | 点数 · Points | 原始提交 · Issue |
 |---:|---:|---:|
@@ -35,9 +37,7 @@ The catalogue lists **21 direct contributions** from our project. Each grid link
 | [117 × 117](https://thomasprellberg.github.io/ntil/#n=117) | 220 | [#24](https://github.com/ThomasPrellberg/ntil/issues/24) |
 | [126 × 126](https://thomasprellberg.github.io/ntil/#n=126) | 232 | [#25](https://github.com/ThomasPrellberg/ntil/issues/25) |
 | [200 × 200](https://thomasprellberg.github.io/ntil/#n=200) | 362 | [#7](https://github.com/ThomasPrellberg/ntil/issues/7) |
-| [256 × 256](https://thomasprellberg.github.io/ntil/#n=256) | 453 | [#23](https://github.com/ThomasPrellberg/ntil/issues/23) |
 | [387 × 387](https://thomasprellberg.github.io/ntil/#n=387) | 672 | [#9](https://github.com/ThomasPrellberg/ntil/issues/9) |
-| [404 × 404](https://thomasprellberg.github.io/ntil/#n=404) | 700 | [#15](https://github.com/ThomasPrellberg/ntil/issues/15) |
 | [453 × 453](https://thomasprellberg.github.io/ntil/#n=453) | 784 | [#22](https://github.com/ThomasPrellberg/ntil/issues/22) |
 | [500 × 500](https://thomasprellberg.github.io/ntil/#n=500) | 872 | [#16](https://github.com/ThomasPrellberg/ntil/issues/16) |
 | [512 × 512](https://thomasprellberg.github.io/ntil/#n=512) | 886 | [#17](https://github.com/ThomasPrellberg/ntil/issues/17) |
@@ -51,13 +51,15 @@ The catalogue lists **21 direct contributions** from our project. Each grid link
 | [1648 × 1648](https://thomasprellberg.github.io/ntil/#n=1648) | 2,696 | [#19](https://github.com/ThomasPrellberg/ntil/issues/19) |
 | [2375 × 2375](https://thomasprellberg.github.io/ntil/#n=2375) | 3,860 | [#20](https://github.com/ThomasPrellberg/ntil/issues/20) |
 | [2400 × 2400](https://thomasprellberg.github.io/ntil/#n=2400) | 3,868 | [#21](https://github.com/ThomasPrellberg/ntil/issues/21) |
+| [16,000 × 16,000](https://thomasprellberg.github.io/ntil/#n=16000) | 26,727 | [#28](https://github.com/ThomasPrellberg/ntil/issues/28) |
+| [32,000 × 32,000](https://thomasprellberg.github.io/ntil/#n=32000) | 52,971 | [#29](https://github.com/ThomasPrellberg/ntil/issues/29) |
 
-**待人工审核 · Pending manual review**
+### 历史收录 · Archived entries
 
-| 方格 · Grid | 提交点数 · Proposed | 附件与记录 · Issue |
-|---:|---:|---:|
-| 16000 × 16000 | 26,727 | [#28](https://github.com/ThomasPrellberg/ntil/issues/28) |
-| 32000 × 32000 | 52,971 | [#29](https://github.com/ThomasPrellberg/ntil/issues/29) |
+| 方格 · Grid | 本项目构型 · Archived RLE | 原始提交 · Issue | 当前目录 · Current |
+|---:|---:|---:|---:|
+| 256 × 256 | [453](https://thomasprellberg.github.io/ntil/boards/256-453.rle) | [#23](https://github.com/ThomasPrellberg/ntil/issues/23) | [456](https://thomasprellberg.github.io/ntil/#n=256) |
+| 404 × 404 | [700](https://thomasprellberg.github.io/ntil/boards/404-700.rle) | [#15](https://github.com/ThomasPrellberg/ntil/issues/15) | [704](https://thomasprellberg.github.io/ntil/#n=404) |
 
 **方法与贡献 · Methods and contributions**
 

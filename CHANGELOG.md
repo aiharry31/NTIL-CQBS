@@ -1,5 +1,9 @@
 # Research snapshots
 
+## 2026-12-23 · Two large grids accepted
+
+- The [international catalogue](README.md#international-catalogue) now lists 26,727 points on the 16,000 grid and 52,971 on the 32,000 grid. Our 256 and 404 entries moved to the archive after [subsequent improvements](https://github.com/ThomasPrellberg/ntil/pull/30). The project has contributed 23 grid sizes in total, with 21 current and two archived.
+
 ## 2026-12-22 · Blocking lines and external discussion
 
 - [Blocking-line statistics](docs/blocking.md) for the 394 existing 192-point classes give minimum counts 1, 2 and 3 in 347, 41 and 6 classes. The per-board table includes the complete histogram over 9,808 empty sites, integer verification and independent checks for S01 and the two student-run boards.
