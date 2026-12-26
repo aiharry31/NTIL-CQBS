@@ -1,5 +1,9 @@
 # Research snapshots
 
+## 2026-12-26 · Extensions of pattern 357
+
+- Documented [two extensions of pattern 357](README.md#pattern-357-extensions) by Jed Burgess-Collins, including the original submissions, credit and coordinates added to the 192-point base. Both entries are separate from our team's direct catalogue submissions.
+
 ## 2026-12-23 · Two large grids accepted
 
 - The [international catalogue](README.md#international-catalogue) now lists 26,727 points on the 16,000 grid and 52,971 on the 32,000 grid. Our 256 and 404 entries moved to the archive after [subsequent improvements](https://github.com/ThomasPrellberg/ntil/pull/30). The project has contributed 23 grid sizes in total, with 21 current and two archived.

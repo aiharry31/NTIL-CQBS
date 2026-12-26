@@ -6,7 +6,7 @@
 
 **[浏览百阶 192 点图册](atlas/gallery/README.md)** · [从第 001 张开始](atlas/gallery/view/001.md) · [按组看缩略图](atlas/gallery/001.md) · 学生自主运行 [255](atlas/gallery/view/255.md) · [260](atlas/gallery/view/260.md)
 
-**[构型库](atlas/README.md) · [按边长查询](atlas/orders.csv) · [按点数查询](atlas/counts.csv) · [百阶 192 点的 394 类坐标](atlas/100-192.csv) · [国际公开目录收录](#international-catalogue)**
+**[构型库](atlas/README.md) · [按边长查询](atlas/orders.csv) · [按点数查询](atlas/counts.csv) · [百阶 192 点的 394 类坐标](atlas/100-192.csv) · [国际引用与扩展](#pattern-357-extensions) · [国际公开目录收录](#international-catalogue)**
 
 **百阶局部结构与国际交流**　[394 类的阻挡直线统计](docs/blocking.md)给出可复算的逐图表。按每张图中阻挡线最少的空位计，最小值为 1、2、3 的分别有 347、41、6 类。学生自主运行的第 255 类与 S01 同属最小值为 3 的六类，第 260 类的最小值为 2。
 
@@ -19,6 +19,27 @@ Ed Pegg 在 [Wolfram Community 编辑精选文章](https://community.wolfram.com
 The [archive](atlas/README.md) now contains 394 distinct classes of 192 points on the 100 × 100 grid up to rotations and reflections. Teacher-led, AI-assisted work accounts for 392 classes. Students obtained the other two in their own runs. The archive includes intermediate configurations and ties. Optimality remains open.
 
 [200 阶 362 点](orders/range201/points/200_362.txt) · [2 至 201 阶证明](orders/range201/README.md) · [1,067 阶点数与贡献](orders/batch53/current.csv) · [逐阶改进与点图下载](orders/batch53/README.md) · [研究摘要](docs/research.md) · [复核方法](docs/verification.md)
+
+<a id="pattern-357-extensions"></a>
+
+## Extensions of Pattern 357 · 第 357 号构型的国际引用与扩展
+
+2026 年 12 月 25 日，Jed Burgess-Collins 借助 AI 将本项目的[第 357 号构型](atlas/gallery/view/357.md)扩展到 101 阶和 102 阶。两张新图都保留了原图的 **全部 192 个点**。这张百阶底图由教师发起、AI 辅助的后续搜索从空盘得到，对应[构型索引](atlas/100-192.csv)中的 `teacher_id = 355`。
+
+Jed Burgess-Collins extended our [100 × 100 pattern 357](atlas/100/357.txt) to **194 points on 101 × 101** and **196 points on 102 × 102**. Our teacher-led, AI-assisted search found the original 192 points from an empty grid. Both extensions are credited to Burgess-Collins in Thomas Prellberg’s catalogue.
+
+| 目录构型 · Grid | 点数 · Points | 底图平移量 · Shift (x, y) | 新增坐标 · Added points | 提交原文 · Source |
+|---|---:|---|---|---|
+| [101 × 101](https://thomasprellberg.github.io/ntil/#n=101) | 192 + 2 = **194** | (0, 0) | (20, 100), (100, 79) | [#325](https://github.com/ThomasPrellberg/ntil/issues/325) |
+| [102 × 102](https://thomasprellberg.github.io/ntil/#n=102) | 192 + 4 = **196** | (1, 1) | (0, 21), (21, 101), (80, 0), (101, 80) | [#326](https://github.com/ThomasPrellberg/ntil/issues/326) |
+
+从[原始坐标](atlas/100/357.txt)出发，先按表平移，再加入新点。左上角为 (0, 0)，x 向右，y 向下。两项扩展单独列示，不计入下方本团队直接提交的边长数。
+
+两份提交的署名栏均写明 “extending a 100x100 pattern by the NTIL-CQBS school team”。以下摘自两份提交对底图编号和归属的说明。
+
+> “Built from order-100 pattern 357 (192 points) in the NTIL-CQBS archive …” — [#325](https://github.com/ThomasPrellberg/ntil/issues/325)
+>
+> “The original pattern is the NTIL-CQBS team's work.” — [#326](https://github.com/ThomasPrellberg/ntil/issues/326)
 
 <a id="international-catalogue"></a>
 
