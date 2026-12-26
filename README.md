@@ -16,7 +16,7 @@ Ed Pegg 在 [Wolfram Community 编辑精选文章](https://community.wolfram.com
 
 **2026-12-21 更新**　100 × 100 方格上的 192 点构型从 355 类增至 **394 类**。其中 392 类来自教师发起、AI 辅助的研究，另两类来自学生自主运行（[第 255 类](atlas/student-run.txt)、[第 260 类](atlas/student-run-2.txt)）。[新增的 39 类](atlas/100-192.csv)编号为 356–394。原有编号和坐标不变。
 
-该次百阶[净增 18,299 类](atlas/changes-20261221.csv)，其中 188 点增加 13,506 类，190 点增加 2,719 类，192 点增加 39 类，其他点数增加 2,035 类。按正方形的旋转和镜像去重，百阶共 **113,672 类**，已收录的最高点数仍为 192。全库覆盖 **1,147 个边长、1,256,249 类构型**。
+该次百阶[净增 18,299 类](atlas/changes-20261221.csv)，其中 188 点增加 13,506 类，190 点增加 2,719 类，192 点增加 39 类，其他点数增加 2,035 类。该次更新后，按正方形的旋转和镜像去重，百阶共 **113,672 类**，已收录的最高点数仍为 192。当时全库覆盖 **1,147 个边长、1,256,249 类构型**。
 
 The [archive](atlas/README.md) now contains 394 distinct classes of 192 points on the 100 × 100 grid up to rotations and reflections. Teacher-led, AI-assisted work accounts for 392 classes. Students obtained the other two in their own runs. The archive includes intermediate configurations and ties. Optimality remains open.
 
@@ -262,4 +262,4 @@ python3 -I -B verify.py
 
 ## 公开范围 · Scope
 
-This is a research snapshot. The [international catalogue section](#international-catalogue) document specific constructions. Global priority, optimality and peer review are separate questions. The repository contains anonymous coordinates, project-side code and research summaries. Student source code and full manuscripts are excluded. See [sources and attribution](docs/provenance.md) before citing or reusing results.
+This is a research snapshot. See the [international catalogue section](#international-catalogue) for individual entries. Global priority, optimality and peer review are separate questions. The repository contains anonymous coordinates, project-side code and research summaries. Student source code and full manuscripts are excluded. See [sources and attribution](docs/provenance.md) before citing or reusing results.
