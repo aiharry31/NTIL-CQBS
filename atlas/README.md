@@ -2,7 +2,7 @@
 
 [按边长查找](orders.csv) · [按边长和点数查找](counts.csv) · [百阶 192 点逐图索引](100-192.csv) · [逐阶贡献](../orders/batch53/current.csv) · [首页](../README.md)
 
-This snapshot contains **1,256,249 classes on 1,147 grid sizes**. A class identifies point sets up to the eight symmetries of a square of fixed size. It includes intermediate hits, ties, benchmark configurations and derived boards. These counts describe the archive and do not establish optimality or exhaustive enumeration.
+This snapshot contains **1,256,269 classes on 1,147 grid sizes**. A class identifies point sets up to the eight symmetries of a square of fixed size. It includes intermediate hits, ties, benchmark configurations and derived boards. These counts describe the archive and do not establish optimality or exhaustive enumeration.
 
 [百阶394类阻挡直线统计与复核](../docs/blocking.md) · [逐图统计 CSV](100-192-blocking.csv) · [整数复核程序](blocking.py)
 
@@ -14,7 +14,7 @@ This snapshot contains **1,256,249 classes on 1,147 grid sizes**. A class identi
 
 | 边长 | 最高点数 | 达到该点数的类数 | 各点数合计 |
 |---:|---:|---:|---:|
-| 100 | [192](100/) | 394 | 113,672 |
+| 100 | [192](100/) | 394 | 113,692 |
 | 104 | 196 | 6 | 124,799 |
 | 112 | 210 | 45 | 12,260 |
 | 172 | 314 | 4 | 24 |
@@ -52,15 +52,17 @@ python3 -I -B atlas/read.py --selected 31936
 
 [逐阶表](orders.csv)给出本库最高点数、达到该点数的类数、各点数合计和此前的选图点数。共有 129 个边长在本库最高点数上有多类构型。最高点数下共 4,095 类，其他类保留作搜索、复现和比较用。
 
-- **直接收录**覆盖 590 个边长，含 1 至 500 的全部整数。2,102,164 条输入记录对应 1,446,026 份不同方位的点集，合并后共 1,255,692 类。输入包括规范化汇总表与重复归档，条数不能解释为独立试验次数。
+- **直接收录**覆盖 590 个边长，含 1 至 500 的全部整数。2,102,184 条输入记录对应 1,446,046 份不同方位的点集，合并后共 1,255,712 类。输入包括规范化汇总表与重复归档，条数不能解释为独立试验次数。
 - **另有 557 个边长**各一份[重建方案](derived.json)，边长与前一组没有交集。以 11 张[公开母图](../orders/bases.csv)为基础，在母图坐标中裁窗、按需跳过一个从零计的点、平移并加入指定点。[原图贡献](../survey/catalogue-credits.csv)和[后续处理](../orders/batch53/current.csv)分别列示。
 - [1,067 个边长的选图](selected.csv)均可离线复原。510 份随库保留原坐标次序，557 份由上述方案重建。逐份核对原始 SHA-256。选图与前述两组重叠，不再累加。
 
 ## 收录范围与来源
 
+2026-12-26 新增 [20 个 190 点构型类](100-190-additions-20261226.csv)，从 17,029 类增到 17,049 类。旧编号照录，新编号是 17030–17049。教师发起、AI 实现和复核。前四类来自较早的搜索，第五类来自 KN04，最后十五类来自 TL05 同一局面的合法子图。每类保存一个规范方位。 [增量核验程序](check_190_additions.py)
+
 2026-12-21 的[增量表](changes-20261221.csv)覆盖百阶的 21 个点数，净增 18,299 类。上版[跨阶增量](changes-20261219.csv)留作历史对照。最高点数均未改变。
 
-| 百阶点数 | 上版 | 净增 | 本版 |
+| 百阶点数 | 2026-12-21 前 | 当日净增 | 2026-12-21 |
 |---|---:|---:|---:|
 | 192 | 355 | 39 | 394 |
 | 190 | 14,310 | 2,719 | 17,029 |
@@ -70,7 +72,7 @@ python3 -I -B atlas/read.py --selected 31936
 
 **190 点如何去重。** [补点对照表](100-190-pairs.csv)从 188 点底图重建 2,821 类。104 类已在上版，净增 2,717 类。另一条路线由学生提出搜索与评分方案，教师发起，AI 编程并运行，使用历史 188 点图的统计信息。[13 个不同坐标集归为 7 类](100-190-student-method.csv)，全部未见于上版，其中 5 类与补点路线重合，另增 2 类。两条路线都记贡献，不据此认定首创。
 
-**怎样复算。** 两张表中的 index_188、index_190 是本版同点数下从 1 开始的序号。用 `--pose` 取出 pose_188 的底图，加入格号 point_id 和 9999 − point_id，按坐标排序，即得 pose_190 的目标图。in_previous_190 标记上版是否已有此类。学生方案表的 observed_poses 记录该实验出现的方位，also_paired 标记是否也能补点得到，sha256 对应规范坐标文件。188、190 点序号随库中排序变化，跨版比对请用坐标或摘要。
+**怎样复算。** 两张表中的 index_188、index_190 是本版同点数下从 1 开始的序号。用 `--pose` 取出 pose_188 的底图，加入格号 point_id 和 9999 − point_id，按坐标排序，即得 pose_190 的目标图。in_previous_190 标记上版是否已有此类。学生方案表的 observed_poses 记录该实验出现的方位，also_paired 标记是否也能补点得到，sha256 对应规范坐标文件。这些索引使用 2026-12-21 的序号。12 月 26 日的 190 点增量接在其后，保留同一快照的编号。跨版亦可用坐标或摘要对照。
 
 **188 点来源。** 29,782 类底图中 11,548 类未见于上版。已完成实验的命中与见证另有 3,071 类未见于上版，两者重合 1,113 类，净增 13,506 类。增量表的 added 是净增数。后五列按本批各来源统计，含与旧库或其他来源重合的图，不能直接相加。
 
@@ -101,8 +103,10 @@ python3 -I -B atlas/read.py --derived | /tmp/ntil-validate --derived
 11 sprint, 12 gpu, 13 additional runs and merged sets, 14 cycles,
 15 public examples, 16 core184, 17 core168, 18 selected,
 19 archived boards, 20 student_run, 21 teacher_192, 22 base_188,
-23 paired_190, 24 student_method, 25 search_100
+23 paired_190, 24 student_method, 25 search_100, 26 teacher_190_20261226
 ```
+
+190 点增量的索引用明文坐标及摘要，通过同一读取入口访问。单图编号及 `--all` 保持历史顺序，`--stream` 按规范格号合并。
 
 teacher_192 标记本次 392 类教师与 AI 系列，base_188 是补点试验的底图，paired_190 是补入一对中心对称点的结果，student_method 表示按学生方案运行，search_100 标记本批已完成的百阶搜索命中与见证。
 

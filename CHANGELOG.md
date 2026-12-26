@@ -1,5 +1,11 @@
 # Research snapshots
 
+## 2026-12-26 · Affine symmetry and 190-point archive
+
+- Added a bilingual [162-point affine symmetry result](docs/affine-162/README.md) with its witness, two search implementations and receipt summaries.
+- Added [20 symmetry classes of 190 points](atlas/100-190-additions-20261226.csv). Fifteen are distinct legal subsets of the same search position. The archive now holds 17,049 classes at this point count.
+- The scope statement now links to the [catalogue figures](README.md#international-catalogue).
+
 ## 2026-12-26 · Extensions of pattern 357
 
 - Documented [two extensions of pattern 357](README.md#pattern-357-extensions) by Jed Burgess-Collins, including the original submissions, credit and coordinates added to the 192-point base. Both entries are separate from our team's direct catalogue submissions.

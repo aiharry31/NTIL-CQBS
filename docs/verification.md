@@ -4,6 +4,8 @@
 
 [首页](../README.md) · [研究问题](research.md) · [数据来源](provenance.md)
 
+[162 点专题](affine-162/README.md)与[新增 20 类 190 点图](../atlas/100-190-additions-20261226.csv)分别可用 `python3 -I -B docs/affine-162/check.py` 和 `python3 -I -B atlas/check_190_additions.py` 检查。
+
 [394 类阻挡直线统计](blocking.md)可运行 `python3 -I -B atlas/blocking.py` 复算逐图表，并独立检查 055、255、260 的全部空位，已接入 `sh check.sh`。
 
 To verify the [finite certificate](../orders/range201/README.md) alone, run `python3 -I -B orders/range201/check.py`. Run `python3 -I -B orders/range201/formats.py` for the 362-point TXT, CSV and RLE. Both are included in `sh check.sh`. To **repeat the searches** for 172 and 200, see [the separate replay instructions](../orders/cycles/README.md).

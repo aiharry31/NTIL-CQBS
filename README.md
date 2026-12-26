@@ -8,13 +8,15 @@
 
 **[构型库](atlas/README.md) · [按边长查询](atlas/orders.csv) · [按点数查询](atlas/counts.csv) · [百阶 192 点的 394 类坐标](atlas/100-192.csv) · [国际引用与扩展](#pattern-357-extensions) · [国际公开目录收录](#international-catalogue)**
 
+**2026-12-26 更新**　[十二元仿射对称的百阶极值恰为 162 点](docs/affine-162/README.md)，附坐标、示例图和两套复核材料。[百阶 190 点图库](atlas/100-190-additions-20261226.csv)净增 20 类，累计 **17,049 类**。一般百阶的构造下界仍为 192。
+
 **百阶局部结构与国际交流**　[394 类的阻挡直线统计](docs/blocking.md)给出可复算的逐图表。按每张图中阻挡线最少的空位计，最小值为 1、2、3 的分别有 347、41、6 类。学生自主运行的第 255 类与 S01 同属最小值为 3 的六类，第 260 类的最小值为 2。
 
 Ed Pegg 在 [Wolfram Community 编辑精选文章](https://community.wolfram.com/t/perfect-mondrian-partitions-equal-area-rectangle-dissections-and-new-bounds-for-the-mondrian-art-problem/28906)中署名引用并计算分析了 [S01（第 055 类）](atlas/gallery/view/055.md)。入选 Staff Picks 的是 Ed Pegg 的文章，作者获列 Featured Authors 并获得 Staff-Pick 徽章。详见[原文与统计](docs/blocking.md)。
 
 **2026-12-21 更新**　100 × 100 方格上的 192 点构型从 355 类增至 **394 类**。其中 392 类来自教师发起、AI 辅助的研究，另两类来自学生自主运行（[第 255 类](atlas/student-run.txt)、[第 260 类](atlas/student-run-2.txt)）。[新增的 39 类](atlas/100-192.csv)编号为 356–394。原有编号和坐标不变。
 
-本次在百阶[净增 18,299 类](atlas/changes-20261221.csv)，其中 188 点增加 13,506 类，190 点增加 2,719 类，192 点增加 39 类，其他点数增加 2,035 类。按正方形的旋转和镜像去重，百阶共 **113,672 类**，已收录的最高点数仍为 192。全库覆盖 **1,147 个边长、1,256,249 类构型**。
+该次百阶[净增 18,299 类](atlas/changes-20261221.csv)，其中 188 点增加 13,506 类，190 点增加 2,719 类，192 点增加 39 类，其他点数增加 2,035 类。按正方形的旋转和镜像去重，百阶共 **113,672 类**，已收录的最高点数仍为 192。全库覆盖 **1,147 个边长、1,256,249 类构型**。
 
 The [archive](atlas/README.md) now contains 394 distinct classes of 192 points on the 100 × 100 grid up to rotations and reflections. Teacher-led, AI-assisted work accounts for 392 classes. Students obtained the other two in their own runs. The archive includes intermediate configurations and ties. Optimality remains open.
 
@@ -246,7 +248,7 @@ python3 -I -B verify.py
 | 问题 | 这批数据能回答什么 | 入口 |
 |---|---|---|
 | 百阶探索从哪里开始 | 学生的 186 点、另一份校内 188 点和收到的 190 点分别留证。后续独立计算得到 T01–T05 和 S01、S02 | [原始方位的匿名坐标](data/featured/) |
-| 百阶能构造多少种图 | 本次归档有 17,029 类 190 点、116 类 191 点和 394 类 192 点。含其他点数共 113,672 类 | [全表](atlas/counts.csv) · [早期 14,334 类](family/) |
+| 百阶能构造多少种图 | 归档有 17,049 类 190 点、116 类 191 点和 394 类 192 点。含其他点数共 113,692 类 | [全表](atlas/counts.csv) · [早期 14,334 类](family/) |
 | 188 点核心还能怎样移动 | 从 3,174 个起点出发，每步最多换六组，恰好可达 3,237 类。E 对应的 H 和 J 在[至多换十一整组](docs/local.md)时只能互换 | [邻域复核](walk/neighbours.md) |
 | 换一种对称要求能否多补点 | 27 种不同删法中，半转对称比四分之一转对称多补 4 点的有 1 种，多补 2 点的有 9 种，另 17 种相同 | [逐项补法](walk/refill.csv) |
 | 怎样选择要删的组 | 从相同的 27 个起点调整删法。优先看能同时补几组，比优先看有几组可选，22 次补得更多、5 次相同 | [方法与实例](walk/neighbours.md) · [配对数据](walk/moves.csv) |
@@ -260,4 +262,4 @@ python3 -I -B verify.py
 
 ## 公开范围 · Scope
 
-This is a research snapshot. The [11 catalogue entries](#international-catalogue) document specific constructions. Global priority, optimality and peer review are separate questions. The repository contains anonymous coordinates, project-side code and research summaries. Student source code and full manuscripts are excluded. See [sources and attribution](docs/provenance.md) before citing or reusing results.
+This is a research snapshot. The [international catalogue section](#international-catalogue) document specific constructions. Global priority, optimality and peer review are separate questions. The repository contains anonymous coordinates, project-side code and research summaries. Student source code and full manuscripts are excluded. See [sources and attribution](docs/provenance.md) before citing or reusing results.

@@ -10,7 +10,7 @@ from pathlib import Path
 import sys
 
 ROOT = Path(__file__).resolve().parent
-STREAM_HASH = '16ea465e18156efd879140d4b160047d9599c6457f3373c2518dc580e38265b2'
+STREAM_HASH = '1bda280d76f33ae011fd023b7e8c4450a8a7adfb661487ee06845cba8693fcbc'
 
 
 def require(condition, reason):
@@ -149,10 +149,38 @@ def combine(base, updates):
         yield from updates
 
 
-def merged(size=None, points=None):
+def baseline(size=None, points=None):
     result = blocks('blocks.csv', size, points)
     for index in ('updates.csv', 'updates-20261221.csv'):
         result = combine(result, blocks(index, size, points))
+    return result
+
+
+def additions_190():
+    """Read the indexed 26 December batch in its published order."""
+    for i, item in enumerate(table('100-190-additions-20261226.csv'), 17030):
+        require(int(item['index']) == i and item['path'] == f'100-190/{i}.txt',
+                '190 addition index')
+        data = (ROOT / item['path']).read_bytes()
+        require(sha(data) == item['sha256'], '190 addition checksum')
+        header, *lines = data.splitlines()
+        require(header == b'100 190' and len(lines) == 190, '190 addition count')
+        pts = [tuple(map(int, line.split())) for line in lines]
+        require(len(set(pts)) == 190 and all(0 <= x < 100 and 0 <= y < 100 for x,y in pts),
+                '190 addition coordinates')
+        v = [100*x+y for x,y in pts]
+        require(pts == min(transform(100,v,op) for op in range(8)), '190 addition canonical form')
+        rotation = sum(transform(100,v,op) == pts for op in range(4))
+        require(rotation == int(item['rotation']), '190 addition rotation')
+        group = 'earlier-searches' if i <= 17033 else 'KN04' if i == 17034 else 'TL05-690'
+        require(item['source_group'] == group, '190 addition source group')
+        yield 100,190,1 << 26,1,rotation,1,v
+
+
+def merged(size=None, points=None):
+    result = baseline(size, points)
+    if size in (None,100) and points in (None,190):
+        result = combine(result, iter(sorted(additions_190(), key=lambda row: row[-1])))
     return result
 
 
@@ -164,6 +192,10 @@ def records(size=None, points=None):
         for item in table('100-192.csv'):
             yield by_hash.pop(item['sha256'])
         require(not by_hash, 'unindexed 192-point class')
+    elif (size, points) == (100, 190):
+        # The earlier source tables refer to these numbers.
+        yield from baseline(size, points)
+        yield from additions_190()
     else:
         yield from merged(size, points)
 
@@ -193,7 +225,7 @@ def check_190():
                                              blocks('updates.csv',100,190))}
     require(len(old) == 14310, 'previous 190 count')
     observed = 0
-    for i,(_,_,m,s,_,_,v) in enumerate(records(100,190), 1):
+    for i,(_,_,m,s,_,_,v) in enumerate(baseline(100,190), 1):
         require(bool(m & (1 << 23)) == (i in pairs) and
                 bool(m & (1 << 24)) == (i in methods), '190 flags')
         previous = tuple(v) in old
@@ -220,6 +252,7 @@ def check_190():
 
 def audit(stream):
     counts = {}
+    added_190 = 0
     peaks = {}
     for i,p in enumerate(table('100-192.csv'), 1):
         require(int(p['index']) == i and p['path'] == f'100/{i:03d}.txt', '192 index')
@@ -246,6 +279,9 @@ def audit(stream):
             require(n == 100 and k in changes, 'unexpected update')
             for j in range(5):
                 sources[k][j] += (m >> (21+j)) & 1
+        if m & (1 << 26):
+            require((n,k,m) == (100,190,1 << 26), 'overlap in 190 additions')
+            added_190 += 1
         if (n,k) == (200,362):
             require(text(n,transform(n,v,0)) == (ROOT/f'200-{a[0]}.txt').read_bytes(), '362')
         if (n,k) == (100,192):
@@ -263,9 +299,11 @@ def audit(stream):
                         'teacher cross-reference')
                 teacher_ids.add(j)
     require(not peaks and not students and teacher_ids == set(range(1,393)), '192 coverage')
+    require(added_190 == 20, '190 additions coverage')
     for k,p in changes.items():
+        current = counts[100,k][0] - (added_190 if k == 190 else 0)
         require(int(p['n']) == 100 and int(p['before']) + int(p['added']) ==
-                int(p['after']) == counts[100,k][0] and
+                int(p['after']) == current and
                 sources[k] == list(map(int,list(p.values())[5:])), '100 changes')
     require(sum(int(p['added']) for p in changes.values()) == 18299, '100 additions')
     check_190()

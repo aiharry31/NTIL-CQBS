@@ -66,6 +66,11 @@ class Submissions(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'duplicates selected board'):
             c.archive_check({(n,len(v)):{c.canonical(n,v):'test'}})
 
+    def test_190_addition_lookup(self):
+        n, v = c.parse((c.ROOT/'atlas/100-190/17049.txt').read_bytes())
+        with self.assertRaisesRegex(ValueError, 'duplicates atlas 100 190 index 17049'):
+            c.archive_check({(n,len(v)):{c.canonical(n,v):'test'}})
+
 
 if __name__ == '__main__':
     unittest.main()
